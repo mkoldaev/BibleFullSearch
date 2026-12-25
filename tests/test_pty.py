@@ -25,26 +25,37 @@ def set_winsize(fd, rows, cols):
     fcntl.ioctl(fd, termios.TIOCSWINSZ, struct.pack("HHHH", rows, cols, 0, 0))
 
 
-def read_available(fd, timeout=0.4):
+def read_until(fd, expected=None, timeout=3.0):
     chunks = []
-    end = time.monotonic() + timeout
-    while time.monotonic() < end:
-        rem = max(0.01, end - time.monotonic())
-        r, _, _ = select.select([fd], [], [], rem)
+    deadline = time.monotonic() + timeout
+    idle_deadline = None
+    while time.monotonic() < deadline:
+        now = time.monotonic()
+        rem = deadline - now
+        if expected is None and idle_deadline is not None:
+            rem = min(rem, max(0.0, idle_deadline - now))
+            if rem <= 0:
+                break
+        r, _, _ = select.select([fd], [], [], min(0.05, max(0.005, rem)))
         if not r:
-            break
+            if expected is None and idle_deadline is not None and time.monotonic() >= idle_deadline:
+                break
+            continue
         try:
             data = os.read(fd, 65536)
             if not data:
                 break
             chunks.append(data)
-            end = time.monotonic() + 0.08
+            text = b"".join(chunks).decode("utf-8", errors="replace")
+            if expected is not None and expected in text:
+                return text
+            idle_deadline = time.monotonic() + 0.08
         except OSError:
             break
     return b"".join(chunks).decode("utf-8", errors="replace")
 
 
-def run_session(binary, state_file, actions):
+def run_session(binary, state_file, initial_expect, steps):
     master, slave = pty.openpty()
     set_winsize(slave, 24, 90)
     proc = subprocess.Popen(
@@ -55,18 +66,20 @@ def run_session(binary, state_file, actions):
         close_fds=True,
     )
     os.close(slave)
-    outputs = []
     try:
-        outputs.append(read_available(master, timeout=1.0))
-        for seq, wait_s in actions:
+        out0 = read_until(master, expected=initial_expect, timeout=3.0)
+        assert initial_expect in out0, f"Expected {initial_expect!r} on startup"
+        for seq, expect, timeout in steps:
             os.write(master, seq)
-            outputs.append(read_available(master, timeout=wait_s))
+            out = read_until(master, expected=expect, timeout=timeout)
+            if expect is not None:
+                assert expect in out, f"Expected {expect!r} after sending {seq!r}"
         proc.wait(timeout=3.0)
     finally:
         if proc.poll() is None:
             proc.kill()
         os.close(master)
-    return proc.returncode, outputs
+    return proc.returncode
 
 
 def main():
@@ -75,26 +88,22 @@ def main():
         state_file = os.path.join(tmpdir, "state.conf")
 
         # Session 1: first run -> navigation -> chapter prompt -> book prompt -> scroll -> quit
-        rc, outs = run_session(
+        rc = run_session(
             binary,
             state_file,
+            "Бытие — Глава 1/50",
             [
-                (b"\x1b[C", 0.35),              # Right -> Gen 2
-                (b"\x1b[1;2C", 0.35),           # Shift+Right -> Exodus 1
-                (b"\x1b[67;6u", 0.25),          # Ctrl+Shift+C -> chapter prompt
-                (b"15\r", 0.35),                # Chapter 15 -> Exodus 15
-                (b"\x1b[66;6u", 0.25),          # Ctrl+Shift+B -> book prompt
-                (b"43\r", 0.35),                # Book 43 -> John 1
-                (b"\x1b[B\x1b[B\x1b[B\x1b[B\x1b[B", 0.35),  # Scroll down 5 lines
-                (b"q", 0.35),                   # Quit and save state
+                (b"\x1b[C", "Бытие — Глава 2/50", 2.0),         # Right -> Gen 2
+                (b"\x1b[1;2C", "Исход — Глава 1/40", 2.0),      # Shift+Right -> Exodus 1
+                (b"\x1b[67;6u", "Номер главы", 2.0),            # Ctrl+Shift+C
+                (b"15\r", "Исход — Глава 15/40", 2.0),          # Chapter 15 -> Exodus 15
+                (b"\x1b[66;6u", "Номер книги", 2.0),            # Ctrl+Shift+B
+                (b"43\r", "От Иоанна — Глава 1/21", 2.0),       # Book 43 -> John 1
+                (b"\x1b[B\x1b[B\x1b[B\x1b[B\x1b[B", None, 0.5), # Scroll down 5 lines
+                (b"q", None, 1.0),                              # Quit and save state
             ],
         )
         assert rc == 0, f"Session 1 exited with {rc}"
-        assert "Бытие — Глава 1/50" in outs[0], "Initial screen must open Genesis 1"
-        assert "Бытие — Глава 2/50" in outs[1], "Right arrow must advance to Genesis 2"
-        assert "Исход — Глава 1/40" in outs[2], "Shift+Right must advance to Exodus 1"
-        assert "Исход — Глава 15/40" in outs[4], "Ctrl+Shift+C must jump to Exodus 15"
-        assert "От Иоанна — Глава 1/21" in outs[6], "Ctrl+Shift+B must jump to John 1"
 
         assert os.path.isfile(state_file), "State file was not created"
         st_content = open(state_file, encoding="utf-8").read()
@@ -103,20 +112,18 @@ def main():
         assert "scroll_line=5\n" in st_content, f"Scroll position not saved: {st_content}"
 
         # Session 2: restore saved state -> full-text search -> jump to John 3:16 -> quit
-        rc2, outs2 = run_session(
+        rc2 = run_session(
             binary,
             state_file,
+            "От Иоанна — Глава 1/21",
             [
-                (b"\x1b[70;6u", 0.25),                                # Ctrl+Shift+F
-                ("возлюбил бог мир\r".encode("utf-8"), 2.0),          # Execute Russian search
-                (b"\r", 0.4),                                         # Jump to top result (John 3:16)
-                (b"q", 0.35),
+                (b"\x1b[70;6u", "Полнотекстовый поиск", 2.0),                  # Ctrl+Shift+F
+                ("возлюбил бог мир\r".encode("utf-8"), "От Иоанна 3:16", 5.0), # Search & await index
+                (b"\r", "От Иоанна — Глава 3/21", 2.0),                        # Jump to John 3:16
+                (b"q", None, 1.0),
             ],
         )
         assert rc2 == 0, f"Session 2 exited with {rc2}"
-        assert "От Иоанна — Глава 1/21" in outs2[0], "Must restore saved book/chapter on restart"
-        assert "От Иоанна 3:16" in outs2[2], "Search must find John 3:16"
-        assert "От Иоанна — Глава 3/21" in outs2[3], "Enter on search result must jump to John 3"
 
         st_content2 = open(state_file, encoding="utf-8").read()
         assert "book=43\n" in st_content2 and "chapter=3\n" in st_content2
