@@ -545,7 +545,7 @@ def test_live_bridge_47831(binary, tmpdir):
     live_env = {
         "BIBLE_SEARCH_NO_NATIVE_FONT": None,
         "BIBLE_SEARCH_FORCE_OSC66": None,
-        "BIBLE_SEARCH_BRIDGE_PORT": None,
+        "BIBLE_SEARCH_BRIDGE_PORT": "47831",
         "SSH_CONNECTION": os.environ.get("SSH_CONNECTION", "127.0.0.1 10000 127.0.0.1 22"),
         "SSH_TTY": os.environ.get("SSH_TTY", "/dev/pts/0"),
     }
