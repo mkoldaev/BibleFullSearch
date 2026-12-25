@@ -7,7 +7,7 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-no-v1.0.0",
+  "release_tag": "lang-no-v1.0.1",
   "branch": "lang/no",
   "books": [
     ["1. Mosebok", "1. Mos."],
