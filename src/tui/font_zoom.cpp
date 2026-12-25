@@ -246,10 +246,10 @@ FontBackend FontZoom::detect_backend() noexcept {
         return FontBackend::MacTerminal;
     }
 #endif
-    // Check forwarded macOS Terminal.app font bridge on 127.0.0.1:47831
+    // Check forwarded macOS Terminal.app font bridge on 127.0.0.1:47831 (fast non-blocking check)
     if (over_ssh) {
         std::string rep;
-        if (bridge_request(bridge_port_, "GET\n", 40, 1500, &rep)) {
+        if (bridge_request(bridge_port_, "GET\n", 30, 250, &rep)) {
             try {
                 int pt = std::stoi(rep);
                 if (pt >= kMinFontPt && pt <= kMaxFontPt) {
@@ -389,7 +389,7 @@ bool FontZoom::apply_native_font_size(int pt) {
     if (backend_ == FontBackend::RemoteBridge) {
         std::string cmd = "SET " + std::to_string(pt) + "\n";
         std::string rep;
-        bool ok = bridge_request(bridge_port_, cmd, 40, 3000, &rep);
+        bool ok = bridge_request(bridge_port_, cmd, 30, 150, &rep);
         return ok && rep.rfind("OK", 0) == 0;
     }
 
@@ -430,23 +430,9 @@ bool FontZoom::apply_native_font_size(int pt) {
             target_block +
             "  if targetTab is not missing value then\n"
             "    set b0 to bounds of targetWin\n"
-            "    set c0 to number of columns of targetTab\n"
-            "    set r0 to number of rows of targetTab\n"
             "    set font size of current settings of targetTab to " + pt_s + "\n"
-            "    delay 0.06\n"
+            "    delay 0.05\n"
             "    set bounds of targetWin to b0\n"
-            "    delay 0.04\n"
-            "    if ((number of columns of targetTab) is c0) and ((number of rows of targetTab) is r0) then\n"
-            "      try\n"
-            "        if (id of targetWin) is (id of front window) then\n"
-            "          tell application \"System Events\" to tell process \"Terminal\" to keystroke \"0\" using command down\n"
-            "          delay 0.08\n"
-            "          set font size of current settings of targetTab to " + pt_s + "\n"
-            "          delay 0.06\n"
-            "          set bounds of targetWin to b0\n"
-            "        end if\n"
-            "      end try\n"
-            "    end if\n"
             "  end if\n"
             "end tell";
 
@@ -522,10 +508,13 @@ std::string FontZoom::step(int direction) {
     const int dir = (direction > 0) ? 1 : -1;
 
     if (backend_ == FontBackend::MacTerminal || backend_ == FontBackend::RemoteBridge) {
-        int live = query_native_font_size();
-        int base = (live >= kMinFontPt && live <= kMaxFontPt)
-                       ? live
-                       : ((font_size_ > 0) ? font_size_ : initial_font_size_);
+        int base = (font_size_ > 0) ? font_size_ : initial_font_size_;
+        if (backend_ == FontBackend::MacTerminal) {
+            int live = query_native_font_size();
+            if (live >= kMinFontPt && live <= kMaxFontPt) {
+                base = live;
+            }
+        }
         int target = std::clamp(base + dir * kFontStepPt, kMinFontPt, kMaxFontPt);
         font_size_ = target;
         zoom_level_ = (target - kDefaultFontPt) / kFontStepPt;
