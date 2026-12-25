@@ -10,14 +10,17 @@ import os
 import re
 
 
-def count_corpus_stats(source_dir: str):
+def count_corpus_stats(source_dir: str, lang_code: str = ""):
     gen_dir = os.path.join(source_dir, "gen")
+    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     view_re = re.compile(r"static void view(\d+)\(\)\s*\{")
     poem_re = re.compile(r'^\s*\{(\d+),\s*"(.*)"\},\s*$')
     chapters = 0
     verses = 0
     for b in range(1, 67):
-        text = open(os.path.join(gen_dir, f"Bible{b}.h"), encoding="utf-8").read()
+        patch_path = os.path.join(repo_root, "tools", "patches", lang_code, "gen", f"Bible{b}.h") if lang_code else ""
+        hpath = patch_path if (patch_path and os.path.isfile(patch_path)) else os.path.join(gen_dir, f"Bible{b}.h")
+        text = open(hpath, encoding="utf-8").read()
         chapters += sum(1 for _ in view_re.finditer(text))
         verses += sum(1 for line in text.splitlines() if poem_re.match(line))
     return 66, chapters, verses
@@ -34,7 +37,7 @@ def main():
     code = meta["code"]
     rm = meta["readme"]
     ui = meta["ui"]
-    books, chapters, verses = count_corpus_stats(args.source)
+    books, chapters, verses = count_corpus_stats(args.source, code)
 
     def fmt(s: str) -> str:
         return s.format(books=books, chapters=chapters, verses=f"{verses:,}".replace(",", " "))
