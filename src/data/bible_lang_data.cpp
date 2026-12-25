@@ -1,10 +1,11 @@
 // Auto-generated from mkoldaev/bible50cpp (lang/ru). Do not edit manually.
 #include "data/bible_data.hpp"
+#include "i18n/ui_strings.hpp"
 
 namespace bible {
 namespace {
 
-const VerseMeta kRuVerses[] = {
+const VerseMeta kVerses[] = {
     {0U, 1U, 1U, 63U, "В начале сотворил Бог небо и землю."},
     {0U, 1U, 2U, 146U, "Земля же была безвидна и пуста, и тьма над бездною, и Дух Божий носился над водою."},
     {0U, 1U, 3U, 71U, "И сказал Бог: да будет свет. И стал свет."},
@@ -31281,7 +31282,7 @@ const VerseMeta kRuVerses[] = {
     {65U, 22U, 21U, 110U, "Благодать Господа нашего Иисуса Христа со всеми вами. Аминь."},
 };
 
-const ChapterMeta kRuChapters[] = {
+const ChapterMeta kChapters[] = {
     {0U, 1U, 0U, 31U},
     {0U, 2U, 31U, 25U},
     {0U, 3U, 56U, 24U},
@@ -32475,7 +32476,7 @@ const ChapterMeta kRuChapters[] = {
     {65U, 22U, 31253U, 21U},
 };
 
-const BookMeta kRuBooks[] = {
+const BookMeta kBooks[] = {
     {1U, "Бытие", "Быт.", 0U, 50U},
     {2U, "Исход", "Исх.", 50U, 40U},
     {3U, "Левит", "Лев.", 90U, 27U},
@@ -32544,19 +32545,61 @@ const BookMeta kRuBooks[] = {
     {66U, "Откровение", "Откр.", 1169U, 22U},
 };
 
-const BibleDataset kRuDataset = {
-    kRuBooks,
+const BibleDataset kDataset = {
+    kBooks,
     66U,
-    kRuChapters,
+    kChapters,
     1191U,
-    kRuVerses,
+    kVerses,
     31274U,
+    "ru",
+    "Русский",
+    true,
+    false,
+    false,
+};
+
+const UiStrings kUiStrings = {
+    "ru",
+    "Русский",
+    "{0} — Глава {1} из {2}",
+    " [{0}/{1}] {2} — Глава {3}/{4} ({5} {6})",
+    "стих",
+    "←/→ гл  ⇧←/→ кн  ^⇧B/^⇧C  ^⇧F поиск  +/- шрифт  q выход ",
+    " Книги Библии (↑/↓ выбор, Enter переход, Esc отмена) — совпадений: {0}",
+    " {0}. {1} ({2} гл.)",
+    " Поиск: \"{0}\" — найдено: {1}{2} ({3} мс)  [↑/↓ выбор, Enter открыть, Esc назад]",
+    " (частичное)",
+    "  Ничего не найдено. Нажмите Ctrl+Shift+F (или f) для нового поиска, Esc для возврата.",
+    " Номер главы ({0}, 1..{1}): ",
+    " Номер книги (1..{0} или название): ",
+    " Полнотекстовый поиск (Enter — найти, Esc — отмена): ",
+    "Введите число от 1 до {0}",
+    "Допустимы главы от 1 до {0}",
+    "Допустимы книги от 1 до {0}",
+    "Книга не найдена (введите номер 1..66 или часть названия)",
+    "Ошибка: интерактивный режим требует терминал (TTY).\nДля неинтерактивного поиска используйте: bible_search --search \"запрос\"\n",
+    "Неизвестный аргумент: ",
+    "\nИспользуйте --help.\n",
+    "Запрос: \"{0}\" — найдено: {1}{2} ({3} мс)\n",
+    " (частичное совпадение)",
+    "BibleFullSearch — консольная Библия с полнотекстовым поиском (Русский Синодальный перевод)\n\nИспользование:\n  bible_search                     Запустить интерактивный режим\n  bible_search --search \"запрос\"   Выполнить полнотекстовый поиск в stdout\n  bible_search --state <файл>      Указать свой файл сохранения позиции\n  bible_search --lang-info         Показать метаданные встроенного языка\n  bible_search --debug-keys        Показать сырые коды нажатых клавиш (выход: q)\n  bible_search --help              Показать эту справку\n\nГорячие клавиши в интерактивном режиме:\n  → / ←                  Глава вперёд / назад\n  Left Shift + → / ←     Книга вперёд / назад (также ] / [)\n  ↑ / ↓, PgUp / PgDn     Прокрутка текста главы\n  Ctrl+Shift+C (или c)   Ввести номер главы текущей книги\n  Ctrl+Shift+B (или b)   Ввести номер или название книги (1..66)\n  Ctrl+Shift+F (или f,/) Полнотекстовый поиск по всей Библии\n  Ctrl++ / Ctrl+- / ^0   Увеличить / уменьшить / сбросить шрифт (также + / - / 0)\n  n / N                  Следующий / предыдущий результат поиска\n  q / Ctrl+Q             Выход с сохранением позиции и шрифта\n",
+    "возлюбил бог мир",
+    43U,
+    3U,
+    16U,
+    "\"да будет свет\"",
+    3U,
 };
 
 } // namespace
 
-const BibleDataset& get_ru_bible() noexcept {
-    return kRuDataset;
+const BibleDataset& get_bible() noexcept {
+    return kDataset;
+}
+
+const UiStrings& get_ui_strings() noexcept {
+    return kUiStrings;
 }
 
 } // namespace bible

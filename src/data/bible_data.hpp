@@ -22,8 +22,8 @@ struct ChapterMeta {
 
 struct BookMeta {
     uint16_t number;        // 1-based (1..66)
-    const char* name;       // Full Russian book name (UTF-8)
-    const char* short_name; // Short name (UTF-8)
+    const char* name;       // Full localized book name (UTF-8)
+    const char* short_name; // Short localized name (UTF-8)
     uint16_t first_chapter; // index into chapters[]
     uint16_t chapter_count;
 };
@@ -35,6 +35,11 @@ struct BibleDataset {
     uint32_t chapter_count;
     const VerseMeta* verses;
     uint32_t verse_count;
+    const char* lang_code;
+    const char* lang_name;
+    bool use_ru_stemmer;
+    bool is_cjk;
+    bool is_rtl;
 
     const BookMeta& book(uint16_t book_num_1based) const noexcept {
         uint32_t idx = (book_num_1based >= 1 && book_num_1based <= book_count)
@@ -57,6 +62,10 @@ struct BibleDataset {
     }
 };
 
-const BibleDataset& get_ru_bible() noexcept;
+const BibleDataset& get_bible() noexcept;
+
+inline const BibleDataset& get_ru_bible() noexcept {
+    return get_bible();
+}
 
 } // namespace bible

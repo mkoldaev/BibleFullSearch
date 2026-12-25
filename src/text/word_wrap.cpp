@@ -1,4 +1,5 @@
 #include "text/word_wrap.hpp"
+#include "i18n/ui_strings.hpp"
 #include "text/utf8.hpp"
 
 #include <algorithm>
@@ -36,11 +37,16 @@ void split_long_word(std::string_view text, size_t start, size_t len, size_t max
             }
         }
         if (pos == chunk_start) {
-            // Advance at least one code point to guarantee progress
             utf8::decode_next(text, pos);
         }
         out.push_back({chunk_start, pos - chunk_start});
     }
+}
+
+bool is_cjk_closing_punct(char32_t cp) noexcept {
+    return cp == 0x3001 || cp == 0x3002 || cp == 0xFF0C || cp == 0xFF0E ||
+           cp == 0xFF1A || cp == 0xFF1B || cp == 0xFF1F || cp == 0xFF01 ||
+           cp == 0x300D || cp == 0x300F || cp == 0xFF09 || cp == 0x201D || cp == 0x2019;
 }
 
 } // namespace
@@ -51,11 +57,10 @@ std::vector<LineSlice> wrap_utf8_text(std::string_view text, size_t max_cols) {
         max_cols = 4;
     }
 
-    // Tokenize into non-whitespace words, preserving original byte offsets.
+    // Tokenize into non-whitespace words (and individual CJK characters), preserving byte offsets.
     std::vector<WordToken> tokens;
     size_t pos = 0;
     while (pos < text.size()) {
-        // Skip whitespace
         while (pos < text.size()) {
             size_t prev = pos;
             char32_t cp = utf8::decode_next(text, pos);
@@ -76,8 +81,28 @@ std::vector<LineSlice> wrap_utf8_text(std::string_view text, size_t max_cols) {
                 pos = prev;
                 break;
             }
+            if (utf8::is_cjk_ideograph(cp)) {
+                if (wcols > 0) {
+                    // Finish previous Latin/numeric token before CJK character
+                    pos = prev;
+                    break;
+                }
+                wcols += static_cast<size_t>(utf8::codepoint_width(cp));
+                // Keep trailing CJK punctuation attached to this character so lines don't start with '。'
+                while (pos < text.size()) {
+                    size_t p2 = pos;
+                    char32_t next_cp = utf8::decode_next(text, p2);
+                    if (is_cjk_closing_punct(next_cp)) {
+                        pos = p2;
+                        wcols += static_cast<size_t>(utf8::codepoint_width(next_cp));
+                    } else {
+                        break;
+                    }
+                }
+                break;
+            }
             wcols += static_cast<size_t>(utf8::codepoint_width(cp));
-            // Allow clean line break right after hyphen in compound words (e.g. "Рамафаим-Цофима")
+            // Allow clean line break right after hyphen in compound words
             if (cp == '-' && pos < text.size()) {
                 size_t peek = pos;
                 char32_t next_cp = utf8::decode_next(text, peek);
@@ -110,7 +135,6 @@ std::vector<LineSlice> wrap_utf8_text(std::string_view text, size_t max_cols) {
 
         while (i < tokens.size()) {
             const auto& tok = tokens[i];
-            // Calculate exact gap between previous token end and this token start (0 if split at hyphen, else 1)
             size_t gap_cols = (tok.start > line_end) ? 1 : 0;
             if (line_cols + gap_cols + tok.cols <= max_cols) {
                 line_end = tok.start + tok.len;
@@ -135,6 +159,7 @@ std::vector<WrappedLine> layout_chapter(
     std::vector<WrappedLine> lines;
     const auto& book = ds.book(book_num);
     const auto& ch = ds.chapter(book_num, chapter_num);
+    const auto& ui = get_ui_strings();
 
     const size_t safe_width = std::max<size_t>(terminal_width, 20);
     const size_t right_margin = (safe_width > 30) ? 1 : 0;
@@ -145,8 +170,9 @@ std::vector<WrappedLine> layout_chapter(
         WrappedLine hdr;
         hdr.is_header = true;
         hdr.prefix = " ";
-        hdr.text = std::string(book.name) + " — Глава " + std::to_string(ch.chapter_num) +
-                   " из " + std::to_string(book.chapter_count);
+        std::string ch_s = std::to_string(ch.chapter_num);
+        std::string total_s = std::to_string(book.chapter_count);
+        hdr.text = format_ui(ui.chapter_hdr_tpl, {book.name, ch_s, total_s});
         lines.push_back(std::move(hdr));
 
         WrappedLine spacer;
