@@ -16,12 +16,13 @@ CORE_SRCS := \
 
 BUILD_DIR := build
 CORE_OBJS := $(patsubst %.cpp,$(BUILD_DIR)/%.o,$(CORE_SRCS))
+HEADERS := $(wildcard src/*.hpp src/*/*.hpp)
 
 .PHONY: all test clean
 
 all: $(BUILD_DIR)/bible_search
 
-$(BUILD_DIR)/%.o: %.cpp
+$(BUILD_DIR)/%.o: %.cpp $(HEADERS)
 	@mkdir -p $(dir $@)
 	$(CXX) $(CXXFLAGS) -c $< -o $@
 

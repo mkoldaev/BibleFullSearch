@@ -7,10 +7,11 @@
 namespace bible::tui {
 
 enum class FontBackend {
-    None,           // Basic headless TTY / SSH (VT100 DECDHL 2x fallback)
-    MacTerminal,    // Local macOS Terminal.app via AppleScript (real font pt size)
-    KittyOsc66,     // Kitty / Ghostty Text Sizing Protocol (OSC 66, works natively over SSH!)
-    XtermOsc50      // xterm relative font size via OSC 50 (works over SSH too)
+    None,           // Basic headless TTY / SSH without bridge (VT100 DECDHL 2x fallback)
+    MacTerminal,    // Local macOS Terminal.app via AppleScript (real font pt size 8..48)
+    RemoteBridge,   // Remote SSH session connected to macOS Terminal.app font bridge (real pt size 8..48)
+    KittyOsc66,     // Kitty / Ghostty Text Sizing Protocol (OSC 66)
+    XtermOsc50      // xterm relative font size via OSC 50
 };
 
 struct TextScale {
@@ -33,17 +34,20 @@ public:
     static constexpr int kDefaultFontPt = 12;
     static constexpr int kFontStepPt = 2;
     static constexpr int kMinZoomLevel = -4;
-    static constexpr int kMaxZoomLevel = 8;
-    static constexpr int kMaxOsc66Level = 6; // 0=1x, 1=1.25x, 2=1.5x, 3=1.75x, 4=2x, 5=2.5x, 6=3x
+    static constexpr int kMaxZoomLevel = 18;
+    static constexpr int kMaxOsc66Level = 6;
+    static constexpr int kDefaultBridgePort = 47831;
 
     explicit FontZoom(const Terminal& term);
 
-    // Probe active TTY (after Terminal::enter()) to auto-detect OSC 66 over SSH.
+    // Probe active TTY (after Terminal::enter()) if no native/bridge backend was detected.
     void probe_terminal();
 
     FontBackend backend() const noexcept { return backend_; }
     bool supports_native_font() const noexcept {
-        return backend_ == FontBackend::MacTerminal || backend_ == FontBackend::XtermOsc50;
+        return backend_ == FontBackend::MacTerminal ||
+               backend_ == FontBackend::RemoteBridge ||
+               backend_ == FontBackend::XtermOsc50;
     }
 
     TextScale text_scale() const noexcept;
@@ -54,7 +58,7 @@ public:
     // Apply previously saved state at startup.
     void restore(int saved_font_size, int saved_zoom_level);
 
-    // Sync current font size from native terminal (macOS Terminal.app) before saving.
+    // Sync current font size from native terminal (local macOS Terminal.app) before saving.
     void sync_from_terminal();
 
     // Adjust font size (+1 = increase, -1 = decrease). Returns human-readable short status label.
@@ -69,7 +73,7 @@ public:
     const std::string& last_error() const noexcept { return last_error_; }
 
 private:
-    FontBackend detect_backend() const noexcept;
+    FontBackend detect_backend() noexcept;
     bool probe_osc66_support() const;
     int query_native_font_size() const;
     bool apply_native_font_size(int pt);
@@ -78,6 +82,7 @@ private:
     const Terminal& term_;
     FontBackend backend_ = FontBackend::None;
     std::string tty_path_;
+    int bridge_port_ = kDefaultBridgePort;
     int initial_font_size_ = kDefaultFontPt;
     int font_size_ = 0;   // 0 = unchanged / default
     int zoom_level_ = 0;  // relative zoom steps

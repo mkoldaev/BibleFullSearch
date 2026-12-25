@@ -1,11 +1,16 @@
 #include "tui/font_zoom.hpp"
 
 #include <algorithm>
+#include <arpa/inet.h>
+#include <cerrno>
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
 #include <fcntl.h>
+#include <netinet/in.h>
+#include <poll.h>
 #include <string>
+#include <sys/socket.h>
 #include <sys/wait.h>
 #include <unistd.h>
 #include <vector>
@@ -22,6 +27,87 @@ bool env_non_empty(const char* name) noexcept {
 bool env_contains(const char* name, const char* substr) noexcept {
     const char* v = std::getenv(name);
     return v != nullptr && std::strstr(v, substr) != nullptr;
+}
+
+// Fast localhost TCP request to macOS font bridge forwarded over SSH (127.0.0.1:port).
+bool bridge_request(int port, std::string_view cmd, int connect_timeout_ms,
+                    int read_timeout_ms, std::string* reply) {
+    int fd = ::socket(AF_INET, SOCK_STREAM, 0);
+    if (fd < 0) {
+        return false;
+    }
+
+    int flags = ::fcntl(fd, F_GETFL, 0);
+    if (flags >= 0) {
+        ::fcntl(fd, F_SETFL, flags | O_NONBLOCK);
+    }
+
+    struct sockaddr_in addr {};
+    addr.sin_family = AF_INET;
+    addr.sin_port = htons(static_cast<uint16_t>(port));
+    addr.sin_addr.s_addr = htonl(INADDR_LOOPBACK);
+
+    int rc = ::connect(fd, reinterpret_cast<struct sockaddr*>(&addr), sizeof(addr));
+    if (rc < 0) {
+        if (errno != EINPROGRESS) {
+            ::close(fd);
+            return false;
+        }
+        struct pollfd pfd {};
+        pfd.fd = fd;
+        pfd.events = POLLOUT;
+        if (::poll(&pfd, 1, connect_timeout_ms) <= 0) {
+            ::close(fd);
+            return false;
+        }
+        int so_err = 0;
+        socklen_t slen = sizeof(so_err);
+        if (::getsockopt(fd, SOL_SOCKET, SO_ERROR, &so_err, &slen) < 0 || so_err != 0) {
+            ::close(fd);
+            return false;
+        }
+    }
+
+    // Restore blocking mode for simple short send/recv with poll
+    if (flags >= 0) {
+        ::fcntl(fd, F_SETFL, flags);
+    }
+
+    const char* ptr = cmd.data();
+    size_t rem = cmd.size();
+    while (rem > 0) {
+        ssize_t n = ::send(fd, ptr, rem, 0);
+        if (n > 0) {
+            ptr += n;
+            rem -= static_cast<size_t>(n);
+        } else if (n < 0 && errno == EINTR) {
+            continue;
+        } else {
+            ::close(fd);
+            return false;
+        }
+    }
+
+    if (reply) {
+        reply->clear();
+        struct pollfd rpfd {};
+        rpfd.fd = fd;
+        rpfd.events = POLLIN;
+        if (::poll(&rpfd, 1, read_timeout_ms) <= 0) {
+            ::close(fd);
+            return false;
+        }
+        char buf[128];
+        ssize_t n = ::recv(fd, buf, sizeof(buf), 0);
+        if (n <= 0) {
+            ::close(fd);
+            return false;
+        }
+        reply->assign(buf, static_cast<size_t>(n));
+    }
+
+    ::close(fd);
+    return true;
 }
 
 #ifdef __APPLE__
@@ -132,8 +218,14 @@ FontZoom::FontZoom(const Terminal& term) : term_(term) {
     if (const char* tn = ::ttyname(STDIN_FILENO); tn != nullptr && tn[0] != '\0') {
         tty_path_ = tn;
     }
+    if (const char* p = std::getenv("BIBLE_SEARCH_BRIDGE_PORT"); p && p[0] != '\0') {
+        int val = std::atoi(p);
+        if (val > 0 && val < 65536) {
+            bridge_port_ = val;
+        }
+    }
     backend_ = detect_backend();
-    if (backend_ == FontBackend::MacTerminal) {
+    if (backend_ == FontBackend::MacTerminal || backend_ == FontBackend::RemoteBridge) {
         int cur = query_native_font_size();
         if (cur >= kMinFontPt && cur <= kMaxFontPt) {
             initial_font_size_ = cur;
@@ -141,19 +233,33 @@ FontZoom::FontZoom(const Terminal& term) : term_(term) {
     }
 }
 
-FontBackend FontZoom::detect_backend() const noexcept {
+FontBackend FontZoom::detect_backend() noexcept {
     if (env_non_empty("BIBLE_SEARCH_NO_NATIVE_FONT")) {
         return FontBackend::None;
     }
     if (env_non_empty("BIBLE_SEARCH_FORCE_OSC66")) {
         return FontBackend::KittyOsc66;
     }
-#ifdef __APPLE__
     const bool over_ssh = env_non_empty("SSH_CONNECTION") || env_non_empty("SSH_TTY");
+#ifdef __APPLE__
     if (!over_ssh && env_equals("TERM_PROGRAM", "Apple_Terminal")) {
         return FontBackend::MacTerminal;
     }
 #endif
+    // Check forwarded macOS Terminal.app font bridge on 127.0.0.1:47831
+    if (over_ssh) {
+        std::string rep;
+        if (bridge_request(bridge_port_, "GET\n", 40, 1500, &rep)) {
+            try {
+                int pt = std::stoi(rep);
+                if (pt >= kMinFontPt && pt <= kMaxFontPt) {
+                    initial_font_size_ = pt;
+                    return FontBackend::RemoteBridge;
+                }
+            } catch (...) {
+            }
+        }
+    }
     if (env_non_empty("KITTY_WINDOW_ID") || env_contains("TERM", "kitty")) {
         return FontBackend::KittyOsc66;
     }
@@ -167,9 +273,6 @@ bool FontZoom::probe_osc66_support() const {
     if (!term_.is_active()) {
         return false;
     }
-    // Official Kitty Text Sizing Protocol probe:
-    // Move to (1,1), emit 2x space via OSC 66, query cursor position (DSR 6n).
-    // Supporting terminals advance cursor to column 3 (ESC[1;3R); others stay at column 1.
     term_.write_all("\x1b[1;1H\x1b[2K\x1b]66;s=2; \x1b\\\x1b[6n");
 
     std::string resp;
@@ -187,7 +290,6 @@ bool FontZoom::probe_osc66_support() const {
         }
     }
 
-    // Clear probe line
     term_.write_all("\x1b[1;1H\x1b[2K");
 
     auto esc = resp.find("\x1b[");
@@ -221,23 +323,33 @@ void FontZoom::probe_terminal() {
 TextScale FontZoom::text_scale() const noexcept {
     if (backend_ == FontBackend::KittyOsc66) {
         switch (zoom_level_) {
-            case 1: return {true, false, false, 2, 5, 8, 2, 2}; // 1.25x
-            case 2: return {true, false, false, 2, 3, 4, 2, 2}; // 1.50x
-            case 3: return {true, false, false, 2, 7, 8, 2, 2}; // 1.75x
-            case 4: return {true, false, false, 2, 0, 0, 2, 2}; // 2.00x
-            case 5: return {true, false, false, 3, 5, 6, 3, 3}; // 2.50x
-            case 6: return {true, false, false, 3, 0, 0, 3, 3}; // 3.00x
-            default: return {};                                 // 1.00x
+            case 1: return {true, false, false, 2, 5, 8, 2, 2};
+            case 2: return {true, false, false, 2, 3, 4, 2, 2};
+            case 3: return {true, false, false, 2, 7, 8, 2, 2};
+            case 4: return {true, false, false, 2, 0, 0, 2, 2};
+            case 5: return {true, false, false, 3, 5, 6, 3, 3};
+            case 6: return {true, false, false, 3, 0, 0, 3, 3};
+            default: return {};
         }
     }
     if (backend_ == FontBackend::None) {
-        if (zoom_level_ == 1) return {false, true, false, 2, 0, 0, 2, 2}; // DECDHL 2x
-        if (zoom_level_ >= 2) return {false, true, true, 2, 0, 0, 2, 2};  // DECDHL 2x bold
+        if (zoom_level_ == 1) return {false, true, false, 2, 0, 0, 2, 2};
+        if (zoom_level_ >= 2) return {false, true, true, 2, 0, 0, 2, 2};
     }
     return {};
 }
 
 int FontZoom::query_native_font_size() const {
+    if (backend_ == FontBackend::RemoteBridge) {
+        std::string rep;
+        if (bridge_request(bridge_port_, "GET\n", 40, 1500, &rep)) {
+            try {
+                return std::stoi(rep);
+            } catch (...) {
+            }
+        }
+        return 0;
+    }
 #ifdef __APPLE__
     if (backend_ == FontBackend::MacTerminal) {
         std::string script;
@@ -273,6 +385,14 @@ int FontZoom::query_native_font_size() const {
 bool FontZoom::apply_native_font_size(int pt) {
     pt = std::clamp(pt, kMinFontPt, kMaxFontPt);
     last_error_.clear();
+
+    if (backend_ == FontBackend::RemoteBridge) {
+        std::string cmd = "SET " + std::to_string(pt) + "\n";
+        std::string rep;
+        bool ok = bridge_request(bridge_port_, cmd, 40, 3000, &rep);
+        return ok && rep.rfind("OK", 0) == 0;
+    }
+
 #ifdef __APPLE__
     if (backend_ == FontBackend::MacTerminal) {
         std::string target_block;
@@ -356,6 +476,16 @@ void FontZoom::apply_xterm_delta(int delta_steps) const {
 }
 
 void FontZoom::restore(int saved_font_size, int saved_zoom_level) {
+    if (backend_ == FontBackend::MacTerminal || backend_ == FontBackend::RemoteBridge) {
+        zoom_level_ = std::clamp(saved_zoom_level, kMinZoomLevel, kMaxZoomLevel);
+        if (saved_font_size >= kMinFontPt && saved_font_size <= kMaxFontPt) {
+            font_size_ = saved_font_size;
+            apply_native_font_size(font_size_);
+        } else {
+            font_size_ = 0;
+        }
+        return;
+    }
     if (backend_ == FontBackend::KittyOsc66) {
         zoom_level_ = std::clamp(saved_zoom_level, 0, kMaxOsc66Level);
         font_size_ = (saved_font_size >= kMinFontPt && saved_font_size <= kMaxFontPt)
@@ -371,14 +501,6 @@ void FontZoom::restore(int saved_font_size, int saved_zoom_level) {
         return;
     }
     zoom_level_ = std::clamp(saved_zoom_level, kMinZoomLevel, kMaxZoomLevel);
-    if (saved_font_size >= kMinFontPt && saved_font_size <= kMaxFontPt) {
-        font_size_ = saved_font_size;
-        if (backend_ == FontBackend::MacTerminal) {
-            apply_native_font_size(font_size_);
-        }
-    } else {
-        font_size_ = 0;
-    }
     if (backend_ == FontBackend::XtermOsc50 && zoom_level_ != 0) {
         apply_xterm_delta(zoom_level_);
     }
@@ -399,14 +521,14 @@ std::string FontZoom::step(int direction) {
     }
     const int dir = (direction > 0) ? 1 : -1;
 
-    if (backend_ == FontBackend::MacTerminal) {
+    if (backend_ == FontBackend::MacTerminal || backend_ == FontBackend::RemoteBridge) {
         int live = query_native_font_size();
         int base = (live >= kMinFontPt && live <= kMaxFontPt)
                        ? live
                        : ((font_size_ > 0) ? font_size_ : initial_font_size_);
         int target = std::clamp(base + dir * kFontStepPt, kMinFontPt, kMaxFontPt);
         font_size_ = target;
-        zoom_level_ = std::clamp(zoom_level_ + dir, kMinZoomLevel, kMaxZoomLevel);
+        zoom_level_ = (target - kDefaultFontPt) / kFontStepPt;
         apply_native_font_size(font_size_);
         return "Шрифт: " + std::to_string(font_size_) + " pt";
     }
@@ -428,7 +550,6 @@ std::string FontZoom::step(int direction) {
         return "Шрифт xterm: " + std::string(zoom_level_ >= 0 ? "+" : "") + std::to_string(zoom_level_);
     }
 
-    // Basic headless TTY / SSH fallback: VT100 DECDHL 2x
     zoom_level_ = std::clamp(zoom_level_ + dir, 0, 2);
     font_size_ = (zoom_level_ == 0) ? 0 : (zoom_level_ == 1 ? 24 : 28);
     if (zoom_level_ == 0) return "Шрифт: 1x";
@@ -437,7 +558,7 @@ std::string FontZoom::step(int direction) {
 }
 
 std::string FontZoom::reset() {
-    if (backend_ == FontBackend::MacTerminal) {
+    if (backend_ == FontBackend::MacTerminal || backend_ == FontBackend::RemoteBridge) {
         font_size_ = kDefaultFontPt;
         zoom_level_ = 0;
         apply_native_font_size(font_size_);
@@ -454,6 +575,10 @@ std::string FontZoom::reset() {
 std::string FontZoom::status_label() const {
     if (!last_error_.empty()) {
         return "err: " + last_error_;
+    }
+    if (backend_ == FontBackend::MacTerminal || backend_ == FontBackend::RemoteBridge) {
+        int shown = (font_size_ > 0) ? font_size_ : initial_font_size_;
+        return std::to_string(shown) + "pt";
     }
     if (backend_ == FontBackend::KittyOsc66) {
         switch (zoom_level_) {
