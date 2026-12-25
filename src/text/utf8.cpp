@@ -243,7 +243,10 @@ bool is_word_char(char32_t cp) noexcept {
         (cp >= 0xFF3B && cp <= 0xFF40) ||
         (cp >= 0xFF5B && cp <= 0xFF65) ||
         cp == 0x060C || cp == 0x061B || cp == 0x061F || // Arabic comma/semicolon/question
-        cp == 0x0964 || cp == 0x0965) {                 // Devanagari danda
+        (cp >= 0x055A && cp <= 0x055F) || cp == 0x0589 || cp == 0x058A || // Armenian punctuation
+        cp == 0x05BE || cp == 0x05C0 || cp == 0x05C3 || cp == 0x05C6 || cp == 0x05F3 || cp == 0x05F4 || // Hebrew punctuation
+        (cp >= 0x1360 && cp <= 0x1368) || // Ethiopic punctuation
+        cp == 0x0964 || cp == 0x0965) {   // Devanagari danda
         return false;
     }
     return true;

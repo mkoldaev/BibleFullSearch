@@ -100,7 +100,7 @@
     "cli_query_tpl": "Sorgu: \"{0}\" — eşleşme: {1}{2} ({3} ms)\n",
     "cli_partial_tag": " (kısmi eşleşme)",
     "help_text": "BibleFullSearch — tam metin aramalı bağımsız uçbirim Kutsal Kitap okuyucusu (Türkçe)\n\nKullanım:\n  bible_search                     Etkileşimli TUI okuyucuyu başlat\n  bible_search --search \"sorgu\"    Tam metin aramasını stdout'a yazdır\n  bible_search --state <dosya>     Özel durum dosyası kullan\n  bible_search --lang-info         Gömülü dil üst verilerini göster\n  bible_search --debug-keys        Ham tuş kodlarını incele (çıkmak için q)\n  bible_search --help              Bu yardım mesajını göster\n\nEtkileşimli klavye kısayolları:\n  → / ←                  Sonraki / önceki bölüm\n  Left Shift + → / ←     Sonraki / önceki kitap (veya ] / [)\n  ↑ / ↓, PgUp / PgDn     Bölüm metnini kaydır\n  Ctrl+Shift+C (veya c)  Bölüm numarasına git\n  Ctrl+Shift+B (veya b)  Numara (1..66) veya ad ile kitaba git\n  Ctrl+Shift+F (veya f,/) Tüm Kutsal Kitap'ta tam metin araması\n  Ctrl++ / Ctrl+- / ^0   Yazı boyutunu büyüt / küçült / sıfırla (veya + / - / 0)\n  n / N                  Sonraki / önceki arama eşleşmesi\n  q / Ctrl+Q             Okuma konumunu ve yazı boyutunu kaydedip çık\n",
-    "sample_search_query": "tanrı dünya kurtulsun",
+    "sample_search_query": "tanrı dünyayı sevdi",
     "sample_book": 43,
     "sample_chapter": 3,
     "sample_verse": 16,

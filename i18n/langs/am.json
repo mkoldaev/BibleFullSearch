@@ -100,7 +100,7 @@
     "cli_query_tpl": "ጥያቄ: \"{0}\" — ውጤቶች: {1}{2} ({3} ms)\n",
     "cli_partial_tag": " (ከፊል ውጤት)",
     "help_text": "BibleFullSearch — ራሱን የቻለ የተርሚናል መጽሐፍ ቅዱስ አንባቢ ከሙሉ ጽሑፍ ፍለጋ ጋር (አማርኛ)\n\nአጠቃቀም:\n  bible_search                     መስተጋብራዊ TUI አንባቢን ክፈት\n  bible_search --search \"ቃል\"       ሙሉ ጽሑፍ ፍለጋ ወደ stdout አውጣ\n  bible_search --state <ፋይል>      ብጁ የሁኔታ ፋይል ተጠቀም\n  bible_search --lang-info         የተካተተ የቋንቋ መረጃ አሳይ\n  bible_search --debug-keys        ጥሬ የቁልፍ ኮዶችን መርምር (ለመውጣት q)\n  bible_search --help              ይህንን የእገዛ መልእክት አሳይ\n\nመስተጋብራዊ የቁልፍ ሰሌዳ አቋራጮች:\n  → / ←                  ቀጣይ / ቀዳሚ ምዕራፍ\n  Left Shift + → / ←     ቀጣይ / ቀዳሚ መጽሐፍ (እንዲሁም ] / [)\n  ↑ / ↓, PgUp / PgDn     የምዕራፍ ጽሑፍን አንሸራት\n  Ctrl+Shift+C (ወይም c)  ወደ ምዕራፍ ቁጥር ሂድ\n  Ctrl+Shift+B (ወይም b)  በቁጥር (1..66) ወይም በስም ወደ መጽሐፍ ሂድ\n  Ctrl+Shift+F (ወይም f,/) በመላው መጽሐፍ ቅዱስ ውስጥ ሙሉ ጽሑፍ ፈልግ\n  Ctrl++ / Ctrl+- / ^0   የፊደል መጠን አሳድግ / አሳንስ / መልስ (እንዲሁም + / - / 0)\n  n / N                  ቀጣይ / ቀዳሚ የፍለጋ ውጤት\n  q / Ctrl+Q             ውጣ እና የንባብ ቦታንና የፊደል መጠንን አስቀምጥ\n",
-    "sample_search_query": "እግዚአብሔር ዓለም በልጁ",
+    "sample_search_query": "እግዚአብሔር ዓለሙን ሕይወት",
     "sample_book": 43,
     "sample_chapter": 3,
     "sample_verse": 16,
