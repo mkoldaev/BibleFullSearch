@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-hr-v1.0.0",
+  "release_tag": "lang-hr-v1.0.1",
   "branch": "lang/hr",
   "books": [
-    ["Postanak", "Post"],
-    ["Izlazak", "Izl"],
-    ["Levitski zakonik", "Lev"],
-    ["Brojevi", "Br"],
-    ["Ponovljeni zakon", "Pnz"],
-    ["Jošua", "Jš"],
-    ["Suci", "Suci"],
-    ["Ruta", "Rut"],
-    ["1. Samuelova", "1 Sam"],
-    ["2. Samuelova", "2 Sam"],
-    ["1. o Kraljevima", "1 Kr"],
-    ["2. o Kraljevima", "2 Kr"],
-    ["1. Ljetopisa", "1 Ljet"],
-    ["2. Ljetopisa", "2 Ljet"],
-    ["Ezra", "Ezr"],
-    ["Nehemija", "Neh"],
-    ["Estera", "Est"],
-    ["Job", "Job"],
-    ["Psalmi", "Ps"],
-    ["Mudre izreke", "Izr"],
-    ["Propovjednik", "Prop"],
-    ["Pjesma nad pjesmama", "Pj"],
-    ["Izaija", "Iz"],
-    ["Jeremija", "Jr"],
-    ["Tužaljke", "Tuž"],
-    ["Ezekiel", "Ez"],
-    ["Daniel", "Dn"],
-    ["Hošea", "Hoš"],
-    ["Joel", "Jl"],
-    ["Amos", "Am"],
-    ["Obadija", "Ob"],
-    ["Jona", "Jon"],
-    ["Mihej", "Mih"],
-    ["Nahum", "Nah"],
-    ["Habakuk", "Hab"],
-    ["Sefanija", "Sef"],
-    ["Hagaj", "Hag"],
-    ["Zaharija", "Zah"],
-    ["Malahija", "Mal"],
-    ["Matej", "Mt"],
-    ["Marko", "Mk"],
-    ["Luka", "Lk"],
-    ["Ivan", "Iv"],
-    ["Djela apostolska", "Dj"],
-    ["Rimljanima", "Rim"],
-    ["1. Korinćanima", "1 Kor"],
-    ["2. Korinćanima", "2 Kor"],
-    ["Galaćanima", "Gal"],
-    ["Efežanima", "Ef"],
-    ["Filipljanima", "Fil"],
-    ["Kološanima", "Kol"],
-    ["1. Solunjanima", "1 Sol"],
-    ["2. Solunjanima", "2 Sol"],
-    ["1. Timoteju", "1 Tim"],
-    ["2. Timoteju", "2 Tim"],
-    ["Titu", "Tit"],
-    ["Filemonu", "Flm"],
-    ["Hebrejima", "Heb"],
-    ["Jakovljeva", "Jak"],
-    ["1. Petrova", "1 Pt"],
-    ["2. Petrova", "2 Pt"],
-    ["1. Ivanova", "1 Iv"],
-    ["2. Ivanova", "2 Iv"],
-    ["3. Ivanova", "3 Iv"],
-    ["Judina", "Jd"],
-    ["Otkrivenje", "Otk"]
+    [
+      "Postanak",
+      "Post"
+    ],
+    [
+      "Izlazak",
+      "Izl"
+    ],
+    [
+      "Levitski zakonik",
+      "Lev"
+    ],
+    [
+      "Brojevi",
+      "Br"
+    ],
+    [
+      "Ponovljeni zakon",
+      "Pnz"
+    ],
+    [
+      "Jošua",
+      "Jš"
+    ],
+    [
+      "Suci",
+      "Suci"
+    ],
+    [
+      "Ruta",
+      "Rut"
+    ],
+    [
+      "1. Samuelova",
+      "1 Sam"
+    ],
+    [
+      "2. Samuelova",
+      "2 Sam"
+    ],
+    [
+      "1. o Kraljevima",
+      "1 Kr"
+    ],
+    [
+      "2. o Kraljevima",
+      "2 Kr"
+    ],
+    [
+      "1. Ljetopisa",
+      "1 Ljet"
+    ],
+    [
+      "2. Ljetopisa",
+      "2 Ljet"
+    ],
+    [
+      "Ezra",
+      "Ezr"
+    ],
+    [
+      "Nehemija",
+      "Neh"
+    ],
+    [
+      "Estera",
+      "Est"
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Psalmi",
+      "Ps"
+    ],
+    [
+      "Mudre izreke",
+      "Izr"
+    ],
+    [
+      "Propovjednik",
+      "Prop"
+    ],
+    [
+      "Pjesma nad pjesmama",
+      "Pj"
+    ],
+    [
+      "Izaija",
+      "Iz"
+    ],
+    [
+      "Jeremija",
+      "Jr"
+    ],
+    [
+      "Tužaljke",
+      "Tuž"
+    ],
+    [
+      "Ezekiel",
+      "Ez"
+    ],
+    [
+      "Daniel",
+      "Dn"
+    ],
+    [
+      "Hošea",
+      "Hoš"
+    ],
+    [
+      "Joel",
+      "Jl"
+    ],
+    [
+      "Amos",
+      "Am"
+    ],
+    [
+      "Obadija",
+      "Ob"
+    ],
+    [
+      "Jona",
+      "Jon"
+    ],
+    [
+      "Mihej",
+      "Mih"
+    ],
+    [
+      "Nahum",
+      "Nah"
+    ],
+    [
+      "Habakuk",
+      "Hab"
+    ],
+    [
+      "Sefanija",
+      "Sef"
+    ],
+    [
+      "Hagaj",
+      "Hag"
+    ],
+    [
+      "Zaharija",
+      "Zah"
+    ],
+    [
+      "Malahija",
+      "Mal"
+    ],
+    [
+      "Matej",
+      "Mt"
+    ],
+    [
+      "Marko",
+      "Mk"
+    ],
+    [
+      "Luka",
+      "Lk"
+    ],
+    [
+      "Ivan",
+      "Iv"
+    ],
+    [
+      "Djela apostolska",
+      "Dj"
+    ],
+    [
+      "Rimljanima",
+      "Rim"
+    ],
+    [
+      "1. Korinćanima",
+      "1 Kor"
+    ],
+    [
+      "2. Korinćanima",
+      "2 Kor"
+    ],
+    [
+      "Galaćanima",
+      "Gal"
+    ],
+    [
+      "Efežanima",
+      "Ef"
+    ],
+    [
+      "Filipljanima",
+      "Fil"
+    ],
+    [
+      "Kološanima",
+      "Kol"
+    ],
+    [
+      "1. Solunjanima",
+      "1 Sol"
+    ],
+    [
+      "2. Solunjanima",
+      "2 Sol"
+    ],
+    [
+      "1. Timoteju",
+      "1 Tim"
+    ],
+    [
+      "2. Timoteju",
+      "2 Tim"
+    ],
+    [
+      "Titu",
+      "Tit"
+    ],
+    [
+      "Filemonu",
+      "Flm"
+    ],
+    [
+      "Hebrejima",
+      "Heb"
+    ],
+    [
+      "Jakovljeva",
+      "Jak"
+    ],
+    [
+      "1. Petrova",
+      "1 Pt"
+    ],
+    [
+      "2. Petrova",
+      "2 Pt"
+    ],
+    [
+      "1. Ivanova",
+      "1 Iv"
+    ],
+    [
+      "2. Ivanova",
+      "2 Iv"
+    ],
+    [
+      "3. Ivanova",
+      "3 Iv"
+    ],
+    [
+      "Judina",
+      "Jd"
+    ],
+    [
+      "Otkrivenje",
+      "Otk"
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Poglavlje {1} od {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Radnja",
     "tbl_alt": "Zamjenska tipka (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Sljedeće / prethodno poglavlje (prelazi granice knjiga)", "—"],
-      ["`Left Shift + →` / `←`", "Sljedeća / prethodna knjiga", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Pomicanje teksta poglavlja", "`j` / `k`, `Space`, kotačić miša"],
-      ["`Ctrl + Shift + C`", "Idi na broj poglavlja u trenutnoj knjizi", "`c`"],
-      ["`Ctrl + Shift + B`", "Odabir knjige po broju (`1..66`) ili filtriranju naziva uživo", "`b`"],
-      ["`Ctrl + Shift + F`", "Otvori pretragu punog teksta u cijeloj Bibliji", "`f` ili `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Povećaj / smanji / vrati veličinu fonta", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (u rezultatima pretrage)", "Idi na odabrani redak s isticanjem", "—"],
-      ["`n` / `N`", "Sljedeći / prethodni rezultat pretrage", "`r` (povratak na rezultate)"],
-      ["`Esc`", "Zatvori unos / ukloni isticanja", "—"],
-      ["`q` / `Ctrl + Q`", "Izađi i spremi položaj čitanja", "—"]
+      [
+        "`→` / `←`",
+        "Sljedeće / prethodno poglavlje (prelazi granice knjiga)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Sljedeća / prethodna knjiga",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Pomicanje teksta poglavlja",
+        "`j` / `k`, `Space`, kotačić miša"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Idi na broj poglavlja u trenutnoj knjizi",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Odabir knjige po broju (`1..66`) ili filtriranju naziva uživo",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Otvori pretragu punog teksta u cijeloj Bibliji",
+        "`f` ili `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Povećaj / smanji / vrati veličinu fonta",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (u rezultatima pretrage)",
+        "Idi na odabrani redak s isticanjem",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Sljedeći / prethodni rezultat pretrage",
+        "`r` (povratak na rezultate)"
+      ],
+      [
+        "`Esc`",
+        "Zatvori unos / ukloni isticanja",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Izađi i spremi položaj čitanja",
+        "—"
+      ]
     ],
     "zoom_note": "**Skaliranje fonta i podrška terminala**:\n- **Lokalni macOS (`Terminal.app`)**: glatko izvorno skaliranje veličine u točkama (`8..48 pt`, korak `2 pt`) uz očuvanje dimenzija prozora.\n- **Preko SSH-a na Linux u `Ghostty`**: glatki izvorni zum putem `Cmd++` / `Cmd+-` / `Cmd+0` uz trenutni `SIGWINCH` prijelom.\n- **Preko SSH-a na Linux u `Kitty 0.40+`**: 6 glatkih stupnjeva (`1.25x` .. `3x`) putem automatski prepoznatog `OSC 66`.\n- **Lokalni Ubuntu Desktop**: izvorno `pt` skaliranje u `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) i `XTerm` (`OSC 50`).\n- **Obični TTY / SSH**: hardverski VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Instalacija gotovog izdanja (bez kompiliranja)",

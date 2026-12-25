@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-la-v1.0.0",
+  "release_tag": "lang-la-v1.0.1",
   "branch": "lang/la",
   "books": [
-    ["Genesis", "Gn"],
-    ["Exodus", "Ex"],
-    ["Leviticus", "Lv"],
-    ["Numeri", "Nm"],
-    ["Deuteronomium", "Dt"],
-    ["Iosue", "Ios"],
-    ["Iudices", "Idc"],
-    ["Ruth", "Rt"],
-    ["1 Samuelis", "1 Sm"],
-    ["2 Samuelis", "2 Sm"],
-    ["1 Regum", "1 Rg"],
-    ["2 Regum", "2 Rg"],
-    ["1 Paralipomenon", "1 Par"],
-    ["2 Paralipomenon", "2 Par"],
-    ["Esdrae", "Esr"],
-    ["Nehemiae", "Neh"],
-    ["Esther", "Est"],
-    ["Iob", "Iob"],
-    ["Psalmi", "Ps"],
-    ["Proverbia", "Prv"],
-    ["Ecclesiastes", "Ecl"],
-    ["Canticum Canticorum", "Ct"],
-    ["Isaias", "Is"],
-    ["Ieremias", "Ier"],
-    ["Lamentationes", "Lam"],
-    ["Ezechiel", "Ez"],
-    ["Daniel", "Dn"],
-    ["Osee", "Os"],
-    ["Ioel", "Ioel"],
-    ["Amos", "Am"],
-    ["Abdias", "Abd"],
-    ["Ionas", "Ion"],
-    ["Michaeas", "Mi"],
-    ["Nahum", "Na"],
-    ["Habacuc", "Hab"],
-    ["Sophonias", "So"],
-    ["Aggaeus", "Agg"],
-    ["Zacharias", "Za"],
-    ["Malachias", "Ml"],
-    ["Matthaeus", "Mt"],
-    ["Marcus", "Mc"],
-    ["Lucas", "Lc"],
-    ["Ioannes", "Io"],
-    ["Actus Apostolorum", "Act"],
-    ["Ad Romanos", "Rm"],
-    ["1 Ad Corinthios", "1 Cor"],
-    ["2 Ad Corinthios", "2 Cor"],
-    ["Ad Galatas", "Gal"],
-    ["Ad Ephesios", "Eph"],
-    ["Ad Philippenses", "Phil"],
-    ["Ad Colossenses", "Col"],
-    ["1 Ad Thessalonicenses", "1 Th"],
-    ["2 Ad Thessalonicenses", "2 Th"],
-    ["1 Ad Timotheum", "1 Tm"],
-    ["2 Ad Timotheum", "2 Tm"],
-    ["Ad Titum", "Tit"],
-    ["Ad Philemonem", "Phlm"],
-    ["Ad Hebraeos", "Heb"],
-    ["Iacobi", "Iac"],
-    ["1 Petri", "1 Pt"],
-    ["2 Petri", "2 Pt"],
-    ["1 Ioannis", "1 Io"],
-    ["2 Ioannis", "2 Io"],
-    ["3 Ioannis", "3 Io"],
-    ["Iudae", "Iud"],
-    ["Apocalypsis", "Ap"]
+    [
+      "Genesis",
+      "Gn"
+    ],
+    [
+      "Exodus",
+      "Ex"
+    ],
+    [
+      "Leviticus",
+      "Lv"
+    ],
+    [
+      "Numeri",
+      "Nm"
+    ],
+    [
+      "Deuteronomium",
+      "Dt"
+    ],
+    [
+      "Iosue",
+      "Ios"
+    ],
+    [
+      "Iudices",
+      "Idc"
+    ],
+    [
+      "Ruth",
+      "Rt"
+    ],
+    [
+      "1 Samuelis",
+      "1 Sm"
+    ],
+    [
+      "2 Samuelis",
+      "2 Sm"
+    ],
+    [
+      "1 Regum",
+      "1 Rg"
+    ],
+    [
+      "2 Regum",
+      "2 Rg"
+    ],
+    [
+      "1 Paralipomenon",
+      "1 Par"
+    ],
+    [
+      "2 Paralipomenon",
+      "2 Par"
+    ],
+    [
+      "Esdrae",
+      "Esr"
+    ],
+    [
+      "Nehemiae",
+      "Neh"
+    ],
+    [
+      "Esther",
+      "Est"
+    ],
+    [
+      "Iob",
+      "Iob"
+    ],
+    [
+      "Psalmi",
+      "Ps"
+    ],
+    [
+      "Proverbia",
+      "Prv"
+    ],
+    [
+      "Ecclesiastes",
+      "Ecl"
+    ],
+    [
+      "Canticum Canticorum",
+      "Ct"
+    ],
+    [
+      "Isaias",
+      "Is"
+    ],
+    [
+      "Ieremias",
+      "Ier"
+    ],
+    [
+      "Lamentationes",
+      "Lam"
+    ],
+    [
+      "Ezechiel",
+      "Ez"
+    ],
+    [
+      "Daniel",
+      "Dn"
+    ],
+    [
+      "Osee",
+      "Os"
+    ],
+    [
+      "Ioel",
+      "Ioel"
+    ],
+    [
+      "Amos",
+      "Am"
+    ],
+    [
+      "Abdias",
+      "Abd"
+    ],
+    [
+      "Ionas",
+      "Ion"
+    ],
+    [
+      "Michaeas",
+      "Mi"
+    ],
+    [
+      "Nahum",
+      "Na"
+    ],
+    [
+      "Habacuc",
+      "Hab"
+    ],
+    [
+      "Sophonias",
+      "So"
+    ],
+    [
+      "Aggaeus",
+      "Agg"
+    ],
+    [
+      "Zacharias",
+      "Za"
+    ],
+    [
+      "Malachias",
+      "Ml"
+    ],
+    [
+      "Matthaeus",
+      "Mt"
+    ],
+    [
+      "Marcus",
+      "Mc"
+    ],
+    [
+      "Lucas",
+      "Lc"
+    ],
+    [
+      "Ioannes",
+      "Io"
+    ],
+    [
+      "Actus Apostolorum",
+      "Act"
+    ],
+    [
+      "Ad Romanos",
+      "Rm"
+    ],
+    [
+      "1 Ad Corinthios",
+      "1 Cor"
+    ],
+    [
+      "2 Ad Corinthios",
+      "2 Cor"
+    ],
+    [
+      "Ad Galatas",
+      "Gal"
+    ],
+    [
+      "Ad Ephesios",
+      "Eph"
+    ],
+    [
+      "Ad Philippenses",
+      "Phil"
+    ],
+    [
+      "Ad Colossenses",
+      "Col"
+    ],
+    [
+      "1 Ad Thessalonicenses",
+      "1 Th"
+    ],
+    [
+      "2 Ad Thessalonicenses",
+      "2 Th"
+    ],
+    [
+      "1 Ad Timotheum",
+      "1 Tm"
+    ],
+    [
+      "2 Ad Timotheum",
+      "2 Tm"
+    ],
+    [
+      "Ad Titum",
+      "Tit"
+    ],
+    [
+      "Ad Philemonem",
+      "Phlm"
+    ],
+    [
+      "Ad Hebraeos",
+      "Heb"
+    ],
+    [
+      "Iacobi",
+      "Iac"
+    ],
+    [
+      "1 Petri",
+      "1 Pt"
+    ],
+    [
+      "2 Petri",
+      "2 Pt"
+    ],
+    [
+      "1 Ioannis",
+      "1 Io"
+    ],
+    [
+      "2 Ioannis",
+      "2 Io"
+    ],
+    [
+      "3 Ioannis",
+      "3 Io"
+    ],
+    [
+      "Iudae",
+      "Iud"
+    ],
+    [
+      "Apocalypsis",
+      "Ap"
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Caput {1} ex {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Actio",
     "tbl_alt": "Clavis subsidiaria (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Caput sequens / praecedens (trans limites librorum)", "—"],
-      ["`Left Shift + →` / `←`", "Liber sequens / praecedens", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Pervolve textum capitis", "`j` / `k`, `Space`, rota muris"],
-      ["`Ctrl + Shift + C`", "Transi ad numerum capitis in libro praesenti", "`c`"],
-      ["`Ctrl + Shift + B`", "Transi ad librum per numerum (`1..66`) vel filtrum nominis", "`b`"],
-      ["`Ctrl + Shift + F`", "Aperi inquisitionem totius textus per omnia Biblia", "`f` vel `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Auge / minue / restitue magnitudinem typorum", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (in inventis)", "Transi ad versum electum cum illustratione", "—"],
-      ["`n` / `N`", "Inventum sequens / praecedens", "`r` (redi ad inventa)"],
-      ["`Esc`", "Claude fenestram inscriptionis / tolle illustrationes", "—"],
-      ["`q` / `Ctrl + Q`", "Exi et serva locum lectionis", "—"]
+      [
+        "`→` / `←`",
+        "Caput sequens / praecedens (trans limites librorum)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Liber sequens / praecedens",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Pervolve textum capitis",
+        "`j` / `k`, `Space`, rota muris"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Transi ad numerum capitis in libro praesenti",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Transi ad librum per numerum (`1..66`) vel filtrum nominis",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Aperi inquisitionem totius textus per omnia Biblia",
+        "`f` vel `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Auge / minue / restitue magnitudinem typorum",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (in inventis)",
+        "Transi ad versum electum cum illustratione",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Inventum sequens / praecedens",
+        "`r` (redi ad inventa)"
+      ],
+      [
+        "`Esc`",
+        "Claude fenestram inscriptionis / tolle illustrationes",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Exi et serva locum lectionis",
+        "—"
+      ]
     ],
     "zoom_note": "**Magnificatio typorum et subsidium terminalium**:\n- **macOS locale (`Terminal.app`)**: mutatio lenis nativa in punctis (`8..48 pt`, gradu `2 pt`) servatis finibus fenestrae.\n- **Per SSH in Linux cum `Ghostty`**: magnificatio lenis per `Cmd++` / `Cmd+-` / `Cmd+0` cum reformatione `SIGWINCH` statim facta.\n- **Per SSH in Linux cum `Kitty 0.40+`**: sex gradus lenes (`1.25x` .. `3x`) per `OSC 66` sponte detectum sine ponte.\n- **Ubuntu Desktop locale**: mutatio nativa `pt` in `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) et `XTerm` (`OSC 50`).\n- **TTY / SSH simplex**: VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Installatio editionis praeparatae (sine compilatione)",
