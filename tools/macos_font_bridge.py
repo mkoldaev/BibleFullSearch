@@ -92,24 +92,9 @@ def set_terminal_font_size(pt: int) -> bool:
         + TARGET_TAB_APPLESCRIPT
         + "  if targetTab is not missing value then\n"
         + "    set b0 to bounds of targetWin\n"
-        + "    set c0 to number of columns of targetTab\n"
-        + "    set r0 to number of rows of targetTab\n"
-        + "    set f0 to font size of current settings of targetTab\n"
         + f"    set font size of current settings of targetTab to {pt}\n"
         + "    delay 0.06\n"
         + "    set bounds of targetWin to b0\n"
-        + "    delay 0.04\n"
-        + f"    if (f0 is not {pt}) and ((number of columns of targetTab) is c0) and ((number of rows of targetTab) is r0) then\n"
-        + "      try\n"
-        + "        if (id of targetWin) is (id of front window) then\n"
-        + '          tell application "System Events" to tell process "Terminal" to keystroke "0" using command down\n'
-        + "          delay 0.08\n"
-        + f"          set font size of current settings of targetTab to {pt}\n"
-        + "          delay 0.06\n"
-        + "          set bounds of targetWin to b0\n"
-        + "        end if\n"
-        + "      end try\n"
-        + "    end if\n"
         + '    return "ok"\n'
         + "  end if\n"
         + '  return "no_window"\n'
@@ -120,7 +105,7 @@ def set_terminal_font_size(pt: int) -> bool:
             ["osascript", "-e", script],
             capture_output=True,
             text=True,
-            timeout=4.0,
+            timeout=2.0,
         )
         return res.returncode == 0
     except Exception:
@@ -149,8 +134,9 @@ class BridgeServer:
                     conn.sendall(b"ERR\n")
                     return
                 pt = max(8, min(48, pt))
-                ok = set_terminal_font_size(pt)
-                conn.sendall(f"{'OK' if ok else 'ERR'} {pt}\n".encode("utf-8"))
+                self.last_pt = pt
+                conn.sendall(f"OK {pt}\n".encode("utf-8"))
+                threading.Thread(target=set_terminal_font_size, args=(pt,), daemon=True).start()
             else:
                 conn.sendall(b"PONG\n")
         except Exception:
