@@ -17,7 +17,7 @@ struct RawToken {
     std::string lower;
 };
 
-std::vector<RawToken> tokenize_text(std::string_view text) {
+std::vector<RawToken> tokenize_text(std::string_view text, bool split_cjk) {
     std::vector<RawToken> tokens;
     size_t pos = 0;
     while (pos < text.size()) {
@@ -26,13 +26,19 @@ std::vector<RawToken> tokenize_text(std::string_view text) {
         if (!utf8::is_word_char(cp)) {
             continue;
         }
+        if (split_cjk && utf8::is_cjk_ideograph(cp)) {
+            std::string lower;
+            utf8::append_codepoint(lower, utf8::to_lower(cp, true));
+            tokens.push_back({start, pos - start, std::move(lower)});
+            continue;
+        }
         std::string lower;
         utf8::append_codepoint(lower, utf8::to_lower(cp, true));
         size_t end = pos;
         while (pos < text.size()) {
             size_t prev = pos;
             char32_t c2 = utf8::decode_next(text, pos);
-            if (!utf8::is_word_char(c2)) {
+            if (!utf8::is_word_char(c2) || (split_cjk && utf8::is_cjk_ideograph(c2))) {
                 pos = prev;
                 break;
             }
@@ -171,7 +177,7 @@ void SearchEngine::build_index() {
         if ((vid & 0xFF) == 0 && stop_requested_.load(std::memory_order_relaxed)) {
             return;
         }
-        auto tokens = tokenize_text(ds_.verse_text(vid));
+        auto tokens = tokenize_text(ds_.verse_text(vid), ds_.is_cjk);
         doc_len_[vid] = static_cast<uint16_t>(std::min<size_t>(tokens.size(), 65535));
         total_tokens += tokens.size();
 
@@ -180,7 +186,7 @@ void SearchEngine::build_index() {
         for (const auto& tok : tokens) {
             if (tok.lower.empty()) continue;
             verse_exact.insert(tok.lower);
-            std::string st = stem_russian(tok.lower);
+            std::string st = ds_.use_ru_stemmer ? stem_russian(tok.lower) : tok.lower;
             verse_stems[st] += 1;
         }
         for (const auto& [st, tf] : verse_stems) {
@@ -219,6 +225,16 @@ std::vector<SearchEngine::QueryTerm> SearchEngine::parse_terms(std::string_view 
         if (!utf8::is_word_char(cp)) {
             continue;
         }
+        if (ds_.is_cjk && utf8::is_cjk_ideograph(cp)) {
+            std::string lower;
+            utf8::append_codepoint(lower, utf8::to_lower(cp, true));
+            QueryTerm qt;
+            qt.lower = lower;
+            qt.stem = std::move(lower);
+            qt.is_prefix = false;
+            terms.push_back(std::move(qt));
+            continue;
+        }
         std::string lower;
         utf8::append_codepoint(lower, utf8::to_lower(cp, true));
         bool is_prefix = false;
@@ -229,7 +245,7 @@ std::vector<SearchEngine::QueryTerm> SearchEngine::parse_terms(std::string_view 
                 is_prefix = true;
                 break;
             }
-            if (!utf8::is_word_char(c2)) {
+            if (!utf8::is_word_char(c2) || (ds_.is_cjk && utf8::is_cjk_ideograph(c2))) {
                 pos = prev;
                 break;
             }
@@ -239,7 +255,7 @@ std::vector<SearchEngine::QueryTerm> SearchEngine::parse_terms(std::string_view 
         if (!lower.empty()) {
             QueryTerm qt;
             qt.lower = std::move(lower);
-            qt.stem = stem_russian(qt.lower);
+            qt.stem = ds_.use_ru_stemmer ? stem_russian(qt.lower) : qt.lower;
             qt.is_prefix = is_prefix;
             terms.push_back(std::move(qt));
         }
@@ -256,9 +272,9 @@ std::vector<HighlightSpan> SearchEngine::compute_highlights(
         return find_phrase_spans(verse_text, exact_phrase_lower);
     }
     std::vector<HighlightSpan> spans;
-    auto tokens = tokenize_text(verse_text);
+    auto tokens = tokenize_text(verse_text, ds_.is_cjk);
     for (const auto& tok : tokens) {
-        std::string st = stem_russian(tok.lower);
+        std::string st = ds_.use_ru_stemmer ? stem_russian(tok.lower) : tok.lower;
         for (const auto& qt : terms) {
             bool matched = false;
             if (qt.is_prefix) {

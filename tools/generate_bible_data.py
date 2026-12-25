@@ -1,84 +1,14 @@
 #!/usr/bin/env python3
 """
-Генератор встроенного C++ датасета Библии из сгенерированных заголовков
-(lang/ru/gen/Bible1..66.h) или текстовых файлов (lang/ru/1..66/*.txt)
-репозитория mkoldaev/bible50cpp.
+Универсальный генератор встроенного C++20 датасета Библии и локализации TUI
+для любого из 50 языков репозитория mkoldaev/bible50cpp.
 """
 
 import argparse
+import json
 import os
 import re
 import sys
-
-# Синодальный порядок 66 книг в bible50cpp/lang/ru (проверен по 1-м стихам всех 66 книг)
-RU_BOOKS = [
-    ("Бытие", "Быт."),
-    ("Исход", "Исх."),
-    ("Левит", "Лев."),
-    ("Числа", "Чис."),
-    ("Второзаконие", "Втор."),
-    ("Иисус Навин", "Нав."),
-    ("Судьи", "Суд."),
-    ("Руфь", "Руф."),
-    ("1-я Царств", "1 Цар."),
-    ("2-я Царств", "2 Цар."),
-    ("3-я Царств", "3 Цар."),
-    ("4-я Царств", "4 Цар."),
-    ("1-я Паралипоменон", "1 Пар."),
-    ("2-я Паралипоменон", "2 Пар."),
-    ("Ездра", "Ездр."),
-    ("Неемия", "Неем."),
-    ("Есфирь", "Есф."),
-    ("Иов", "Иов."),
-    ("Псалтирь", "Пс."),
-    ("Притчи", "Притч."),
-    ("Екклесиаст", "Еккл."),
-    ("Песнь Песней", "Песн."),
-    ("Исаия", "Ис."),
-    ("Иеремия", "Иер."),
-    ("Плач Иеремии", "Плач."),
-    ("Иезекииль", "Иез."),
-    ("Даниил", "Дан."),
-    ("Осия", "Ос."),
-    ("Иоиль", "Иоил."),
-    ("Амос", "Ам."),
-    ("Авдий", "Авд."),
-    ("Иона", "Ион."),
-    ("Михей", "Мих."),
-    ("Наум", "Наум."),
-    ("Аввакум", "Авв."),
-    ("Софония", "Соф."),
-    ("Аггей", "Агг."),
-    ("Захария", "Зах."),
-    ("Малахия", "Мал."),
-    ("От Матфея", "Мф."),
-    ("От Марка", "Мк."),
-    ("От Луки", "Лк."),
-    ("От Иоанна", "Ин."),
-    ("Деяния", "Деян."),
-    ("Иакова", "Иак."),
-    ("1-е Петра", "1 Пет."),
-    ("2-е Петра", "2 Пет."),
-    ("1-е Иоанна", "1 Ин."),
-    ("2-е Иоанна", "2 Ин."),
-    ("3-е Иоанна", "3 Ин."),
-    ("Иуды", "Иуд."),
-    ("Римлянам", "Рим."),
-    ("1-е Коринфянам", "1 Кор."),
-    ("2-е Коринфянам", "2 Кор."),
-    ("Галатам", "Гал."),
-    ("Ефесянам", "Еф."),
-    ("Филиппийцам", "Флп."),
-    ("Колоссянам", "Кол."),
-    ("1-е Фессалоникийцам", "1 Фес."),
-    ("2-е Фессалоникийцам", "2 Фес."),
-    ("1-е Тимофею", "1 Тим."),
-    ("2-е Тимофею", "2 Тим."),
-    ("Титу", "Тит."),
-    ("Филимону", "Флм."),
-    ("Евреям", "Евр."),
-    ("Откровение", "Откр."),
-]
 
 
 def escape_cpp_string(text: str) -> str:
@@ -100,7 +30,7 @@ def parse_verse_line(line: str, fallback_num: int):
 
 
 def load_from_gen_headers(gen_dir: str):
-    """Читает уже сгенерированные C++ заголовки Bible1.h .. Bible66.h из bible50cpp."""
+    """Читает сгенерированные C++ заголовки Bible1.h .. Bible66.h из bible50cpp."""
     books_chapters = []
     view_re = re.compile(r"static void view(\d+)\(\)\s*\{")
     poem_re = re.compile(r'^\s*\{(\d+),\s*"(.*)"\},\s*$')
@@ -127,12 +57,12 @@ def load_from_gen_headers(gen_dir: str):
                         chapters[cur_ch].append((vnum, vtext))
         ch_nums = sorted(chapters.keys())
         if not ch_nums or ch_nums != list(range(1, len(ch_nums) + 1)):
-            raise ValueError(f"Invalid chapter sequence in {hpath}")
+            raise ValueError(f"Invalid chapter sequence in {hpath}: {ch_nums[:5]}..{ch_nums[-5:]}")
         books_chapters.append([chapters[c] for c in ch_nums])
     return books_chapters
 
 
-def load_from_txt(lang_dir: str):
+def load_from_txt(lang_dir: str, lang_code: str):
     books_chapters = []
     for b in range(1, 67):
         bdir = os.path.join(lang_dir, str(b))
@@ -145,7 +75,7 @@ def load_from_txt(lang_dir: str):
             raise ValueError(f"Invalid chapter files in {bdir}")
         cur_book = []
         for c in chs:
-            path = os.path.join(bdir, f"bible_ru_{b}_{c}.txt")
+            path = os.path.join(bdir, f"bible_{lang_code}_{b}_{c}.txt")
             verses = []
             with open(path, "r", encoding="utf-8") as f:
                 for idx, raw in enumerate(f, 1):
@@ -158,39 +88,42 @@ def load_from_txt(lang_dir: str):
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Generate embedded C++ Russian Bible dataset")
-    parser.add_argument(
-        "--source",
-        required=True,
-        help="Path to bible50cpp/lang/ru directory",
-    )
-    parser.add_argument(
-        "--output",
-        required=True,
-        help="Output path for generated .cpp file",
-    )
-    parser.add_argument(
-        "--mode",
-        choices=["gen", "txt"],
-        default="gen",
-        help="Read from bible50cpp/lang/ru/gen/Bible*.h (default) or raw .txt files",
-    )
+    parser = argparse.ArgumentParser(description="Generate embedded C++ Bible dataset & UI strings")
+    parser.add_argument("--source", required=True, help="Path to bible50cpp/lang/<code> directory")
+    parser.add_argument("--i18n", required=True, help="Path to i18n/langs/<code>.json")
+    parser.add_argument("--output", required=True, help="Output path for generated .cpp file")
+    parser.add_argument("--mode", choices=["gen", "txt"], default="gen")
     args = parser.parse_args()
 
-    if args.mode == "gen":
-        gen_dir = os.path.join(args.source, "gen")
-        books_data = load_from_gen_headers(gen_dir)
-    else:
-        books_data = load_from_txt(args.source)
+    with open(args.i18n, "r", encoding="utf-8") as f:
+        meta = json.load(f)
 
-    assert len(books_data) == len(RU_BOOKS) == 66
+    lang_code = meta["code"]
+    books_meta = meta["books"]
+    if len(books_meta) != 66:
+        raise ValueError(f"Expected 66 books in {args.i18n}, got {len(books_meta)}")
+
+    if args.mode == "gen":
+        books_data = load_from_gen_headers(os.path.join(args.source, "gen"))
+    else:
+        books_data = load_from_txt(args.source, lang_code)
+
+    assert len(books_data) == 66
+
+    # Validate NT book ordering against Bible45 chapter count (5 = James/synodal, 16 = Romans/west)
+    b45_chs = len(books_data[44])
+    expected_order = meta.get("order", "west")
+    if expected_order == "synodal" and b45_chs != 5:
+        raise ValueError(f"{lang_code}: expected synodal order (Bible45=5 ch), got {b45_chs}")
+    if expected_order == "west" and b45_chs != 16:
+        raise ValueError(f"{lang_code}: expected west order (Bible45=16 ch), got {b45_chs}")
 
     books_entries = []
     chapters_entries = []
     verses_entries = []
 
     for b_idx, chapters in enumerate(books_data):
-        name, short_name = RU_BOOKS[b_idx]
+        name, short_name = books_meta[b_idx]
         first_ch = len(chapters_entries)
         books_entries.append((b_idx + 1, name, short_name, first_ch, len(chapters)))
         for c_idx, verses in enumerate(chapters):
@@ -200,48 +133,101 @@ def main():
                 byte_len = len(vtext.encode("utf-8"))
                 verses_entries.append((b_idx, c_idx + 1, vnum, byte_len, vtext))
 
+    ui = meta["ui"]
+
     os.makedirs(os.path.dirname(os.path.abspath(args.output)), exist_ok=True)
     with open(args.output, "w", encoding="utf-8") as out:
-        out.write("// Auto-generated from mkoldaev/bible50cpp (lang/ru). Do not edit manually.\n")
-        out.write('#include "data/bible_data.hpp"\n\n')
+        out.write(f"// Auto-generated from mkoldaev/bible50cpp (lang/{lang_code}). Do not edit manually.\n")
+        out.write('#include "data/bible_data.hpp"\n')
+        out.write('#include "i18n/ui_strings.hpp"\n\n')
         out.write("namespace bible {\nnamespace {\n\n")
 
-        out.write("const VerseMeta kRuVerses[] = {\n")
+        out.write("const VerseMeta kVerses[] = {\n")
         for b_idx, ch_num, v_num, blen, text in verses_entries:
             out.write(
                 f'    {{{b_idx}U, {ch_num}U, {v_num}U, {blen}U, "{escape_cpp_string(text)}"}},\n'
             )
         out.write("};\n\n")
 
-        out.write("const ChapterMeta kRuChapters[] = {\n")
+        out.write("const ChapterMeta kChapters[] = {\n")
         for b_idx, ch_num, first_v, v_cnt in chapters_entries:
             out.write(f"    {{{b_idx}U, {ch_num}U, {first_v}U, {v_cnt}U}},\n")
         out.write("};\n\n")
 
-        out.write("const BookMeta kRuBooks[] = {\n")
+        out.write("const BookMeta kBooks[] = {\n")
         for num, name, sname, first_ch, ch_cnt in books_entries:
             out.write(
                 f'    {{{num}U, "{escape_cpp_string(name)}", "{escape_cpp_string(sname)}", {first_ch}U, {ch_cnt}U}},\n'
             )
         out.write("};\n\n")
 
-        out.write("const BibleDataset kRuDataset = {\n")
-        out.write("    kRuBooks,\n")
+        use_ru = "true" if meta.get("use_ru_stemmer", False) else "false"
+        is_cjk = "true" if meta.get("is_cjk", False) else "false"
+        is_rtl = "true" if meta.get("is_rtl", False) else "false"
+
+        out.write("const BibleDataset kDataset = {\n")
+        out.write("    kBooks,\n")
         out.write(f"    {len(books_entries)}U,\n")
-        out.write("    kRuChapters,\n")
+        out.write("    kChapters,\n")
         out.write(f"    {len(chapters_entries)}U,\n")
-        out.write("    kRuVerses,\n")
+        out.write("    kVerses,\n")
         out.write(f"    {len(verses_entries)}U,\n")
+        out.write(f'    "{escape_cpp_string(lang_code)}",\n')
+        out.write(f'    "{escape_cpp_string(meta["native_name"])}",\n')
+        out.write(f"    {use_ru},\n")
+        out.write(f"    {is_cjk},\n")
+        out.write(f"    {is_rtl},\n")
         out.write("};\n\n")
+
+        out.write("const UiStrings kUiStrings = {\n")
+        str_fields = [
+            ("lang_code", lang_code),
+            ("lang_native_name", meta["native_name"]),
+            ("chapter_hdr_tpl", ui["chapter_hdr_tpl"]),
+            ("status_left_tpl", ui["status_left_tpl"]),
+            ("verse_word", ui["verse_word"]),
+            ("status_hints", ui["status_hints"]),
+            ("book_picker_hdr_tpl", ui["book_picker_hdr_tpl"]),
+            ("book_row_tpl", ui["book_row_tpl"]),
+            ("search_hdr_tpl", ui["search_hdr_tpl"]),
+            ("search_partial_tag", ui["search_partial_tag"]),
+            ("search_no_results", ui["search_no_results"]),
+            ("prompt_chapter_tpl", ui["prompt_chapter_tpl"]),
+            ("prompt_book_tpl", ui["prompt_book_tpl"]),
+            ("prompt_search", ui["prompt_search"]),
+            ("err_enter_num_tpl", ui["err_enter_num_tpl"]),
+            ("err_chapter_range_tpl", ui["err_chapter_range_tpl"]),
+            ("err_book_range_tpl", ui["err_book_range_tpl"]),
+            ("err_book_not_found", ui["err_book_not_found"]),
+            ("err_tty_required", ui["err_tty_required"]),
+            ("err_unknown_arg", ui["err_unknown_arg"]),
+            ("err_use_help", ui["err_use_help"]),
+            ("cli_query_tpl", ui["cli_query_tpl"]),
+            ("cli_partial_tag", ui["cli_partial_tag"]),
+            ("help_text", ui["help_text"]),
+            ("sample_search_query", ui["sample_search_query"]),
+        ]
+        for _fname, val in str_fields:
+            out.write(f'    "{escape_cpp_string(val)}",\n')
+        out.write(f'    {int(ui["sample_book"])}U,\n')
+        out.write(f'    {int(ui["sample_chapter"])}U,\n')
+        out.write(f'    {int(ui["sample_verse"])}U,\n')
+        out.write(f'    "{escape_cpp_string(ui["sample_phrase_query"])}",\n')
+        out.write(f'    {int(ui["sample_phrase_verse"])}U,\n')
+        out.write("};\n\n")
+
         out.write("} // namespace\n\n")
-        out.write("const BibleDataset& get_ru_bible() noexcept {\n")
-        out.write("    return kRuDataset;\n")
+        out.write("const BibleDataset& get_bible() noexcept {\n")
+        out.write("    return kDataset;\n")
+        out.write("}\n\n")
+        out.write("const UiStrings& get_ui_strings() noexcept {\n")
+        out.write("    return kUiStrings;\n")
         out.write("}\n\n")
         out.write("} // namespace bible\n")
 
     print(
-        f"Generated {args.output}: {len(books_entries)} books, "
-        f"{len(chapters_entries)} chapters, {len(verses_entries)} verses (mode={args.mode})"
+        f"Generated {args.output} ({lang_code}): {len(books_entries)} books, "
+        f"{len(chapters_entries)} chapters, {len(verses_entries)} verses (order={expected_order})"
     )
 
 

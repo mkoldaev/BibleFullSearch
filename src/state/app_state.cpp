@@ -1,9 +1,11 @@
 #include "state/app_state.hpp"
+#include "data/bible_data.hpp"
 
 #include <cstdlib>
 #include <filesystem>
 #include <fstream>
 #include <sstream>
+#include <string>
 
 namespace bible {
 
@@ -14,14 +16,16 @@ std::string default_state_file_path() {
         override_path && override_path[0] != '\0') {
         return std::string(override_path);
     }
+    std::string lang = get_bible().lang_code ? get_bible().lang_code : "ru";
+    std::string filename = (lang == "ru") ? "state.conf" : ("state_" + lang + ".conf");
     if (const char* xdg_state = std::getenv("XDG_STATE_HOME");
         xdg_state && xdg_state[0] != '\0') {
-        return (fs::path(xdg_state) / "biblefullsearch" / "state.conf").string();
+        return (fs::path(xdg_state) / "biblefullsearch" / filename).string();
     }
     if (const char* home = std::getenv("HOME"); home && home[0] != '\0') {
-        return (fs::path(home) / ".config" / "biblefullsearch" / "state.conf").string();
+        return (fs::path(home) / ".config" / "biblefullsearch" / filename).string();
     }
-    return ".biblefullsearch_state.conf";
+    return "." + filename;
 }
 
 ReadingState load_state(const BibleDataset& ds, const std::string& path) {

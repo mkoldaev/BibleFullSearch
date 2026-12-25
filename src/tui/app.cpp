@@ -1,4 +1,5 @@
 #include "tui/app.hpp"
+#include "i18n/ui_strings.hpp"
 #include "text/utf8.hpp"
 
 #include <algorithm>
@@ -318,8 +319,7 @@ void App::jump_to_search_hit(size_t idx) {
 
 int App::run() {
     if (!term_.enter()) {
-        std::cerr << "Ошибка: интерактивный режим требует терминал (TTY).\n"
-                  << "Для неинтерактивного поиска используйте: bible_search --search \"запрос\"\n";
+        std::cerr << get_ui_strings().err_tty_required;
         return 1;
     }
 
@@ -513,7 +513,8 @@ void App::handle_chapter_input_key(const KeyEvent& ev) {
             }
             const auto& b = ds_.book(cur_book_);
             if (!is_ascii_digits(input_buf_)) {
-                error_msg_ = "Введите число от 1 до " + std::to_string(b.chapter_count);
+                std::string max_s = std::to_string(b.chapter_count);
+                error_msg_ = format_ui(get_ui_strings().err_enter_num_tpl, {max_s});
                 return;
             }
             unsigned long num = 0;
@@ -523,7 +524,8 @@ void App::handle_chapter_input_key(const KeyEvent& ev) {
                 num = 0;
             }
             if (num < 1 || num > b.chapter_count) {
-                error_msg_ = "Допустимы главы от 1 до " + std::to_string(b.chapter_count);
+                std::string max_s = std::to_string(b.chapter_count);
+                error_msg_ = format_ui(get_ui_strings().err_chapter_range_tpl, {max_s});
                 return;
             }
             go_to(cur_book_, static_cast<uint16_t>(num), 1, 0, false);
@@ -582,7 +584,8 @@ void App::handle_book_input_key(const KeyEvent& ev) {
                     num = 0;
                 }
                 if (num < 1 || num > ds_.book_count) {
-                    error_msg_ = "Допустимы книги от 1 до " + std::to_string(ds_.book_count);
+                    std::string max_s = std::to_string(ds_.book_count);
+                    error_msg_ = format_ui(get_ui_strings().err_book_range_tpl, {max_s});
                     return;
                 }
                 go_to(static_cast<uint16_t>(num), 1, 1, 0, false);
@@ -596,7 +599,7 @@ void App::handle_book_input_key(const KeyEvent& ev) {
                 mode_ = Mode::Reading;
                 error_msg_.clear();
             } else {
-                error_msg_ = "Книга не найдена (введите номер 1..66 или часть названия)";
+                error_msg_ = get_ui_strings().err_book_not_found;
             }
             break;
         }
@@ -914,8 +917,8 @@ void App::render_book_picker_overlay(std::string& out, size_t content_rows, size
     move_to(out, start_row, 1);
     out += clear_1x;
     out += kCyanBold;
-    std::string hdr = " Книги Библии (↑/↓ выбор, Enter переход, Esc отмена) — совпадений: " +
-                      std::to_string(book_candidates_.size());
+    std::string cnt_s = std::to_string(book_candidates_.size());
+    std::string hdr = format_ui(get_ui_strings().book_picker_hdr_tpl, {cnt_s});
     append_padded_line(out, hdr, cols);
     out += kReset;
 
@@ -928,9 +931,10 @@ void App::render_book_picker_overlay(std::string& out, size_t content_rows, size
         }
         uint16_t bnum = book_candidates_[idx];
         const auto& bm = ds_.book(bnum);
-        char line_buf[256];
-        std::snprintf(line_buf, sizeof(line_buf), " %2u. %s (%u гл.)",
-                      bnum, bm.name, bm.chapter_count);
+        char num_pad[8];
+        std::snprintf(num_pad, sizeof(num_pad), "%2u", bnum);
+        std::string ch_s = std::to_string(bm.chapter_count);
+        std::string line_buf = format_ui(get_ui_strings().book_row_tpl, {num_pad, bm.name, ch_s});
         if (idx == book_selected_) {
             out += kSelectedRow;
             append_padded_line(out, line_buf, cols);
@@ -950,16 +954,20 @@ void App::render_search_results(std::string& out, size_t content_rows, size_t co
     move_to(out, 1, 1);
     out += clear_1x;
     out += kCyanBold;
-    char hdr_buf[512];
-    std::snprintf(
-        hdr_buf, sizeof(hdr_buf),
-        " Поиск: \"%s\" — найдено: %zu%s (%.2f мс)  [↑/↓ выбор, Enter открыть, Esc назад]",
-        search_resp_.query.c_str(),
-        search_resp_.total_matches,
-        search_resp_.partial_fallback ? " (частичное)" : "",
-        search_resp_.elapsed_ms
+    const auto& ui = get_ui_strings();
+    char ms_buf[32];
+    std::snprintf(ms_buf, sizeof(ms_buf), "%.2f", search_resp_.elapsed_ms);
+    std::string total_s = std::to_string(search_resp_.total_matches);
+    std::string hdr_str = format_ui(
+        ui.search_hdr_tpl,
+        {
+            search_resp_.query,
+            total_s,
+            search_resp_.partial_fallback ? ui.search_partial_tag : "",
+            ms_buf
+        }
     );
-    out += utf8::truncate(hdr_buf, cols, true);
+    out += utf8::truncate(hdr_str, cols, true);
     out += kReset;
 
     // Divider
@@ -975,7 +983,7 @@ void App::render_search_results(std::string& out, size_t content_rows, size_t co
         if (content_rows >= 4) {
             move_to(out, 4, 1);
             out += clear_1x;
-            out += "  Ничего не найдено. Нажмите Ctrl+Shift+F (или f) для нового поиска, Esc для возврата.";
+            out += ui.search_no_results;
         }
         for (size_t r = 5; r <= content_rows; ++r) {
             move_to(out, r, 1);
@@ -1068,15 +1076,17 @@ void App::render_prompt_bar(std::string& out, size_t row_1based, size_t cols,
     move_to(out, row_1based, 1);
     out += (font_zoom_.backend() == FontBackend::None) ? "\x1b#5\x1b[2K" : "\x1b[2K";
 
+    const auto& ui = get_ui_strings();
     std::string label;
     if (mode_ == Mode::InputChapter) {
         const auto& b = ds_.book(cur_book_);
-        label = " Номер главы (" + std::string(b.name) + ", 1.." +
-                std::to_string(b.chapter_count) + "): ";
+        std::string max_s = std::to_string(b.chapter_count);
+        label = format_ui(ui.prompt_chapter_tpl, {b.name, max_s});
     } else if (mode_ == Mode::InputBook) {
-        label = " Номер книги (1.." + std::to_string(ds_.book_count) + " или название): ";
+        std::string max_s = std::to_string(ds_.book_count);
+        label = format_ui(ui.prompt_book_tpl, {max_s});
     } else if (mode_ == Mode::InputSearch) {
-        label = " Полнотекстовый поиск (Enter — найти, Esc — отмена): ";
+        label = ui.prompt_search;
     }
 
     if (!error_msg_.empty()) {
@@ -1103,16 +1113,22 @@ void App::render_status_bar(std::string& out, size_t row_1based, size_t cols) co
     out += (font_zoom_.backend() == FontBackend::None) ? "\x1b#5\x1b[2K" : "\x1b[2K";
     out += kStatusBar;
 
+    const auto& ui = get_ui_strings();
     const auto& b = ds_.book(cur_book_);
-    char left_buf[256];
-    std::snprintf(left_buf, sizeof(left_buf), " [%u/%u] %s — Глава %u/%u (стих %u)",
-                  b.number, ds_.book_count, b.name, cur_chapter_, b.chapter_count, top_verse_);
-    std::string left(left_buf);
+    std::string bnum_s = std::to_string(b.number);
+    std::string bcnt_s = std::to_string(ds_.book_count);
+    std::string ch_s = std::to_string(cur_chapter_);
+    std::string chcnt_s = std::to_string(b.chapter_count);
+    std::string v_s = std::to_string(top_verse_);
+    std::string left = format_ui(
+        ui.status_left_tpl,
+        {bnum_s, bcnt_s, b.name, ch_s, chcnt_s, ui.verse_word, v_s}
+    );
     if (std::string z = font_zoom_.status_label(); !z.empty()) {
         left += " [" + z + "]";
     }
 
-    std::string right = "←/→ гл  ⇧←/→ кн  ^⇧B/^⇧C  ^⇧F поиск  +/- шрифт  q выход ";
+    std::string right = ui.status_hints;
     size_t lw = utf8::display_width(left);
     size_t rw = utf8::display_width(right);
 

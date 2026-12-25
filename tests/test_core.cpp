@@ -1,4 +1,5 @@
 #include "data/bible_data.hpp"
+#include "i18n/ui_strings.hpp"
 #include "search/ru_stemmer.hpp"
 #include "search/search_engine.hpp"
 #include "state/app_state.hpp"
@@ -35,38 +36,49 @@
 namespace {
 
 void test_dataset() {
-    const auto& ds = bible::get_ru_bible();
+    const auto& ds = bible::get_bible();
     REQUIRE(ds.book_count == 66);
-    REQUIRE(ds.chapter_count == 1191);
-    REQUIRE(ds.verse_count == 31274);
-
-    // Verify Synodal book ordering
-    REQUIRE(std::string(ds.book(1).name) == "Бытие");
-    REQUIRE(std::string(ds.book(19).name) == "Псалтирь");
-    REQUIRE(std::string(ds.book(40).name) == "От Матфея");
-    REQUIRE(std::string(ds.book(45).name) == "Иакова");
-    REQUIRE(std::string(ds.book(52).name) == "Римлянам");
-    REQUIRE(std::string(ds.book(58).name) == "Колоссянам");
-    REQUIRE(std::string(ds.book(66).name) == "Откровение");
+    REQUIRE(ds.chapter_count >= 1180);
+    REQUIRE(ds.verse_count >= 25000);
+    REQUIRE(ds.lang_code != nullptr && ds.lang_code[0] != '\0');
+    REQUIRE(ds.book(1).name != nullptr && ds.book(1).name[0] != '\0');
+    REQUIRE(ds.book(43).name != nullptr && ds.book(43).name[0] != '\0');
+    REQUIRE(ds.book(66).name != nullptr && ds.book(66).name[0] != '\0');
 
     const auto& ch1 = ds.chapter(1, 1);
-    REQUIRE(ch1.verse_count == 31);
+    REQUIRE(ch1.verse_count >= 25);
     std::string_view v1 = ds.verse_text(ch1.first_verse);
-    REQUIRE(v1.find("В начале сотворил Бог небо и землю") != std::string_view::npos);
+    REQUIRE(!v1.empty());
+
+    if (std::string_view(ds.lang_code) == "ru") {
+        REQUIRE(ds.chapter_count == 1191);
+        REQUIRE(ds.verse_count == 31274);
+        REQUIRE(std::string(ds.book(1).name) == "Бытие");
+        REQUIRE(std::string(ds.book(19).name) == "Псалтирь");
+        REQUIRE(std::string(ds.book(40).name) == "От Матфея");
+        REQUIRE(std::string(ds.book(45).name) == "Иакова");
+        REQUIRE(std::string(ds.book(52).name) == "Римлянам");
+        REQUIRE(std::string(ds.book(58).name) == "Колоссянам");
+        REQUIRE(std::string(ds.book(66).name) == "Откровение");
+        REQUIRE(ch1.verse_count == 31);
+        REQUIRE(v1.find("В начале сотворил Бог небо и землю") != std::string_view::npos);
+    }
 }
 
 void test_utf8_and_word_wrap() {
     REQUIRE(bible::utf8::display_width("Бытие") == 5);
     REQUIRE(bible::utf8::display_width("В начале") == 8);
+    REQUIRE(bible::utf8::display_width("起初神创造天地") == 14);
     REQUIRE(bible::utf8::to_lower_string("Четвёртый Ёж", true) == "четвертый еж");
+    REQUIRE(bible::utf8::to_lower_string("Über Österreich", true) == "über österreich");
 
     std::string s = "Бог";
     bible::utf8::pop_back_char(s);
     REQUIRE(s == "Бо");
 
-    const auto& ds = bible::get_ru_bible();
+    const auto& ds = bible::get_bible();
     auto lines = bible::layout_chapter(ds, 1, 1, 40);
-    REQUIRE(lines.size() > 35);
+    REQUIRE(lines.size() > 25);
     for (const auto& wl : lines) {
         if (wl.verse_num > 0) {
             size_t total_w = bible::utf8::display_width(wl.prefix) + bible::utf8::display_width(wl.text);
@@ -81,6 +93,10 @@ void test_utf8_and_word_wrap() {
     REQUIRE(slices.size() >= 3);
     std::string_view sample = "В начале сотворил Бог небо и землю.";
     REQUIRE(sample.substr(slices[0].byte_start, slices[0].byte_len) == "В начале");
+
+    // CJK text without spaces must wrap cleanly within width
+    auto cjk_slices = bible::wrap_utf8_text("神爱世人，甚至将他的独生子赐给他们，叫一切信他的，不至灭亡，反得永生。", 16);
+    REQUIRE(cjk_slices.size() >= 4);
 }
 
 void test_state_persistence() {
@@ -110,39 +126,46 @@ void test_state_persistence() {
 }
 
 void test_search_engine() {
-    const auto& ds = bible::get_ru_bible();
+    const auto& ds = bible::get_bible();
+    const auto& ui = bible::get_ui_strings();
     bible::search::SearchEngine engine(ds);
-    REQUIRE(engine.indexed_terms() > 10000);
+    REQUIRE(engine.indexed_terms() > 1000);
 
-    // Stemming check
-    REQUIRE(bible::search::stem_russian("сотворил") == bible::search::stem_russian("сотворить"));
-
-    // Multi-word search
-    auto r1 = engine.search("возлюбил бог мир");
+    // Native language sample query must find expected verse (e.g. John 3:16)
+    auto r1 = engine.search(ui.sample_search_query);
     REQUIRE(!r1.hits.empty());
-    bool found_john_3_16 = false;
+    bool found_sample = false;
     for (const auto& h : r1.hits) {
-        if (h.book_num == 43 && h.chapter_num == 3 && h.verse_num == 16) {
-            found_john_3_16 = true;
+        if (h.book_num == ui.sample_book && h.chapter_num == ui.sample_chapter &&
+            h.verse_num == ui.sample_verse) {
+            found_sample = true;
             REQUIRE(!h.highlights.empty());
         }
     }
-    REQUIRE(found_john_3_16);
+    REQUIRE(found_sample);
 
-    // Quoted exact phrase search
-    auto r2 = engine.search("\"да будет свет\"");
-    REQUIRE(r2.total_matches == 1);
-    REQUIRE(r2.hits[0].book_num == 1 && r2.hits[0].chapter_num == 1 && r2.hits[0].verse_num == 3);
-
-    // 'ё' / 'е' folding check ("четвертый" finds "день четвёртый" in Gen 1:19)
-    auto r3 = engine.search("день четвертый");
-    bool found_gen_1_19 = false;
-    for (const auto& h : r3.hits) {
-        if (h.book_num == 1 && h.chapter_num == 1 && h.verse_num == 19) {
-            found_gen_1_19 = true;
+    // Quoted exact phrase search in Genesis 1
+    auto r2 = engine.search(ui.sample_phrase_query);
+    REQUIRE(r2.total_matches >= 1);
+    bool found_phrase = false;
+    for (const auto& h : r2.hits) {
+        if (h.book_num == 1 && h.chapter_num == 1 && h.verse_num == ui.sample_phrase_verse) {
+            found_phrase = true;
         }
     }
-    REQUIRE(found_gen_1_19);
+    REQUIRE(found_phrase);
+
+    if (std::string_view(ds.lang_code) == "ru") {
+        REQUIRE(bible::search::stem_russian("сотворил") == bible::search::stem_russian("сотворить"));
+        auto r3 = engine.search("день четвертый");
+        bool found_gen_1_19 = false;
+        for (const auto& h : r3.hits) {
+            if (h.book_num == 1 && h.chapter_num == 1 && h.verse_num == 19) {
+                found_gen_1_19 = true;
+            }
+        }
+        REQUIRE(found_gen_1_19);
+    }
 }
 
 void test_input_parser() {
@@ -327,9 +350,10 @@ void test_native_linux_pty_zoom(const std::filesystem::path& bin_path) {
     };
 
     // Session 1: verify native DECDHL 1x -> 2x -> 2x bold -> SIGWINCH -> 2x -> 1x -> save 2x
+    const std::string book1_name = bible::get_bible().book(1).name;
     run_native([&](int master) {
-        std::string s0 = pty_read_until(master, "Бытие — Глава 1/50", 3000);
-        REQUIRE(s0.find("Бытие — Глава 1/50") != std::string::npos);
+        std::string s0 = pty_read_until(master, book1_name, 3000);
+        REQUIRE(s0.find(book1_name) != std::string::npos);
         // Must NOT silently attach to external bridge (no "[12pt]"/"[24pt]"/"[30pt]")
         REQUIRE(s0.find("pt]") == std::string::npos);
 

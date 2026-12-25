@@ -1,0 +1,138 @@
+name: Build & Publish Language Release
+
+on:
+  push:
+    tags:
+      - "lang-*-v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Language release tag (e.g. lang-en-v1.0.0)"
+        required: true
+        default: "lang-en-v1.0.0"
+
+permissions:
+  contents: write
+
+jobs:
+  build-linux:
+    name: Build & Publish Linux x86_64 (Language Release)
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and test (Linux x86_64)
+        run: |
+          cmake -S . -B build \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_EXE_LINKER_FLAGS="-static-libstdc++ -static-libgcc"
+          cmake --build build -j
+          ctest --test-dir build --output-on-failure
+          LC_ALL=C python3 tests/test_pty.py ./build/bible_search
+          strip build/bible_search
+
+      - name: Package & publish Linux language release assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [[ "${GITHUB_EVENT_NAME}" == "workflow_dispatch" ]]; then
+            TAG="${{ inputs.tag }}"
+          fi
+          LANG_CODE="$(./build/bible_search --lang-info | awk -F= '$1=="lang_code"{print $2}')"
+          LANG_NAME="$(./build/bible_search --lang-info | awk -F= '$1=="lang_name"{print $2}')"
+          PKG="bible_search-${LANG_CODE}-linux-x86_64"
+
+          mkdir -p "dist/${PKG}" release_assets
+          cp build/bible_search "dist/${PKG}/bible_search-${LANG_CODE}"
+          cp README.md "dist/${PKG}/README.md"
+          tar -czf "release_assets/${PKG}.tar.gz" -C dist "${PKG}"
+          cp build/bible_search "release_assets/${PKG}"
+          chmod +x "release_assets/${PKG}"
+          (cd release_assets && sha256sum "${PKG}"* > "SHA256SUMS-${LANG_CODE}-linux-x86_64.txt")
+
+          cat <<EOF > release_notes.md
+          ## BibleFullSearch — ${LANG_NAME} (${LANG_CODE}) — ${TAG}
+
+          Standalone native **C++20** Bible reader with embedded full-text search for **${LANG_NAME}** (\`${LANG_CODE}\`).
+
+          ### Ubuntu / Linux (x86_64)
+          \`\`\`bash
+          curl -fL https://github.com/mkoldaev/BibleFullSearch/releases/download/${TAG}/bible_search-${LANG_CODE}-linux-x86_64 -o bible_search-${LANG_CODE}
+          chmod +x bible_search-${LANG_CODE}
+          ./bible_search-${LANG_CODE}
+          \`\`\`
+
+          ### macOS (Apple Silicon arm64)
+          \`\`\`bash
+          curl -fL https://github.com/mkoldaev/BibleFullSearch/releases/download/${TAG}/bible_search-${LANG_CODE}-macos-arm64 -o bible_search-${LANG_CODE}
+          chmod +x bible_search-${LANG_CODE}
+          xattr -d com.apple.quarantine bible_search-${LANG_CODE} 2>/dev/null || true
+          ./bible_search-${LANG_CODE}
+          \`\`\`
+          EOF
+          sed -i 's/^          //' release_notes.md
+
+          for attempt in 1 2 3 4 5; do
+            if gh release view "${TAG}" --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+              gh release upload "${TAG}" release_assets/* --clobber --repo "${GITHUB_REPOSITORY}"
+              gh release edit "${TAG}" --notes-file release_notes.md --repo "${GITHUB_REPOSITORY}"
+              break
+            else
+              if gh release create "${TAG}" release_assets/* \
+                --title "BibleFullSearch ${LANG_NAME} (${LANG_CODE}) ${TAG}" \
+                --notes-file release_notes.md \
+                --repo "${GITHUB_REPOSITORY}"; then
+                break
+              fi
+              sleep 3
+            fi
+          done
+
+  build-macos:
+    name: Build & Publish macOS arm64 (Language Release)
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and test (macOS arm64)
+        run: |
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+          cmake --build build -j
+          ctest --test-dir build --output-on-failure
+          python3 tests/test_pty.py ./build/bible_search
+          strip build/bible_search
+
+      - name: Package & publish macOS language release assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [[ "${GITHUB_EVENT_NAME}" == "workflow_dispatch" ]]; then
+            TAG="${{ inputs.tag }}"
+          fi
+          LANG_CODE="$(./build/bible_search --lang-info | awk -F= '$1=="lang_code"{print $2}')"
+          LANG_NAME="$(./build/bible_search --lang-info | awk -F= '$1=="lang_name"{print $2}')"
+          PKG="bible_search-${LANG_CODE}-macos-arm64"
+
+          mkdir -p "dist/${PKG}" release_assets
+          cp build/bible_search "dist/${PKG}/bible_search-${LANG_CODE}"
+          cp README.md "dist/${PKG}/README.md"
+          tar -czf "release_assets/${PKG}.tar.gz" -C dist "${PKG}"
+          cp build/bible_search "release_assets/${PKG}"
+          chmod +x "release_assets/${PKG}"
+          (cd release_assets && shasum -a 256 "${PKG}"* > "SHA256SUMS-${LANG_CODE}-macos-arm64.txt")
+
+          for attempt in 1 2 3 4 5; do
+            if gh release view "${TAG}" --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+              gh release upload "${TAG}" release_assets/* --clobber --repo "${GITHUB_REPOSITORY}"
+              break
+            else
+              if gh release create "${TAG}" release_assets/* \
+                --title "BibleFullSearch ${LANG_NAME} (${LANG_CODE}) ${TAG}" \
+                --repo "${GITHUB_REPOSITORY}"; then
+                break
+              fi
+              sleep 3
+            fi
+          done
