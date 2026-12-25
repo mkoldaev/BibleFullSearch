@@ -65,6 +65,7 @@ def main():
             if not args.skip_pty:
                 pty_env = os.environ.copy()
                 pty_env["BIBLE_SEARCH_SKIP_LIVE_BRIDGE"] = "1"
+                pty_env["BIBLE_SEARCH_SKIP_XTERM"] = "1"
                 print("+ python3 tests/test_pty.py ./build/bible_search", flush=True)
                 subprocess.run([sys.executable, "tests/test_pty.py", "./build/bible_search"], cwd=repo, env=pty_env, check=True)
 

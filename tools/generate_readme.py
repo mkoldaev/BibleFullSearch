@@ -139,6 +139,25 @@ def main():
         "",
     ]
 
+    # Add compact index of all 50 language branches from i18n/langs/*.json
+    langs_dir = os.path.dirname(os.path.abspath(args.i18n))
+    all_langs = []
+    for fn in sorted(os.listdir(langs_dir)):
+        if not fn.endswith(".json"):
+            continue
+        m = json.load(open(os.path.join(langs_dir, fn), encoding="utf-8"))
+        c = m["code"]
+        br = m["branch"]
+        tag_ref = m["release_tag"]
+        native = m["native_name"]
+        all_langs.append(
+            f"[`{c}` ({native})](https://github.com/mkoldaev/BibleFullSearch/tree/{br})"
+            f" ([release](https://github.com/mkoldaev/BibleFullSearch/releases/tag/{tag_ref}))"
+        )
+    if all_langs:
+        lines.append(" · ".join(all_langs))
+        lines.append("")
+
     with open(args.output, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
     print(f"Generated {args.output} ({code}: {books} books, {chapters} chapters, {verses} verses)")
