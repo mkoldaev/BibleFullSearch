@@ -118,6 +118,7 @@ private:
     bool xterm_absolute_ = false;   // xterm accepts absolute "face:size=N" (allowFontOps)
 
     bool bridge_port_explicit_ = false;
+    bool decdhl_supported_ = true;
     std::string gnome_profile_path_;
     std::string gnome_font_family_ = "Monospace";
     std::string alacritty_window_id_;
