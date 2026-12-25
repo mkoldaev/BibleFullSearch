@@ -17,7 +17,7 @@ class FontZoom {
 public:
     static constexpr int kMinFontPt = 8;
     static constexpr int kMaxFontPt = 48;
-    static constexpr int kDefaultFontPt = 14;
+    static constexpr int kDefaultFontPt = 12;
     static constexpr int kFontStepPt = 2;
     static constexpr int kMinZoomLevel = -4;
     static constexpr int kMaxZoomLevel = 8;
@@ -33,6 +33,9 @@ public:
     // Apply previously saved state at startup.
     void restore(int saved_font_size, int saved_zoom_level);
 
+    // Sync current font size from native terminal (e.g., if user zoomed via Cmd++/Cmd+-) before saving.
+    void sync_from_terminal();
+
     // Adjust font size (+1 = increase, -1 = decrease). Returns human-readable short status label.
     std::string step(int direction);
 
@@ -42,17 +45,21 @@ public:
     // Short label for status bar (empty when at default).
     std::string status_label() const;
 
+    const std::string& last_error() const noexcept { return last_error_; }
+
 private:
     FontBackend detect_backend() const noexcept;
     int query_native_font_size() const;
-    bool apply_native_font_size(int pt) const;
+    bool apply_native_font_size(int pt);
     void apply_xterm_delta(int delta_steps) const;
 
     const Terminal& term_;
     FontBackend backend_ = FontBackend::None;
+    std::string tty_path_;
     int initial_font_size_ = kDefaultFontPt;
     int font_size_ = 0;   // 0 = unchanged / default
     int zoom_level_ = 0;  // relative zoom steps (-4..+8)
+    std::string last_error_;
 };
 
 } // namespace bible::tui

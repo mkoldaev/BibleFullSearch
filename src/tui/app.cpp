@@ -332,6 +332,7 @@ int App::run() {
         }
     }
 
+    font_zoom_.sync_from_terminal();
     persist_state();
     term_.leave();
     return 0;
@@ -339,8 +340,10 @@ int App::run() {
 
 void App::handle_event(const KeyEvent& ev) {
     if (ev.key == Key::Resize) {
+        font_zoom_.sync_from_terminal();
         term_size_ = term_.size();
         relayout(true);
+        persist_state();
         return;
     }
     if (ev.key == Key::CtrlQ) {
@@ -949,7 +952,7 @@ void App::render_status_bar(std::string& out, size_t row_1based, size_t cols) co
         left += " [" + z + "]";
     }
 
-    std::string right = "←/→ гл  ⇧←/→ кн  ^⇧B/^⇧C  ^⇧F поиск  ^+/^- шрифт  q выход ";
+    std::string right = "←/→ гл  ⇧←/→ кн  ^⇧B/^⇧C  ^⇧F поиск  +/- шрифт  q выход ";
     size_t lw = utf8::display_width(left);
     size_t rw = utf8::display_width(right);
 
