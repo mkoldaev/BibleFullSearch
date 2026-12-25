@@ -108,7 +108,7 @@ def main():
             state_file,
             [
                 (b"\x1b[70;6u", 0.25),                                # Ctrl+Shift+F
-                ("возлюбил бог мир\r".encode("utf-8"), 0.5),          # Execute Russian search
+                ("возлюбил бог мир\r".encode("utf-8"), 2.0),          # Execute Russian search
                 (b"\r", 0.4),                                         # Jump to top result (John 3:16)
                 (b"q", 0.35),
             ],
