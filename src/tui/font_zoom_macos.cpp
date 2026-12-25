@@ -9,6 +9,7 @@
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <dlfcn.h>
 #include <fcntl.h>
 #include <netinet/in.h>
 #include <poll.h>
@@ -35,6 +36,23 @@ bool env_contains(const char* name, const char* substr) noexcept {
 bool env_equals(const char* name, const char* expected) noexcept {
     const char* v = std::getenv(name);
     return v != nullptr && std::string(v) == expected;
+}
+
+bool is_accessibility_trusted() noexcept {
+    void* lib = ::dlopen(
+        "/System/Library/Frameworks/ApplicationServices.framework/ApplicationServices",
+        RTLD_LAZY);
+    if (!lib) {
+        return false;
+    }
+    void* sym = ::dlsym(lib, "AXIsProcessTrusted");
+    if (!sym) {
+        return false;
+    }
+    using Fn = unsigned char (*)();
+    Fn fn = nullptr;
+    std::memcpy(&fn, &sym, sizeof(fn));
+    return fn && (fn() != 0);
 }
 
 bool bridge_request(int port, std::string_view cmd, int connect_timeout_ms,
@@ -417,22 +435,56 @@ bool FontZoom::apply_native_font_size(int pt) {
         }
 
         std::string pt_s = std::to_string(pt);
+        const bool can_clear_override = is_accessibility_trusted();
+        std::string clear_block;
+        if (can_clear_override) {
+            clear_block =
+                "      if (id of targetWin) is (id of front window) then\n"
+                "        try\n"
+                "          tell application \"System Events\" to tell process \"Terminal\" to keystroke \"0\" using command down\n"
+                "          delay 0.08\n"
+                "          set font size of current settings of targetTab to " + pt_s + "\n"
+                "          delay 0.06\n"
+                "          set bounds of targetWin to b0\n"
+                "          delay 0.04\n"
+                "        end try\n"
+                "      end if\n";
+        }
+
         std::string script =
             "tell application \"Terminal\"\n" +
             target_block +
             "  if targetTab is not missing value then\n"
             "    set b0 to bounds of targetWin\n"
+            "    set c0 to number of columns of targetTab\n"
+            "    set r0 to number of rows of targetTab\n"
+            "    set f0 to font size of current settings of targetTab\n"
             "    set font size of current settings of targetTab to " + pt_s + "\n"
             "    delay 0.05\n"
             "    set bounds of targetWin to b0\n"
+            "    delay 0.04\n"
+            "    if (f0 is not " + pt_s + ") and ((number of columns of targetTab) is c0) and ((number of rows of targetTab) is r0) then\n" +
+            clear_block +
+            "      if ((number of columns of targetTab) is c0) and ((number of rows of targetTab) is r0) then\n"
+            "        set font size of current settings of targetTab to f0\n"
+            "        return \"LOCKED\"\n"
+            "      end if\n"
+            "    end if\n"
+            "    return \"OK\"\n"
             "  end if\n"
             "end tell";
 
+        std::string out;
         std::string err;
-        bool ok = run_exec_capture({"osascript", "-e", script.c_str()}, nullptr, &err);
+        bool ok = run_exec_capture({"osascript", "-e", script.c_str()}, &out, &err);
         if (!ok && !err.empty()) {
             while (!err.empty() && (err.back() == '\n' || err.back() == '\r')) err.pop_back();
             last_error_ = err;
+            return false;
+        }
+        if (out.find("LOCKED") != std::string::npos) {
+            last_error_ = "нажмите ⌘0 в Terminal";
+            return false;
         }
         return ok;
     }
@@ -507,9 +559,11 @@ std::string FontZoom::step(int direction) {
             }
         }
         int target = std::clamp(base + dir * kFontStepPt, kMinFontPt, kMaxFontPt);
+        if (!apply_native_font_size(target) && !last_error_.empty()) {
+            return "Terminal: " + last_error_ + " (сброс ⌘+/⌘-)";
+        }
         font_size_ = target;
         zoom_level_ = (target - kDefaultFontPt) / kFontStepPt;
-        apply_native_font_size(font_size_);
         return "Шрифт: " + std::to_string(font_size_) + " pt";
     }
 
@@ -539,9 +593,11 @@ std::string FontZoom::step(int direction) {
 
 std::string FontZoom::reset() {
     if (backend_ == FontBackend::MacTerminal || backend_ == FontBackend::RemoteBridge) {
+        if (!apply_native_font_size(kDefaultFontPt) && !last_error_.empty()) {
+            return "Terminal: " + last_error_ + " (сброс ⌘+/⌘-)";
+        }
         font_size_ = kDefaultFontPt;
         zoom_level_ = 0;
-        apply_native_font_size(font_size_);
         return "Шрифт сброшен: " + std::to_string(font_size_) + " pt";
     }
     if (backend_ == FontBackend::XtermOsc50 && zoom_level_ != 0) {
