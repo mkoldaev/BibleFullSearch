@@ -798,7 +798,8 @@ FontBackend FontZoom::detect_backend() noexcept {
         }
     }
 
-    if (env_non_empty("KITTY_WINDOW_ID") || env_contains("TERM", "kitty")) {
+    if (env_non_empty("KITTY_WINDOW_ID") || env_contains("TERM", "kitty") ||
+        env_contains("TERM", "ghostty") || env_non_empty("GHOSTTY_RESOURCES_DIR")) {
         return FontBackend::KittyOsc66;
     }
     if (env_non_empty("XTERM_VERSION")) {
@@ -813,8 +814,9 @@ bool FontZoom::probe_osc66_support() const {
     }
     term_.write_all("\x1b[1;1H\x1b[2K\x1b]66;s=2; \x1b\\\x1b[6n");
 
+    const int max_iters = (env_non_empty("SSH_CONNECTION") || env_non_empty("SSH_TTY")) ? 20 : 6;
     std::string resp;
-    for (int iter = 0; iter < 6; ++iter) {
+    for (int iter = 0; iter < max_iters; ++iter) {
         if (term_.poll_input(25) <= 0) {
             if (!resp.empty()) break;
             continue;
