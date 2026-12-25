@@ -369,10 +369,10 @@ void test_native_linux_pty_zoom(const std::filesystem::path& bin_path) {
         REQUIRE(s2.find("\x1b#3") != std::string::npos);
         REQUIRE(s2.find("\x1b[1m") != std::string::npos);
 
-        // Real kernel SIGWINCH resize to 54x18
+        // Real kernel SIGWINCH resize to 66x18
         struct winsize ws2 {};
         ws2.ws_row = 18;
-        ws2.ws_col = 54;
+        ws2.ws_col = 66;
         REQUIRE(::ioctl(master, TIOCSWINSZ, &ws2) == 0);
         std::string s_winch = pty_read_until(master, "[2x bold]", 2000);
         REQUIRE(s_winch.find("\x1b[18;1H") != std::string::npos);

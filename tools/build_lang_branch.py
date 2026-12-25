@@ -85,6 +85,7 @@ def main():
                 if args.tag:
                     run(["git", "push", "origin", tag_name], cwd=repo)
     finally:
+        run(["git", "checkout", "--", "README.md", "src/data/bible_lang_data.cpp"], cwd=repo, check=False)
         run(["git", "checkout", orig_branch], cwd=repo, check=False)
         nproc = str(os.cpu_count() or 4)
         run(["make", f"-j{nproc}", "build/bible_search"], cwd=repo, check=False)
