@@ -798,13 +798,12 @@ FontBackend FontZoom::detect_backend() noexcept {
         }
     }
 
-    if (env_non_empty("KITTY_WINDOW_ID") || env_contains("TERM", "kitty") ||
-        env_contains("TERM", "ghostty") || env_non_empty("GHOSTTY_RESOURCES_DIR")) {
-        return FontBackend::KittyOsc66;
-    }
     if (env_non_empty("XTERM_VERSION")) {
         return FontBackend::XtermOsc50;
     }
+    // OSC 66 (Kitty Text Sizing Protocol) is never assumed blindly by TERM name:
+    // probe_terminal() actively verifies cursor advance (col >= 3) so terminals
+    // that swallow OSC 66 without rendering (e.g. Ghostty 1.4) never lose text.
     return FontBackend::None;
 }
 
