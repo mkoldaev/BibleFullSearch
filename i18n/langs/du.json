@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-du-v1.0.0",
+  "release_tag": "lang-du-v1.0.1",
   "branch": "lang/du",
   "books": [
-    ["Genesis", "Gen."],
-    ["Exodus", "Ex."],
-    ["Leviticus", "Lev."],
-    ["Numeri", "Num."],
-    ["Deuteronomium", "Deut."],
-    ["Jozua", "Joz."],
-    ["Richteren", "Richt."],
-    ["Ruth", "Ruth"],
-    ["1 Samuël", "1 Sam."],
-    ["2 Samuël", "2 Sam."],
-    ["1 Koningen", "1 Kon."],
-    ["2 Koningen", "2 Kon."],
-    ["1 Kronieken", "1 Kron."],
-    ["2 Kronieken", "2 Kron."],
-    ["Ezra", "Ezra"],
-    ["Nehemia", "Neh."],
-    ["Esther", "Est."],
-    ["Job", "Job"],
-    ["Psalmen", "Ps."],
-    ["Spreuken", "Spr."],
-    ["Prediker", "Pred."],
-    ["Hooglied", "Hoogl."],
-    ["Jesaja", "Jes."],
-    ["Jeremia", "Jer."],
-    ["Klaagliederen", "Klaagl."],
-    ["Ezechiël", "Ez."],
-    ["Daniël", "Dan."],
-    ["Hosea", "Hos."],
-    ["Joël", "Joël"],
-    ["Amos", "Amos"],
-    ["Obadja", "Ob."],
-    ["Jona", "Jona"],
-    ["Micha", "Mi."],
-    ["Nahum", "Nah."],
-    ["Habakuk", "Hab."],
-    ["Zefanja", "Zef."],
-    ["Haggai", "Hag."],
-    ["Zacharia", "Zach."],
-    ["Maleachi", "Mal."],
-    ["Mattheüs", "Matt."],
-    ["Markus", "Mark."],
-    ["Lukas", "Luk."],
-    ["Johannes", "Joh."],
-    ["Handelingen", "Hand."],
-    ["Romeinen", "Rom."],
-    ["1 Korinthe", "1 Kor."],
-    ["2 Korinthe", "2 Kor."],
-    ["Galaten", "Gal."],
-    ["Efeze", "Ef."],
-    ["Filippenzen", "Fil."],
-    ["Kolossenzen", "Kol."],
-    ["1 Thessalonicenzen", "1 Thess."],
-    ["2 Thessalonicenzen", "2 Thess."],
-    ["1 Timotheüs", "1 Tim."],
-    ["2 Timotheüs", "2 Tim."],
-    ["Titus", "Tit."],
-    ["Filemon", "Filem."],
-    ["Hebreeën", "Hebr."],
-    ["Jakobus", "Jak."],
-    ["1 Petrus", "1 Petr."],
-    ["2 Petrus", "2 Petr."],
-    ["1 Johannes", "1 Joh."],
-    ["2 Johannes", "2 Joh."],
-    ["3 Johannes", "3 Joh."],
-    ["Judas", "Jud."],
-    ["Openbaring", "Openb."]
+    [
+      "Genesis",
+      "Gen."
+    ],
+    [
+      "Exodus",
+      "Ex."
+    ],
+    [
+      "Leviticus",
+      "Lev."
+    ],
+    [
+      "Numeri",
+      "Num."
+    ],
+    [
+      "Deuteronomium",
+      "Deut."
+    ],
+    [
+      "Jozua",
+      "Joz."
+    ],
+    [
+      "Richteren",
+      "Richt."
+    ],
+    [
+      "Ruth",
+      "Ruth"
+    ],
+    [
+      "1 Samuël",
+      "1 Sam."
+    ],
+    [
+      "2 Samuël",
+      "2 Sam."
+    ],
+    [
+      "1 Koningen",
+      "1 Kon."
+    ],
+    [
+      "2 Koningen",
+      "2 Kon."
+    ],
+    [
+      "1 Kronieken",
+      "1 Kron."
+    ],
+    [
+      "2 Kronieken",
+      "2 Kron."
+    ],
+    [
+      "Ezra",
+      "Ezra"
+    ],
+    [
+      "Nehemia",
+      "Neh."
+    ],
+    [
+      "Esther",
+      "Est."
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Psalmen",
+      "Ps."
+    ],
+    [
+      "Spreuken",
+      "Spr."
+    ],
+    [
+      "Prediker",
+      "Pred."
+    ],
+    [
+      "Hooglied",
+      "Hoogl."
+    ],
+    [
+      "Jesaja",
+      "Jes."
+    ],
+    [
+      "Jeremia",
+      "Jer."
+    ],
+    [
+      "Klaagliederen",
+      "Klaagl."
+    ],
+    [
+      "Ezechiël",
+      "Ez."
+    ],
+    [
+      "Daniël",
+      "Dan."
+    ],
+    [
+      "Hosea",
+      "Hos."
+    ],
+    [
+      "Joël",
+      "Joël"
+    ],
+    [
+      "Amos",
+      "Amos"
+    ],
+    [
+      "Obadja",
+      "Ob."
+    ],
+    [
+      "Jona",
+      "Jona"
+    ],
+    [
+      "Micha",
+      "Mi."
+    ],
+    [
+      "Nahum",
+      "Nah."
+    ],
+    [
+      "Habakuk",
+      "Hab."
+    ],
+    [
+      "Zefanja",
+      "Zef."
+    ],
+    [
+      "Haggai",
+      "Hag."
+    ],
+    [
+      "Zacharia",
+      "Zach."
+    ],
+    [
+      "Maleachi",
+      "Mal."
+    ],
+    [
+      "Mattheüs",
+      "Matt."
+    ],
+    [
+      "Markus",
+      "Mark."
+    ],
+    [
+      "Lukas",
+      "Luk."
+    ],
+    [
+      "Johannes",
+      "Joh."
+    ],
+    [
+      "Handelingen",
+      "Hand."
+    ],
+    [
+      "Romeinen",
+      "Rom."
+    ],
+    [
+      "1 Korinthe",
+      "1 Kor."
+    ],
+    [
+      "2 Korinthe",
+      "2 Kor."
+    ],
+    [
+      "Galaten",
+      "Gal."
+    ],
+    [
+      "Efeze",
+      "Ef."
+    ],
+    [
+      "Filippenzen",
+      "Fil."
+    ],
+    [
+      "Kolossenzen",
+      "Kol."
+    ],
+    [
+      "1 Thessalonicenzen",
+      "1 Thess."
+    ],
+    [
+      "2 Thessalonicenzen",
+      "2 Thess."
+    ],
+    [
+      "1 Timotheüs",
+      "1 Tim."
+    ],
+    [
+      "2 Timotheüs",
+      "2 Tim."
+    ],
+    [
+      "Titus",
+      "Tit."
+    ],
+    [
+      "Filemon",
+      "Filem."
+    ],
+    [
+      "Hebreeën",
+      "Hebr."
+    ],
+    [
+      "Jakobus",
+      "Jak."
+    ],
+    [
+      "1 Petrus",
+      "1 Petr."
+    ],
+    [
+      "2 Petrus",
+      "2 Petr."
+    ],
+    [
+      "1 Johannes",
+      "1 Joh."
+    ],
+    [
+      "2 Johannes",
+      "2 Joh."
+    ],
+    [
+      "3 Johannes",
+      "3 Joh."
+    ],
+    [
+      "Judas",
+      "Jud."
+    ],
+    [
+      "Openbaring",
+      "Openb."
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Hoofdstuk {1} van {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Actie",
     "tbl_alt": "Alternatieve toets (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Volgend / vorig hoofdstuk (over boekgrenzen heen)", "—"],
-      ["`Left Shift + →` / `←`", "Volgend / vorig boek", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Blader door de hoofdstuktekst", "`j` / `k`, `Space`, muiswiel"],
-      ["`Ctrl + Shift + C`", "Ga naar hoofdstuknummer in het huidige boek", "`c`"],
-      ["`Ctrl + Shift + B`", "Ga naar boek op nummer (`1..66`) of live naamfilter", "`b`"],
-      ["`Ctrl + Shift + F`", "Open volledige tekstzoekfunctie door de hele Bijbel", "`f` of `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Lettergrootte vergroten / verkleinen / herstellen", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (in zoekresultaten)", "Ga naar het geselecteerde vers met markering", "—"],
-      ["`n` / `N`", "Volgende / vorige zoektreffer", "`r` (terug naar resultaten)"],
-      ["`Esc`", "Invoerbalk sluiten / markering wissen", "—"],
-      ["`q` / `Ctrl + Q`", "Afsluiten en leespositie opslaan", "—"]
+      [
+        "`→` / `←`",
+        "Volgend / vorig hoofdstuk (over boekgrenzen heen)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Volgend / vorig boek",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Blader door de hoofdstuktekst",
+        "`j` / `k`, `Space`, muiswiel"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Ga naar hoofdstuknummer in het huidige boek",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Ga naar boek op nummer (`1..66`) of live naamfilter",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Open volledige tekstzoekfunctie door de hele Bijbel",
+        "`f` of `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Lettergrootte vergroten / verkleinen / herstellen",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (in zoekresultaten)",
+        "Ga naar het geselecteerde vers met markering",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Volgende / vorige zoektreffer",
+        "`r` (terug naar resultaten)"
+      ],
+      [
+        "`Esc`",
+        "Invoerbalk sluiten / markering wissen",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Afsluiten en leespositie opslaan",
+        "—"
+      ]
     ],
     "zoom_note": "**Lettergrootteschaal & terminalondersteuning**:\n- **Lokaal op macOS (`Terminal.app`)**: vloeiende natieve puntgrootteschaal (`8..48 pt`, stap `2 pt`) met behoud van vensterafmetingen.\n- **Via SSH naar Linux in `Ghostty`**: vloeiend natief zoomen met `Cmd++` / `Cmd+-` / `Cmd+0` en directe `SIGWINCH`-herindeling.\n- **Via SSH naar Linux in `Kitty 0.40+`**: 6 vloeiende stappen (`1.25x` .. `3x`) via automatisch gedetecteerde `OSC 66` zonder brug.\n- **Lokaal op Ubuntu Desktop**: natieve `pt`-schaling in `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) en `XTerm` (`OSC 50`).\n- **Gewone TTY / SSH**: hardware-VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Vooraf gebouwde release installeren (zonder compileren)",

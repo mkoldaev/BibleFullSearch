@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-sv-v1.0.0",
+  "release_tag": "lang-sv-v1.0.1",
   "branch": "lang/sv",
   "books": [
-    ["Första Moseboken", "1 Mos."],
-    ["Andra Moseboken", "2 Mos."],
-    ["Tredje Moseboken", "3 Mos."],
-    ["Fjärde Moseboken", "4 Mos."],
-    ["Femte Moseboken", "5 Mos."],
-    ["Josua", "Jos."],
-    ["Domarboken", "Dom."],
-    ["Rut", "Rut"],
-    ["Första Samuelsboken", "1 Sam."],
-    ["Andra Samuelsboken", "2 Sam."],
-    ["Första Kungaboken", "1 Kung."],
-    ["Andra Kungaboken", "2 Kung."],
-    ["Första Krönikeboken", "1 Krön."],
-    ["Andra Krönikeboken", "2 Krön."],
-    ["Esra", "Esr."],
-    ["Nehemja", "Neh."],
-    ["Ester", "Est."],
-    ["Job", "Job"],
-    ["Psaltaren", "Ps."],
-    ["Ordspråksboken", "Ords."],
-    ["Predikaren", "Pred."],
-    ["Höga Visan", "Höga V."],
-    ["Jesaja", "Jes."],
-    ["Jeremia", "Jer."],
-    ["Klagovisorna", "Klag."],
-    ["Hesekiel", "Hes."],
-    ["Daniel", "Dan."],
-    ["Hosea", "Hos."],
-    ["Joel", "Joel"],
-    ["Amos", "Am."],
-    ["Obadja", "Ob."],
-    ["Jona", "Jon."],
-    ["Mika", "Mik."],
-    ["Nahum", "Nah."],
-    ["Habackuk", "Hab."],
-    ["Sefanja", "Sef."],
-    ["Haggai", "Hagg."],
-    ["Sakarja", "Sak."],
-    ["Malaki", "Mal."],
-    ["Matteusevangeliet", "Matt."],
-    ["Markusevangeliet", "Mark."],
-    ["Lukasevangeliet", "Luk."],
-    ["Johannesevangeliet", "Joh."],
-    ["Apostlagärningarna", "Apg."],
-    ["Romarbrevet", "Rom."],
-    ["Första Korinthierbrevet", "1 Kor."],
-    ["Andra Korinthierbrevet", "2 Kor."],
-    ["Galaterbrevet", "Gal."],
-    ["Efesierbrevet", "Ef."],
-    ["Filipperbrevet", "Fil."],
-    ["Kolosserbrevet", "Kol."],
-    ["Första Thessalonikerbrevet", "1 Thess."],
-    ["Andra Thessalonikerbrevet", "2 Thess."],
-    ["Första Timotheosbrevet", "1 Tim."],
-    ["Andra Timotheosbrevet", "2 Tim."],
-    ["Titusbrevet", "Tit."],
-    ["Filemonbrevet", "Filem."],
-    ["Hebreerbrevet", "Hebr."],
-    ["Jakobsbrevet", "Jak."],
-    ["Första Petrusbrevet", "1 Petr."],
-    ["Andra Petrusbrevet", "2 Petr."],
-    ["Första Johannesbrevet", "1 Joh."],
-    ["Andra Johannesbrevet", "2 Joh."],
-    ["Tredje Johannesbrevet", "3 Joh."],
-    ["Judasbrevet", "Jud."],
-    ["Uppenbarelseboken", "Upp."]
+    [
+      "Första Moseboken",
+      "1 Mos."
+    ],
+    [
+      "Andra Moseboken",
+      "2 Mos."
+    ],
+    [
+      "Tredje Moseboken",
+      "3 Mos."
+    ],
+    [
+      "Fjärde Moseboken",
+      "4 Mos."
+    ],
+    [
+      "Femte Moseboken",
+      "5 Mos."
+    ],
+    [
+      "Josua",
+      "Jos."
+    ],
+    [
+      "Domarboken",
+      "Dom."
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "Första Samuelsboken",
+      "1 Sam."
+    ],
+    [
+      "Andra Samuelsboken",
+      "2 Sam."
+    ],
+    [
+      "Första Kungaboken",
+      "1 Kung."
+    ],
+    [
+      "Andra Kungaboken",
+      "2 Kung."
+    ],
+    [
+      "Första Krönikeboken",
+      "1 Krön."
+    ],
+    [
+      "Andra Krönikeboken",
+      "2 Krön."
+    ],
+    [
+      "Esra",
+      "Esr."
+    ],
+    [
+      "Nehemja",
+      "Neh."
+    ],
+    [
+      "Ester",
+      "Est."
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Psaltaren",
+      "Ps."
+    ],
+    [
+      "Ordspråksboken",
+      "Ords."
+    ],
+    [
+      "Predikaren",
+      "Pred."
+    ],
+    [
+      "Höga Visan",
+      "Höga V."
+    ],
+    [
+      "Jesaja",
+      "Jes."
+    ],
+    [
+      "Jeremia",
+      "Jer."
+    ],
+    [
+      "Klagovisorna",
+      "Klag."
+    ],
+    [
+      "Hesekiel",
+      "Hes."
+    ],
+    [
+      "Daniel",
+      "Dan."
+    ],
+    [
+      "Hosea",
+      "Hos."
+    ],
+    [
+      "Joel",
+      "Joel"
+    ],
+    [
+      "Amos",
+      "Am."
+    ],
+    [
+      "Obadja",
+      "Ob."
+    ],
+    [
+      "Jona",
+      "Jon."
+    ],
+    [
+      "Mika",
+      "Mik."
+    ],
+    [
+      "Nahum",
+      "Nah."
+    ],
+    [
+      "Habackuk",
+      "Hab."
+    ],
+    [
+      "Sefanja",
+      "Sef."
+    ],
+    [
+      "Haggai",
+      "Hagg."
+    ],
+    [
+      "Sakarja",
+      "Sak."
+    ],
+    [
+      "Malaki",
+      "Mal."
+    ],
+    [
+      "Matteusevangeliet",
+      "Matt."
+    ],
+    [
+      "Markusevangeliet",
+      "Mark."
+    ],
+    [
+      "Lukasevangeliet",
+      "Luk."
+    ],
+    [
+      "Johannesevangeliet",
+      "Joh."
+    ],
+    [
+      "Apostlagärningarna",
+      "Apg."
+    ],
+    [
+      "Romarbrevet",
+      "Rom."
+    ],
+    [
+      "Första Korinthierbrevet",
+      "1 Kor."
+    ],
+    [
+      "Andra Korinthierbrevet",
+      "2 Kor."
+    ],
+    [
+      "Galaterbrevet",
+      "Gal."
+    ],
+    [
+      "Efesierbrevet",
+      "Ef."
+    ],
+    [
+      "Filipperbrevet",
+      "Fil."
+    ],
+    [
+      "Kolosserbrevet",
+      "Kol."
+    ],
+    [
+      "Första Thessalonikerbrevet",
+      "1 Thess."
+    ],
+    [
+      "Andra Thessalonikerbrevet",
+      "2 Thess."
+    ],
+    [
+      "Första Timotheosbrevet",
+      "1 Tim."
+    ],
+    [
+      "Andra Timotheosbrevet",
+      "2 Tim."
+    ],
+    [
+      "Titusbrevet",
+      "Tit."
+    ],
+    [
+      "Filemonbrevet",
+      "Filem."
+    ],
+    [
+      "Hebreerbrevet",
+      "Hebr."
+    ],
+    [
+      "Jakobsbrevet",
+      "Jak."
+    ],
+    [
+      "Första Petrusbrevet",
+      "1 Petr."
+    ],
+    [
+      "Andra Petrusbrevet",
+      "2 Petr."
+    ],
+    [
+      "Första Johannesbrevet",
+      "1 Joh."
+    ],
+    [
+      "Andra Johannesbrevet",
+      "2 Joh."
+    ],
+    [
+      "Tredje Johannesbrevet",
+      "3 Joh."
+    ],
+    [
+      "Judasbrevet",
+      "Jud."
+    ],
+    [
+      "Uppenbarelseboken",
+      "Upp."
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Kapitel {1} av {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Åtgärd",
     "tbl_alt": "Alternativ tangent (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Nästa / föregående kapitel (går även över bokgränser)", "—"],
-      ["`Left Shift + →` / `←`", "Nästa / föregående bok", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Rulla kapiteltexten", "`j` / `k`, `Space`, mushjul"],
-      ["`Ctrl + Shift + C`", "Hoppa till kapitelnummer i aktuell bok", "`c`"],
-      ["`Ctrl + Shift + B`", "Hoppa till bok via nummer (`1..66`) eller direkt namnfiltrering", "`b`"],
-      ["`Ctrl + Shift + F`", "Öppna fulltextsökning i hela Bibeln", "`f` eller `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Öka / minska / återställ textstorlek", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (i sökresultat)", "Hoppa till vald vers med färgmarkering", "—"],
-      ["`n` / `N`", "Nästa / föregående sökträff", "`r` (tillbaka till resultaten)"],
-      ["`Esc`", "Stäng inmatningsrad / rensa markeringar", "—"],
-      ["`q` / `Ctrl + Q`", "Avsluta och spara läsposition", "—"]
+      [
+        "`→` / `←`",
+        "Nästa / föregående kapitel (går även över bokgränser)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Nästa / föregående bok",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Rulla kapiteltexten",
+        "`j` / `k`, `Space`, mushjul"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Hoppa till kapitelnummer i aktuell bok",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Hoppa till bok via nummer (`1..66`) eller direkt namnfiltrering",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Öppna fulltextsökning i hela Bibeln",
+        "`f` eller `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Öka / minska / återställ textstorlek",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (i sökresultat)",
+        "Hoppa till vald vers med färgmarkering",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Nästa / föregående sökträff",
+        "`r` (tillbaka till resultaten)"
+      ],
+      [
+        "`Esc`",
+        "Stäng inmatningsrad / rensa markeringar",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Avsluta och spara läsposition",
+        "—"
+      ]
     ],
     "zoom_note": "**Textskalning och terminalstöd**:\n- **Lokalt på macOS (`Terminal.app`)**: mjuk inbyggd skalning i punkter (`8..48 pt`, steg `2 pt`) med bevarad fönsterstorlek.\n- **Via SSH till Linux i `Ghostty`**: mjuk inbyggd textzoom via `Cmd++` / `Cmd+-` / `Cmd+0` med direkt `SIGWINCH`-ombrytning.\n- **Via SSH till Linux i `Kitty 0.40+`**: 6 mjuka steg (`1.25x` .. `3x`) via automatiskt detekterad `OSC 66` utan brygga.\n- **Lokalt på Ubuntu Desktop**: inbyggd `pt`-skalning i `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) och `XTerm` (`OSC 50`).\n- **Ren TTY / SSH**: hårdvarustödd VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Installera färdig utgåva (utan kompilering)",

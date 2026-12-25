@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-da-v1.0.0",
+  "release_tag": "lang-da-v1.0.1",
   "branch": "lang/da",
   "books": [
-    ["1. Mosebog", "1 Mos"],
-    ["2. Mosebog", "2 Mos"],
-    ["3. Mosebog", "3 Mos"],
-    ["4. Mosebog", "4 Mos"],
-    ["5. Mosebog", "5 Mos"],
-    ["Josvabogen", "Jos"],
-    ["Dommerbogen", "Dom"],
-    ["Ruths Bog", "Ruth"],
-    ["1. Samuelsbog", "1 Sam"],
-    ["2. Samuelsbog", "2 Sam"],
-    ["1. Kongebog", "1 Kong"],
-    ["2. Kongebog", "2 Kong"],
-    ["1. Krønikebog", "1 Krøn"],
-    ["2. Krønikebog", "2 Krøn"],
-    ["Ezras Bog", "Ezra"],
-    ["Nehemias' Bog", "Neh"],
-    ["Esters Bog", "Est"],
-    ["Jobs Bog", "Job"],
-    ["Salmernes Bog", "Sl"],
-    ["Ordsprogenes Bog", "Ordsp"],
-    ["Prædikerens Bog", "Præd"],
-    ["Højsangen", "Højs"],
-    ["Esajas' Bog", "Es"],
-    ["Jeremias' Bog", "Jer"],
-    ["Klagesangene", "Klages"],
-    ["Ezekiels Bog", "Ez"],
-    ["Daniels Bog", "Dan"],
-    ["Hoseas' Bog", "Hos"],
-    ["Joels Bog", "Joel"],
-    ["Amos' Bog", "Am"],
-    ["Obadias' Bog", "Obad"],
-    ["Jonas' Bog", "Jon"],
-    ["Mikas Bog", "Mika"],
-    ["Nahums Bog", "Nah"],
-    ["Habakkuks Bog", "Hab"],
-    ["Sefanias' Bog", "Sef"],
-    ["Haggajs Bog", "Hagg"],
-    ["Zakarias' Bog", "Zak"],
-    ["Malakias' Bog", "Mal"],
-    ["Matthæusevangeliet", "Matt"],
-    ["Markusevangeliet", "Mark"],
-    ["Lukasevangeliet", "Luk"],
-    ["Johannesevangeliet", "Joh"],
-    ["Apostlenes Gerninger", "ApG"],
-    ["Romerbrevet", "Rom"],
-    ["1. Korintherbrev", "1 Kor"],
-    ["2. Korintherbrev", "2 Kor"],
-    ["Galaterbrevet", "Gal"],
-    ["Efeserbrevet", "Ef"],
-    ["Filipperbrevet", "Fil"],
-    ["Kolossenserbrevet", "Kol"],
-    ["1. Thessalonikerbrev", "1 Thess"],
-    ["2. Thessalonikerbrev", "2 Thess"],
-    ["1. Timotheusbrev", "1 Tim"],
-    ["2. Timotheusbrev", "2 Tim"],
-    ["Titusbrevet", "Tit"],
-    ["Filemonbrevet", "Filem"],
-    ["Hebræerbrevet", "Hebr"],
-    ["Jakobsbrevet", "Jak"],
-    ["1. Petersbrev", "1 Pet"],
-    ["2. Petersbrev", "2 Pet"],
-    ["1. Johannesbrev", "1 Joh"],
-    ["2. Johannesbrev", "2 Joh"],
-    ["3. Johannesbrev", "3 Joh"],
-    ["Judasbrevet", "Jud"],
-    ["Johannes' Åbenbaring", "Åb"]
+    [
+      "1. Mosebog",
+      "1 Mos"
+    ],
+    [
+      "2. Mosebog",
+      "2 Mos"
+    ],
+    [
+      "3. Mosebog",
+      "3 Mos"
+    ],
+    [
+      "4. Mosebog",
+      "4 Mos"
+    ],
+    [
+      "5. Mosebog",
+      "5 Mos"
+    ],
+    [
+      "Josvabogen",
+      "Jos"
+    ],
+    [
+      "Dommerbogen",
+      "Dom"
+    ],
+    [
+      "Ruths Bog",
+      "Ruth"
+    ],
+    [
+      "1. Samuelsbog",
+      "1 Sam"
+    ],
+    [
+      "2. Samuelsbog",
+      "2 Sam"
+    ],
+    [
+      "1. Kongebog",
+      "1 Kong"
+    ],
+    [
+      "2. Kongebog",
+      "2 Kong"
+    ],
+    [
+      "1. Krønikebog",
+      "1 Krøn"
+    ],
+    [
+      "2. Krønikebog",
+      "2 Krøn"
+    ],
+    [
+      "Ezras Bog",
+      "Ezra"
+    ],
+    [
+      "Nehemias' Bog",
+      "Neh"
+    ],
+    [
+      "Esters Bog",
+      "Est"
+    ],
+    [
+      "Jobs Bog",
+      "Job"
+    ],
+    [
+      "Salmernes Bog",
+      "Sl"
+    ],
+    [
+      "Ordsprogenes Bog",
+      "Ordsp"
+    ],
+    [
+      "Prædikerens Bog",
+      "Præd"
+    ],
+    [
+      "Højsangen",
+      "Højs"
+    ],
+    [
+      "Esajas' Bog",
+      "Es"
+    ],
+    [
+      "Jeremias' Bog",
+      "Jer"
+    ],
+    [
+      "Klagesangene",
+      "Klages"
+    ],
+    [
+      "Ezekiels Bog",
+      "Ez"
+    ],
+    [
+      "Daniels Bog",
+      "Dan"
+    ],
+    [
+      "Hoseas' Bog",
+      "Hos"
+    ],
+    [
+      "Joels Bog",
+      "Joel"
+    ],
+    [
+      "Amos' Bog",
+      "Am"
+    ],
+    [
+      "Obadias' Bog",
+      "Obad"
+    ],
+    [
+      "Jonas' Bog",
+      "Jon"
+    ],
+    [
+      "Mikas Bog",
+      "Mika"
+    ],
+    [
+      "Nahums Bog",
+      "Nah"
+    ],
+    [
+      "Habakkuks Bog",
+      "Hab"
+    ],
+    [
+      "Sefanias' Bog",
+      "Sef"
+    ],
+    [
+      "Haggajs Bog",
+      "Hagg"
+    ],
+    [
+      "Zakarias' Bog",
+      "Zak"
+    ],
+    [
+      "Malakias' Bog",
+      "Mal"
+    ],
+    [
+      "Matthæusevangeliet",
+      "Matt"
+    ],
+    [
+      "Markusevangeliet",
+      "Mark"
+    ],
+    [
+      "Lukasevangeliet",
+      "Luk"
+    ],
+    [
+      "Johannesevangeliet",
+      "Joh"
+    ],
+    [
+      "Apostlenes Gerninger",
+      "ApG"
+    ],
+    [
+      "Romerbrevet",
+      "Rom"
+    ],
+    [
+      "1. Korintherbrev",
+      "1 Kor"
+    ],
+    [
+      "2. Korintherbrev",
+      "2 Kor"
+    ],
+    [
+      "Galaterbrevet",
+      "Gal"
+    ],
+    [
+      "Efeserbrevet",
+      "Ef"
+    ],
+    [
+      "Filipperbrevet",
+      "Fil"
+    ],
+    [
+      "Kolossenserbrevet",
+      "Kol"
+    ],
+    [
+      "1. Thessalonikerbrev",
+      "1 Thess"
+    ],
+    [
+      "2. Thessalonikerbrev",
+      "2 Thess"
+    ],
+    [
+      "1. Timotheusbrev",
+      "1 Tim"
+    ],
+    [
+      "2. Timotheusbrev",
+      "2 Tim"
+    ],
+    [
+      "Titusbrevet",
+      "Tit"
+    ],
+    [
+      "Filemonbrevet",
+      "Filem"
+    ],
+    [
+      "Hebræerbrevet",
+      "Hebr"
+    ],
+    [
+      "Jakobsbrevet",
+      "Jak"
+    ],
+    [
+      "1. Petersbrev",
+      "1 Pet"
+    ],
+    [
+      "2. Petersbrev",
+      "2 Pet"
+    ],
+    [
+      "1. Johannesbrev",
+      "1 Joh"
+    ],
+    [
+      "2. Johannesbrev",
+      "2 Joh"
+    ],
+    [
+      "3. Johannesbrev",
+      "3 Joh"
+    ],
+    [
+      "Judasbrevet",
+      "Jud"
+    ],
+    [
+      "Johannes' Åbenbaring",
+      "Åb"
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Kapitel {1} af {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Handling",
     "tbl_alt": "Alternativ tast (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Næste / forrige kapitel (krydser boggrænser)", "—"],
-      ["`Left Shift + →` / `←`", "Næste / forrige bog", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Rul gennem kapitelteksten", "`j` / `k`, `Space`, musehjul"],
-      ["`Ctrl + Shift + C`", "Gå til kapitelnummer i den aktuelle bog", "`c`"],
-      ["`Ctrl + Shift + B`", "Gå til bog efter nummer (`1..66`) eller direkte navnefilter", "`b`"],
-      ["`Ctrl + Shift + F`", "Åbn fuldtekstsøgning i hele Bibelen", "`f` eller `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Forstør / formindsk / nulstil skriftstørrelse", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (i søgeresultater)", "Gå til valgt vers med fremhævning", "—"],
-      ["`n` / `N`", "Næste / forrige søgeresultat", "`r` (tilbage til resultater)"],
-      ["`Esc`", "Luk indtastningsfelt / fjern fremhævning", "—"],
-      ["`q` / `Ctrl + Q`", "Afslut og gem læseposition", "—"]
+      [
+        "`→` / `←`",
+        "Næste / forrige kapitel (krydser boggrænser)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Næste / forrige bog",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Rul gennem kapitelteksten",
+        "`j` / `k`, `Space`, musehjul"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Gå til kapitelnummer i den aktuelle bog",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Gå til bog efter nummer (`1..66`) eller direkte navnefilter",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Åbn fuldtekstsøgning i hele Bibelen",
+        "`f` eller `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Forstør / formindsk / nulstil skriftstørrelse",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (i søgeresultater)",
+        "Gå til valgt vers med fremhævning",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Næste / forrige søgeresultat",
+        "`r` (tilbage til resultater)"
+      ],
+      [
+        "`Esc`",
+        "Luk indtastningsfelt / fjern fremhævning",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Afslut og gem læseposition",
+        "—"
+      ]
     ],
     "zoom_note": "**Skriftstørrelsesskalering og terminalunderstøttelse**:\n- **Lokal macOS (`Terminal.app`)**: jævn nativ punktstørrelsesskalering (`8..48 pt`, trin `2 pt`) med bevarelse af vinduesstørrelsen.\n- **Over SSH til Linux i `Ghostty`**: jævn nativ zoom via `Cmd++` / `Cmd+-` / `Cmd+0` med øjeblikkelig `SIGWINCH`-ombrydning.\n- **Over SSH til Linux i `Kitty 0.40+`**: 6 jævne trin (`1.25x` .. `3x`) via automatisk registreret `OSC 66` uden bro.\n- **Lokal Ubuntu Desktop**: nativ `pt`-skalering i `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) og `XTerm` (`OSC 50`).\n- **Almindelig TTY / SSH**: hardware-VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Installér færdigbygget udgivelse (uden kompilering)",
