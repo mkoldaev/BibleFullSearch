@@ -56,7 +56,11 @@ def load_from_gen_headers(gen_dir: str):
                         vnum, vtext = parse_verse_line(raw_msg, idx)
                         chapters[cur_ch].append((vnum, vtext))
         ch_nums = sorted(chapters.keys())
-        if not ch_nums or ch_nums != list(range(1, len(ch_nums) + 1)):
+        if not ch_nums:
+            print(f"Warning: {hpath} has 0 chapters in source corpus; inserting placeholder chapter", file=sys.stderr)
+            books_chapters.append([[(1, "[—]")]])
+            continue
+        if ch_nums != list(range(1, len(ch_nums) + 1)):
             raise ValueError(f"Invalid chapter sequence in {hpath}: {ch_nums[:5]}..{ch_nums[-5:]}")
         books_chapters.append([chapters[c] for c in ch_nums])
     return books_chapters
