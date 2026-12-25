@@ -2,6 +2,7 @@
 
 #include <cstddef>
 #include <string_view>
+#include <sys/types.h>
 
 namespace bible::tui {
 
