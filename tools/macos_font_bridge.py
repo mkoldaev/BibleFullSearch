@@ -119,14 +119,18 @@ class BridgeServer:
         self.stop_event = threading.Event()
         self.tunnels: list[subprocess.Popen] = []
         self.lock = threading.Lock()
+        self.cached_pt = get_terminal_font_size()
+
+    def refresh_cached_pt(self):
+        self.cached_pt = get_terminal_font_size()
 
     def handle_client(self, conn: socket.socket):
         try:
             conn.settimeout(2.0)
             data = conn.recv(128).decode("utf-8", errors="ignore").strip()
             if data == "GET":
-                cur = get_terminal_font_size()
-                conn.sendall(f"{cur}\n".encode("utf-8"))
+                conn.sendall(f"{self.cached_pt}\n".encode("utf-8"))
+                threading.Thread(target=self.refresh_cached_pt, daemon=True).start()
             elif data.startswith("SET "):
                 try:
                     pt = int(data.split()[1])
@@ -134,7 +138,7 @@ class BridgeServer:
                     conn.sendall(b"ERR\n")
                     return
                 pt = max(8, min(48, pt))
-                self.last_pt = pt
+                self.cached_pt = pt
                 conn.sendall(f"OK {pt}\n".encode("utf-8"))
                 threading.Thread(target=set_terminal_font_size, args=(pt,), daemon=True).start()
             else:
