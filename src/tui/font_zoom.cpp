@@ -225,7 +225,7 @@ FontZoom::FontZoom(const Terminal& term) : term_(term) {
         }
     }
     backend_ = detect_backend();
-    if (backend_ == FontBackend::MacTerminal || backend_ == FontBackend::RemoteBridge) {
+    if (backend_ == FontBackend::MacTerminal) {
         int cur = query_native_font_size();
         if (cur >= kMinFontPt && cur <= kMaxFontPt) {
             initial_font_size_ = cur;
@@ -389,7 +389,7 @@ bool FontZoom::apply_native_font_size(int pt) {
     if (backend_ == FontBackend::RemoteBridge) {
         std::string cmd = "SET " + std::to_string(pt) + "\n";
         std::string rep;
-        bool ok = bridge_request(bridge_port_, cmd, 30, 150, &rep);
+        bool ok = bridge_request(bridge_port_, cmd, 100, 800, &rep);
         return ok && rep.rfind("OK", 0) == 0;
     }
 
