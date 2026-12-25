@@ -263,7 +263,7 @@ def test_multistep_bridge_and_sigwinch(binary, tmpdir, lang_info):
                 (b"=", "[16pt]", 3.0),
                 (("RESIZE", 19, 66), "[16pt]", 2.0),
                 (b"\x1b[43;5u", "[18pt]", 3.0),
-                (("RESIZE", 16, 50), "[18pt]", 2.0),
+                (("RESIZE", 16, 62), "[18pt]", 2.0),
                 (b"-", "[16pt]", 3.0),
                 (("RESIZE", 19, 66), "[16pt]", 2.0),
                 (b"\x1b[45;5u", "[14pt]", 3.0),
