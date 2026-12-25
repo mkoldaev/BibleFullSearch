@@ -10,6 +10,7 @@ CORE_SRCS := \
 	src/search/ru_stemmer.cpp \
 	src/search/search_engine.cpp \
 	src/tui/terminal.cpp \
+	src/tui/font_zoom.cpp \
 	src/tui/input.cpp \
 	src/tui/app.cpp
 

@@ -13,6 +13,8 @@ struct ReadingState {
     uint16_t top_verse = 1;          // 1..verse_count
     uint16_t verse_line_offset = 0;  // visual line offset inside top_verse
     uint32_t scroll_line = 0;        // raw scroll line fallback
+    int font_size = 0;               // 0 = terminal default; otherwise saved pt size (8..48)
+    int zoom_level = 0;              // relative zoom steps (-4..+8) for headless/xterm fallback
 };
 
 // Resolve path to state file (respects BIBLE_SEARCH_STATE_FILE, XDG_STATE_HOME, HOME).

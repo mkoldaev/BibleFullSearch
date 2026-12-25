@@ -4,6 +4,7 @@
 #include "search/search_engine.hpp"
 #include "state/app_state.hpp"
 #include "text/word_wrap.hpp"
+#include "tui/font_zoom.hpp"
 #include "tui/input.hpp"
 #include "tui/terminal.hpp"
 
@@ -52,6 +53,8 @@ private:
     void open_chapter_prompt();
     void open_book_prompt();
     void open_search_prompt();
+    void apply_zoom(int delta);
+    void reset_zoom();
     void update_book_candidates();
     void execute_search();
     void jump_to_search_hit(size_t idx);
@@ -69,6 +72,7 @@ private:
     std::string state_path_;
 
     Terminal term_;
+    FontZoom font_zoom_;
     TermSize term_size_;
     bool running_ = true;
     Mode mode_ = Mode::Reading;

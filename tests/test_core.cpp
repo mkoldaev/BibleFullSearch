@@ -81,8 +81,8 @@ void test_state_persistence() {
     REQUIRE(st0.chapter == 1);
     REQUIRE(st0.top_verse == 1);
 
-    // Save & reload
-    bible::ReadingState saved{43, 3, 16, 1, 42};
+    // Save & reload (including font_size and zoom_level)
+    bible::ReadingState saved{43, 3, 16, 1, 42, 18, 2};
     REQUIRE(bible::save_state(saved, tmp.string()));
     auto st1 = bible::load_state(ds, tmp.string());
     REQUIRE(st1.book == 43);
@@ -90,6 +90,8 @@ void test_state_persistence() {
     REQUIRE(st1.top_verse == 16);
     REQUIRE(st1.verse_line_offset == 1);
     REQUIRE(st1.scroll_line == 42);
+    REQUIRE(st1.font_size == 18);
+    REQUIRE(st1.zoom_level == 2);
 
     std::filesystem::remove(tmp);
 }
@@ -161,6 +163,15 @@ void test_input_parser() {
     REQUIRE(parse_input_sequence("\x03", consumed).key == Key::CtrlShiftC);
     REQUIRE(parse_input_sequence("\x02", consumed).key == Key::CtrlShiftB);
     REQUIRE(parse_input_sequence("\x06", consumed).key == Key::CtrlShiftF);
+    REQUIRE(parse_input_sequence("\x1f", consumed).key == Key::ZoomOut);
+
+    // Font zoom via Kitty CSI-u and xterm modifyOtherKeys
+    REQUIRE(parse_input_sequence("\x1b[43;5u", consumed).key == Key::ZoomIn);
+    REQUIRE(parse_input_sequence("\x1b[61;5u", consumed).key == Key::ZoomIn);
+    REQUIRE(parse_input_sequence("\x1b[45;5u", consumed).key == Key::ZoomOut);
+    REQUIRE(parse_input_sequence("\x1b[48;5u", consumed).key == Key::ZoomReset);
+    REQUIRE(parse_input_sequence("\x1b[27;5;43~", consumed).key == Key::ZoomIn);
+    REQUIRE(parse_input_sequence("\x1b[27;5;45~", consumed).key == Key::ZoomOut);
 
     // Cyrillic UTF-8 character input
     auto ev = parse_input_sequence("Б", consumed);

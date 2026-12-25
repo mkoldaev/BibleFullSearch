@@ -30,6 +30,9 @@ enum class Key {
     CtrlShiftB,
     CtrlShiftF,
     CtrlQ,
+    ZoomIn,
+    ZoomOut,
+    ZoomReset,
     MouseWheelUp,
     MouseWheelDown
 };

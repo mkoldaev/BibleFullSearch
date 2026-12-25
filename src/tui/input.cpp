@@ -17,7 +17,7 @@ size_t utf8_expected_len(unsigned char lead) noexcept {
 }
 
 Key map_ctrl_letter(int codepoint) noexcept {
-    // Support Latin and Russian keyboard layouts (C/С, B/И, F/А, Q/Й)
+    // Support Latin and Russian keyboard layouts (C/С, B/И, F/А, Q/Й) + font zoom (+/- /0)
     switch (codepoint) {
         case 'c': case 'C': case 0x0441: case 0x0421: // c / с
             return Key::CtrlShiftC;
@@ -27,6 +27,12 @@ Key map_ctrl_letter(int codepoint) noexcept {
             return Key::CtrlShiftF;
         case 'q': case 'Q': case 0x0439: case 0x0419: // q / й
             return Key::CtrlQ;
+        case '+': case '=': case 57413: // Ctrl++ / Ctrl+= / Ctrl+KP_Add
+            return Key::ZoomIn;
+        case '-': case '_': case 57412: // Ctrl+- / Ctrl+_ / Ctrl+KP_Subtract
+            return Key::ZoomOut;
+        case '0': case 57399:           // Ctrl+0 / Ctrl+KP_0
+            return Key::ZoomReset;
         default:
             return Key::None;
     }
@@ -244,6 +250,8 @@ KeyEvent parse_input_sequence(std::string_view buf, size_t& consumed, bool eof_t
             return {Key::CtrlShiftF, {}};
         case 0x11: // Ctrl+Q
             return {Key::CtrlQ, {}};
+        case 0x1F: // Ctrl+- / Ctrl+_ in classic terminals
+            return {Key::ZoomOut, {}};
         default:
             break;
     }
