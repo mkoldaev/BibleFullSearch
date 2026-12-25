@@ -12,7 +12,6 @@ namespace {
 
 // ANSI styling helpers (standard 16-color + bold/reverse for universal headless Linux/macOS support)
 constexpr const char* kReset = "\x1b[0m";
-constexpr const char* kBold = "\x1b[1m";
 constexpr const char* kDim = "\x1b[2m";
 constexpr const char* kCyanBold = "\x1b[1;36m";
 constexpr const char* kYellowBold = "\x1b[1;33m";

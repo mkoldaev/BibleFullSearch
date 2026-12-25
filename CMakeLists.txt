@@ -28,3 +28,9 @@ add_executable(bible_search
 target_link_libraries(bible_search PRIVATE bible_core)
 
 enable_testing()
+
+add_executable(test_core
+    tests/test_core.cpp
+)
+target_link_libraries(test_core PRIVATE bible_core)
+add_test(NAME core_unit_tests COMMAND test_core)
