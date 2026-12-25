@@ -271,6 +271,13 @@ void FontZoom::apply_xterm_delta(int delta_steps) const {
 }
 
 void FontZoom::restore(int saved_font_size, int saved_zoom_level) {
+    if (backend_ == FontBackend::None) {
+        zoom_level_ = std::clamp(saved_zoom_level, 0, 2);
+        font_size_ = (saved_font_size >= kMinFontPt && saved_font_size <= kMaxFontPt)
+                         ? saved_font_size
+                         : 0;
+        return;
+    }
     zoom_level_ = std::clamp(saved_zoom_level, kMinZoomLevel, kMaxZoomLevel);
     if (saved_font_size >= kMinFontPt && saved_font_size <= kMaxFontPt) {
         font_size_ = saved_font_size;
@@ -322,11 +329,13 @@ std::string FontZoom::step(int direction) {
         return "Шрифт xterm: " + std::string(zoom_level_ >= 0 ? "+" : "") + std::to_string(zoom_level_);
     }
 
-    // Headless TTY / SSH / tmux: save target size & zoom level
-    zoom_level_ = std::clamp(zoom_level_ + dir, kMinZoomLevel, kMaxZoomLevel);
-    font_size_ = std::clamp(kDefaultFontPt + zoom_level_ * kFontStepPt, kMinFontPt, kMaxFontPt);
-    return "Масштаб: " + std::to_string(font_size_) + "pt (" +
-           (zoom_level_ >= 0 ? "+" : "") + std::to_string(zoom_level_) + ")";
+    // Headless Linux / SSH / tmux: use VT100 DECDHL 2x double-size font levels:
+    // 0 = 1x normal, 1 = 2x double-height/double-width, 2 = 2x bold
+    zoom_level_ = std::clamp(zoom_level_ + dir, 0, 2);
+    font_size_ = (zoom_level_ == 0) ? 0 : (zoom_level_ == 1 ? 24 : 28);
+    if (zoom_level_ == 0) return "Шрифт: 1x";
+    if (zoom_level_ == 1) return "Шрифт: 2x";
+    return "Шрифт: 2x bold";
 }
 
 std::string FontZoom::reset() {
@@ -353,6 +362,11 @@ std::string FontZoom::reset() {
 std::string FontZoom::status_label() const {
     if (!last_error_.empty()) {
         return "err: " + last_error_;
+    }
+    if (backend_ == FontBackend::None) {
+        if (zoom_level_ == 1) return "2x";
+        if (zoom_level_ >= 2) return "2x bold";
+        return {};
     }
     if (font_size_ > 0) {
         return std::to_string(font_size_) + "pt";

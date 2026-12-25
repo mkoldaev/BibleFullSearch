@@ -27,6 +27,12 @@ public:
     FontBackend backend() const noexcept { return backend_; }
     bool supports_native_font() const noexcept { return backend_ != FontBackend::None; }
 
+    // True when running in headless/SSH mode with VT100 DECDHL 2x double-size font enabled.
+    bool is_double_size() const noexcept { return backend_ == FontBackend::None && zoom_level_ >= 1; }
+
+    // True when bold text rendering is active in headless/SSH 2x+ mode.
+    bool is_bold_text() const noexcept { return backend_ == FontBackend::None && zoom_level_ >= 2; }
+
     int font_size() const noexcept { return font_size_; }
     int zoom_level() const noexcept { return zoom_level_; }
 
