@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-no-v1.0.1",
+  "release_tag": "lang-no-v1.0.2",
   "branch": "lang/no",
   "books": [
-    ["1. Mosebok", "1. Mos."],
-    ["2. Mosebok", "2. Mos."],
-    ["3. Mosebok", "3. Mos."],
-    ["4. Mosebok", "4. Mos."],
-    ["5. Mosebok", "5. Mos."],
-    ["Josva", "Jos."],
-    ["Dommerne", "Dom."],
-    ["Rut", "Rut"],
-    ["1. Samuel", "1. Sam."],
-    ["2. Samuel", "2. Sam."],
-    ["1. Kongebok", "1. Kong."],
-    ["2. Kongebok", "2. Kong."],
-    ["1. Krønikebok", "1. Krøn."],
-    ["2. Krønikebok", "2. Krøn."],
-    ["Esra", "Esra"],
-    ["Nehemja", "Neh."],
-    ["Ester", "Est."],
-    ["Job", "Job"],
-    ["Salmene", "Sal."],
-    ["Ordspråkene", "Ordsp."],
-    ["Forkynneren", "Fork."],
-    ["Høysangen", "Høys."],
-    ["Jesaja", "Jes."],
-    ["Jeremia", "Jer."],
-    ["Klagesangene", "Klag."],
-    ["Esekiel", "Esek."],
-    ["Daniel", "Dan."],
-    ["Hosea", "Hos."],
-    ["Joel", "Joel"],
-    ["Amos", "Am."],
-    ["Obadja", "Ob."],
-    ["Jona", "Jona"],
-    ["Mika", "Mi."],
-    ["Nahum", "Nah."],
-    ["Habakkuk", "Hab."],
-    ["Sefanja", "Sef."],
-    ["Haggai", "Hag."],
-    ["Sakarja", "Sak."],
-    ["Malaki", "Mal."],
-    ["Matteus", "Matt."],
-    ["Markus", "Mark."],
-    ["Lukas", "Luk."],
-    ["Johannes", "Joh."],
-    ["Apostlenes gjerninger", "Apg."],
-    ["Romerne", "Rom."],
-    ["1. Korinter", "1. Kor."],
-    ["2. Korinter", "2. Kor."],
-    ["Galaterne", "Gal."],
-    ["Efeserne", "Ef."],
-    ["Filipperne", "Fil."],
-    ["Kolosserne", "Kol."],
-    ["1. Tessaloniker", "1. Tess."],
-    ["2. Tessaloniker", "2. Tess."],
-    ["1. Timoteus", "1. Tim."],
-    ["2. Timoteus", "2. Tim."],
-    ["Titus", "Tit."],
-    ["Filemon", "Filem."],
-    ["Hebreerne", "Hebr."],
-    ["Jakob", "Jak."],
-    ["1. Peter", "1. Pet."],
-    ["2. Peter", "2. Pet."],
-    ["1. Johannes", "1. Joh."],
-    ["2. Johannes", "2. Joh."],
-    ["3. Johannes", "3. Joh."],
-    ["Judas", "Jud."],
-    ["Åpenbaringen", "Åp."]
+    [
+      "1. Mosebok",
+      "1. Mos."
+    ],
+    [
+      "2. Mosebok",
+      "2. Mos."
+    ],
+    [
+      "3. Mosebok",
+      "3. Mos."
+    ],
+    [
+      "4. Mosebok",
+      "4. Mos."
+    ],
+    [
+      "5. Mosebok",
+      "5. Mos."
+    ],
+    [
+      "Josva",
+      "Jos."
+    ],
+    [
+      "Dommerne",
+      "Dom."
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1. Samuel",
+      "1. Sam."
+    ],
+    [
+      "2. Samuel",
+      "2. Sam."
+    ],
+    [
+      "1. Kongebok",
+      "1. Kong."
+    ],
+    [
+      "2. Kongebok",
+      "2. Kong."
+    ],
+    [
+      "1. Krønikebok",
+      "1. Krøn."
+    ],
+    [
+      "2. Krønikebok",
+      "2. Krøn."
+    ],
+    [
+      "Esra",
+      "Esra"
+    ],
+    [
+      "Nehemja",
+      "Neh."
+    ],
+    [
+      "Ester",
+      "Est."
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Salmene",
+      "Sal."
+    ],
+    [
+      "Ordspråkene",
+      "Ordsp."
+    ],
+    [
+      "Forkynneren",
+      "Fork."
+    ],
+    [
+      "Høysangen",
+      "Høys."
+    ],
+    [
+      "Jesaja",
+      "Jes."
+    ],
+    [
+      "Jeremia",
+      "Jer."
+    ],
+    [
+      "Klagesangene",
+      "Klag."
+    ],
+    [
+      "Esekiel",
+      "Esek."
+    ],
+    [
+      "Daniel",
+      "Dan."
+    ],
+    [
+      "Hosea",
+      "Hos."
+    ],
+    [
+      "Joel",
+      "Joel"
+    ],
+    [
+      "Amos",
+      "Am."
+    ],
+    [
+      "Obadja",
+      "Ob."
+    ],
+    [
+      "Jona",
+      "Jona"
+    ],
+    [
+      "Mika",
+      "Mi."
+    ],
+    [
+      "Nahum",
+      "Nah."
+    ],
+    [
+      "Habakkuk",
+      "Hab."
+    ],
+    [
+      "Sefanja",
+      "Sef."
+    ],
+    [
+      "Haggai",
+      "Hag."
+    ],
+    [
+      "Sakarja",
+      "Sak."
+    ],
+    [
+      "Malaki",
+      "Mal."
+    ],
+    [
+      "Matteus",
+      "Matt."
+    ],
+    [
+      "Markus",
+      "Mark."
+    ],
+    [
+      "Lukas",
+      "Luk."
+    ],
+    [
+      "Johannes",
+      "Joh."
+    ],
+    [
+      "Apostlenes gjerninger",
+      "Apg."
+    ],
+    [
+      "Romerne",
+      "Rom."
+    ],
+    [
+      "1. Korinter",
+      "1. Kor."
+    ],
+    [
+      "2. Korinter",
+      "2. Kor."
+    ],
+    [
+      "Galaterne",
+      "Gal."
+    ],
+    [
+      "Efeserne",
+      "Ef."
+    ],
+    [
+      "Filipperne",
+      "Fil."
+    ],
+    [
+      "Kolosserne",
+      "Kol."
+    ],
+    [
+      "1. Tessaloniker",
+      "1. Tess."
+    ],
+    [
+      "2. Tessaloniker",
+      "2. Tess."
+    ],
+    [
+      "1. Timoteus",
+      "1. Tim."
+    ],
+    [
+      "2. Timoteus",
+      "2. Tim."
+    ],
+    [
+      "Titus",
+      "Tit."
+    ],
+    [
+      "Filemon",
+      "Filem."
+    ],
+    [
+      "Hebreerne",
+      "Hebr."
+    ],
+    [
+      "Jakob",
+      "Jak."
+    ],
+    [
+      "1. Peter",
+      "1. Pet."
+    ],
+    [
+      "2. Peter",
+      "2. Pet."
+    ],
+    [
+      "1. Johannes",
+      "1. Joh."
+    ],
+    [
+      "2. Johannes",
+      "2. Joh."
+    ],
+    [
+      "3. Johannes",
+      "3. Joh."
+    ],
+    [
+      "Judas",
+      "Jud."
+    ],
+    [
+      "Åpenbaringen",
+      "Åp."
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Kapittel {1} av {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Handling",
     "tbl_alt": "Alternativ tast (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Neste / forrige kapittel (krysser bokgrenser)", "—"],
-      ["`Left Shift + →` / `←`", "Neste / forrige bok", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Bla i kapittelteksten", "`j` / `k`, `Space`, mushjul"],
-      ["`Ctrl + Shift + C`", "Hopp til kapittelnummer i gjeldende bok", "`c`"],
-      ["`Ctrl + Shift + B`", "Velg bok etter nummer (`1..66`) eller navnefilter", "`b`"],
-      ["`Ctrl + Shift + F`", "Åpne fulltekstsøk i hele Bibelen", "`f` eller `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Øk / reduser / tilbakestill skriftstørrelse", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (i søkeresultater)", "Hopp til valgt vers med utheving", "—"],
-      ["`n` / `N`", "Neste / forrige søketreff", "`r` (tilbake til resultatene)"],
-      ["`Esc`", "Lukk inndatafelt / fjern utheving", "—"],
-      ["`q` / `Ctrl + Q`", "Avslutt og lagre leseposisjon", "—"]
+      [
+        "`→` / `←`",
+        "Neste / forrige kapittel (krysser bokgrenser)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Neste / forrige bok",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Bla i kapittelteksten",
+        "`j` / `k`, `Space`, mushjul"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Hopp til kapittelnummer i gjeldende bok",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Velg bok etter nummer (`1..66`) eller navnefilter",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Åpne fulltekstsøk i hele Bibelen",
+        "`f` eller `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Øk / reduser / tilbakestill skriftstørrelse",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (i søkeresultater)",
+        "Hopp til valgt vers med utheving",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Neste / forrige søketreff",
+        "`r` (tilbake til resultatene)"
+      ],
+      [
+        "`Esc`",
+        "Lukk inndatafelt / fjern utheving",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Avslutt og lagre leseposisjon",
+        "—"
+      ]
     ],
     "zoom_note": "**Skriftskalering og terminalstøtte**:\n- **Lokalt på macOS (`Terminal.app`)**: jevn nativ punktstørrelse (`8..48 pt`, trinn `2 pt`) med bevart vindusstørrelse.\n- **Over SSH til Linux i `Ghostty`**: jevn nativ zoom via `Cmd++` / `Cmd+-` / `Cmd+0` med umiddelbar `SIGWINCH`-ombryting.\n- **Over SSH til Linux i `Kitty 0.40+`**: 6 jevne trinn (`1.25x` .. `3x`) via automatisk oppdaget `OSC 66` uten noen bro.\n- **Lokalt på Ubuntu Desktop**: nativ `pt`-skalering i `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) og `XTerm` (`OSC 50`).\n- **Enkel TTY / SSH**: maskinvare-VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Installer ferdig utgivelse (uten kompilering)",
