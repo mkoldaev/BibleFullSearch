@@ -12,6 +12,13 @@ enum class FontBackend {
     RemoteBridge,   // Remote SSH session connected to macOS Terminal.app font bridge (real pt size 8..48)
     KittyOsc66,     // Kitty / Ghostty Text Sizing Protocol (OSC 66)
     XtermOsc50      // xterm relative font size via OSC 50
+#ifdef BIBLE_PLATFORM_LINUX
+    ,
+    GnomeTerminal,  // Native Ubuntu GNOME Terminal via gsettings (real font pt 8..48)
+    Alacritty,      // Native Alacritty via `alacritty msg config` (real font pt 8..48)
+    KittyRemote,    // Native Kitty via `kitty @ set-font-size` (real font pt 8..48)
+    Konsole         // Native KDE Konsole via D-Bus activateAction (real font pt 8..48)
+#endif
 };
 
 struct TextScale {
@@ -47,7 +54,14 @@ public:
     bool supports_native_font() const noexcept {
         return backend_ == FontBackend::MacTerminal ||
                backend_ == FontBackend::RemoteBridge ||
-               backend_ == FontBackend::XtermOsc50;
+               backend_ == FontBackend::XtermOsc50
+#ifdef BIBLE_PLATFORM_LINUX
+               || backend_ == FontBackend::GnomeTerminal ||
+               backend_ == FontBackend::Alacritty ||
+               backend_ == FontBackend::KittyRemote ||
+               backend_ == FontBackend::Konsole
+#endif
+            ;
     }
 
     TextScale text_scale() const noexcept;
@@ -87,6 +101,27 @@ private:
     int font_size_ = 0;   // 0 = unchanged / default
     int zoom_level_ = 0;  // relative zoom steps
     std::string last_error_;
+#ifdef BIBLE_PLATFORM_LINUX
+    bool is_pt_backend() const noexcept;
+    bool detect_gnome_terminal();
+    bool detect_alacritty();
+    bool detect_kitty_remote();
+    bool detect_konsole();
+    int query_gnome_terminal_font_size() const;
+    bool apply_gnome_terminal_font_size(int pt);
+    bool apply_alacritty_font_size(int pt);
+    bool apply_kitty_remote_font_size(int pt);
+    bool apply_konsole_step(int delta_pt, bool reset_default);
+
+    bool bridge_port_explicit_ = false;
+    std::string gnome_profile_path_;
+    std::string gnome_font_family_ = "Monospace";
+    std::string alacritty_window_id_;
+    std::string kitty_listen_on_;
+    std::string konsole_service_;
+    std::string konsole_window_path_;
+    std::string konsole_dbus_tool_;
+#endif
 };
 
 } // namespace bible::tui
