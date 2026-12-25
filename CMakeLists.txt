@@ -11,6 +11,9 @@ endif()
 
 add_library(bible_core STATIC
     src/data/bible_ru_data.cpp
+    src/text/utf8.cpp
+    src/text/word_wrap.cpp
+    src/state/app_state.cpp
 )
 target_include_directories(bible_core PUBLIC src)
 
