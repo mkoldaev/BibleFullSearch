@@ -1,93 +1,93 @@
-# BibleFullSearch — Русский (Синодальный перевод)
+# BibleFullSearch — العربية (الكتاب المقدس)
 
-Автономная консольная интерактивная программа на **C++20** для чтения и полнотекстового поиска по Библии (**Русский Синодальный перевод**).
+برنامج طرفية تفاعلي مستقل مكتوب بلغة **C++20** لقراءة الكتاب المقدس والبحث النصي الكامل فيه (**اللغة العربية**).
 
-Весь текст Библии (**66 книг, 1191 глав, 31 274 стихов**) сгенерирован из [mkoldaev/bible50cpp](https://github.com/mkoldaev/bible50cpp) (`lang/ru`) и **вшит прямо в исполняемый файл** — внешние текстовые файлы и библиотеки (`ncurses`, `sqlite`, `icu`) не требуются. Программа работает в терминалах **Ubuntu / Linux** (TTY, SSH, tmux, GNOME Terminal, Alacritty, Kitty, Konsole, XTerm) и **macOS** (`Terminal.app`, `Ghostty`, `Kitty`).
+تم توليد نص الكتاب المقدس بالكامل (**66 سفراً، 1189 أصحاحاً، 31 102 آية**) من [mkoldaev/bible50cpp](https://github.com/mkoldaev/bible50cpp) (`lang/ara`) و**دمجه مباشرة داخل الملف التنفيذي** — لا حاجة لملفات نصية خارجية أو مكتبات إضافية (`ncurses`, `sqlite`, `icu`). يعمل مباشرة على **Ubuntu / Linux** و**macOS**.
 
-## Возможности
+## المميزات
 
-- **Встроенный текст Библии**: 66 книг в синодальном порядке с мгновенным `O(1)` доступом к любой главе и стиху.
-- **Корректный перенос слов**: расчёт ширины глифов UTF-8 без зависимости от локали (`LC_ALL=C`), выравнивание номеров стихов и мгновенный пересчёт при изменении размера окна (`SIGWINCH`).
-- **Постоянная нижняя строка статуса**: всегда показывает номер и название текущей книги, главу, верхний видимый стих и текущий режим масштабирования.
-- **Сохранение позиции чтения**: при первом запуске открывается 1-я книга, 1-я глава (*Бытие, глава 1*); при выходе позиция и шрифт атомарно сохраняются в `~/.config/biblefullsearch/state.conf` (или `$XDG_STATE_HOME/biblefullsearch/state.conf`).
-- **Полнотекстовый поиск на русском языке**: фоновое построение индекса при старте (~3 мс до отрисовки экрана), нормализация регистра и `ё → е`, русский стеммер Snowball, ранжирование **BM25**, точные фразы в кавычках (`"да будет свет"`), префиксы (`возлюб*`) и подсветка найденных слов в списке и в тексте главы.
+- **نص مدمج بالكامل**: 66 سفراً مع وصول فوري `O(1)` لأي أصحاح وآية.
+- **التفاف نصي دقيق لـ Unicode**: حساب عرض محارف UTF-8 وعلامات التشكيل العربية دون الاعتماد على إعدادات اللغة (`LC_ALL=C`) مع إعادة ترتيب فورية عند تغيير حجم النافذة (`SIGWINCH`).
+- **شريط حالة سفلي دائم**: يعرض دائماً رقم واسم السفر والأصحاح والآية الظاهرة ومستوى التكبير.
+- **حفظ تلقائي لموضع القراءة**: يفتح سفر التكوين الأصحاح 1 عند أول تشغيل ويحفظ الموضع وحجم الخط تلقائياً في `~/.config/biblefullsearch/state_ara.conf` عند الخروج.
+- **بحث نصي كامل وسريع (BM25)**: فهرسة في الخلفية (~3 مللي ثانية عند التشغيل)، دعم العبارات الدقيقة بين علامتي تنصيص (`"ليكن نور"`) والبحث بالبادئة (`الله*`) مع تمييز الكلمات المطابقة داخل النتائج ونص الأصحاح.
 
-## Горячие клавиши
+## اختصارات لوحة المفاتيح
 
-| Клавиша | Действие | Резервная клавиша (TTY / SSH / tmux) |
+| الاختصار | الوظيفة | مفتاح بديل (TTY / SSH / tmux) |
 |---|---|---|
-| `→` / `←` | Глава вперёд / назад (с переходом между книгами) | — |
-| `Left Shift + →` / `←` | Книга вперёд / назад | `]` / `[` |
-| `↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End` | Прокрутка текста главы | `j` / `k`, `Space`, колесо мыши |
-| `Ctrl + Shift + C` | Ввести номер главы текущей книги | `c` |
-| `Ctrl + Shift + B` | Ввести номер (`1..66`) или название книги с фильтром | `b` |
-| `Ctrl + Shift + F` | Открыть полнотекстовый поиск по всей Библии | `f` или `/` |
-| `Ctrl + +` / `Ctrl + -` / `Ctrl + 0` | Увеличить / уменьшить / сбросить шрифт | `+` (`=`) / `-` (`_`) / `0` |
-| `Enter` (в результатах поиска) | Перейти к найденному стиху с подсветкой | — |
-| `n` / `N` | Следующий / предыдущий результат поиска | `r` (вернуться к списку) |
-| `Esc` | Закрыть окно ввода / снять подсветку | — |
-| `q` / `Ctrl + Q` | Выход с сохранением позиции и шрифта | — |
+| `→` / `←` | الأصحاح التالي / السابق | — |
+| `Left Shift + →` / `←` | السفر التالي / السابق | `]` / `[` |
+| `↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End` | تمرير نص الأصحاح | `j` / `k`, `Space`, عجلة الفأرة |
+| `Ctrl + Shift + C` | إدخال رقم الأصحاح في السفر الحالي | `c` |
+| `Ctrl + Shift + B` | اختيار السفر بالرقم (`1..66`) أو تصفية فورية بالاسم | `b` |
+| `Ctrl + Shift + F` | فتح البحث النصي الكامل في كل الأسفار | `f` أو `/` |
+| `Ctrl + +` / `Ctrl + -` / `Ctrl + 0` | تكبير / تصغير / إعادة ضبط حجم الخط | `+` (`=`) / `-` (`_`) / `0` |
+| `Enter` (في نتائج البحث) | الانتقال إلى الآية المختارة مع التمييز | — |
+| `n` / `N` | نتيجة البحث التالية / السابقة | `r` (العودة إلى القائمة) |
+| `Esc` | إغلاق نافذة الإدخال / إزالة التمييز | — |
+| `q` / `Ctrl + Q` | الخروج مع حفظ موضع القراءة | — |
 
-> **Масштабирование шрифта и выбор терминала**:
-> - **Локально на macOS (`Terminal.app`)**: плавное изменение реального размера шрифта (`8..48 pt`, шаг `2 pt`) с сохранением границ окна.
-> - **По SSH на Ubuntu из `Ghostty`**: плавный многошаговый зум через `Cmd++` / `Cmd+-` / `Cmd+0` с мгновенным пересчётом переноса слов по `SIGWINCH`.
-> - **По SSH на Ubuntu из `Kitty 0.40+`**: 6 плавных шагов (`1.25x` .. `3x`) через автоопределяемый `OSC 66` без мостов.
-> - **Локально на Ubuntu Desktop**: нативная смена `pt` в `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) и `XTerm` (`OSC 50`).
-> - **В простом TTY / `Terminal.app` по SSH без моста**: аппаратный VT100 `DECDHL` (`1x` / `2x` / `2x bold`).
+> **تكبير الخط ودعم الطرفيات**:
+> - **على macOS محلياً (`Terminal.app`)**: تغيير سلس لحجم الخط (`8..48 pt` بخطوة `2 pt`) مع الحفاظ على أبعاد النافذة.
+> - **عبر SSH إلى Linux باستخدام `Ghostty`**: تكبير سلس عبر `Cmd++` / `Cmd+-` / `Cmd+0` مع إعادة التفاف فوري للنص.
+> - **عبر SSH إلى Linux باستخدام `Kitty 0.40+`**: 6 درجات تكبير (`1.25x` .. `3x`) تلقائياً عبر `OSC 66`.
+> - **على Ubuntu Desktop محلياً**: تحكم أصلي بحجم الخط في `GNOME Terminal` و`Alacritty` و`Kitty` و`Konsole` و`XTerm`.
+> - **الطرفيات البسيطة TTY / SSH**: دعم VT100 `DECDHL` (`1x` / `2x` / `2x bold`).
 
-## Установка готового релиза (без сборки)
+## تثبيت الإصدار الجاهز (بدون ترجمة)
 
-В разделе [Releases](https://github.com/mkoldaev/BibleFullSearch/releases) публикуются раздельные нативные сборки под **Ubuntu / Linux (x86_64)** и **macOS (Apple Silicon arm64)**.
+تتوفر ملفات تنفيذية منفصلة لنظامي **Ubuntu / Linux (x86_64)** و**macOS (Apple Silicon arm64)** في صفحة [Releases](https://github.com/mkoldaev/BibleFullSearch/releases).
 
 ### Ubuntu / Linux (x86_64)
 ```bash
-curl -fL https://github.com/mkoldaev/BibleFullSearch/releases/latest/download/bible_search-linux-x86_64 -o bible_search
-chmod +x bible_search
-./bible_search
+curl -fL https://github.com/mkoldaev/BibleFullSearch/releases/download/lang-ara-v1.0.0/bible_search-ara-linux-x86_64 -o bible_search-ara
+chmod +x bible_search-ara
+./bible_search-ara
 ```
 
 ### macOS (Apple Silicon arm64)
 ```bash
-curl -fL https://github.com/mkoldaev/BibleFullSearch/releases/latest/download/bible_search-macos-arm64 -o bible_search
-chmod +x bible_search
-xattr -d com.apple.quarantine bible_search 2>/dev/null || true
-./bible_search
+curl -fL https://github.com/mkoldaev/BibleFullSearch/releases/download/lang-ara-v1.0.0/bible_search-ara-macos-arm64 -o bible_search-ara
+chmod +x bible_search-ara
+xattr -d com.apple.quarantine bible_search-ara 2>/dev/null || true
+./bible_search-ara
 ```
 
-## Сборка из исходников (Linux и macOS)
+## البناء من الشيفرة المصدرية (Linux و macOS)
 
-Требуется только компилятор **C++20** (`g++` или `clang++`) и `make` либо `cmake` (3.16+).
+يتطلب فقط مترجم **C++20** (`g++` أو `clang++`) مع `make` أو `cmake` (3.16+).
 
-Через `make`:
+باستخدام `make`:
 ```bash
-git clone -b main https://github.com/mkoldaev/BibleFullSearch.git
+git clone -b lang/ara https://github.com/mkoldaev/BibleFullSearch.git
 cd BibleFullSearch
 make -j
 ./build/bible_search
 ```
 
-Или через `cmake`:
+أو باستخدام `cmake`:
 ```bash
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
 ./build/bible_search
 ```
 
-## Неинтерактивный CLI-поиск
+## البحث من سطر الأوامر (CLI)
 
 ```bash
-./build/bible_search --search "возлюбил бог мир"
-./build/bible_search --search '"да будет свет"'
+./build/bible_search --search "احب الله العالم"
+./build/bible_search --search '"ليكن نور"'
 ./build/bible_search --lang-info
 ./build/bible_search --help
 ```
 
-## Тестирование
+## تشغيل الاختبارات
 
 ```bash
 make test
 ```
 
-## Другие языковые ветки (50 языков)
+## فروع اللغات الأخرى (50 لغة)
 
-Ветка `main` содержит русскую сборку по умолчанию. Остальные языки из `bible50cpp` размещены в отдельных ветках `lang/<code>` (например `lang/en`, `lang/de`, `lang/ara`, `lang/zh`) с родным интерфейсом, родным `README.md` и отдельными релизами `lang-<code>-v*` под Linux и macOS.
+هذا الفرع `lang/ara` مخصص للنسخة العربية بواجهة عربية كاملة. الفرع الافتراضي `main` هو الروسية (`ru`)، وتتوفر بقية اللغات من `bible50cpp` في فروع `lang/<code>` منفصلة مع إصدارات `lang-<code>-v*` لكل من Linux و macOS.
