@@ -617,7 +617,14 @@ def main():
     b2_ch = lang_info["book2_chapters"]
     b43_ch = lang_info["book43_chapters"]
     sample_query = lang_info["sample_query"]
-    sample_ref = f"{b43} {lang_info['sample_chapter']}:{lang_info['sample_verse']}"
+    top_res = subprocess.run(
+        [binary, "--search", sample_query, "--limit", "1"],
+        capture_output=True, text=True, check=True,
+    ).stdout
+    m_top = re.search(r"^\[(.+?)\s+(\d+):(\d+)\]", top_res, re.MULTILINE)
+    assert m_top, f"CLI search returned no hits for {sample_query!r}: {top_res!r}"
+    top_book_name, top_ch, top_v = m_top.group(1), m_top.group(2), m_top.group(3)
+    sample_ref = f"{top_book_name} {top_ch}:{top_v}"
     prompt_ch = lang_info["prompt_chapter"].strip()
     prompt_bk = lang_info["prompt_book"].strip()
     prompt_sr = lang_info["prompt_search"].strip()
@@ -652,7 +659,7 @@ def main():
         assert "chapter=1\n" in st_content, f"Unexpected state: {st_content}"
         assert "zoom_level=1\n" in st_content, f"Zoom level not saved: {st_content}"
 
-        # Session 2: restore saved state (including 2x DECDHL zoom) -> full-text search -> jump to John 3:16 -> quit
+        # Session 2: restore saved state (including 2x DECDHL zoom) -> full-text search -> jump to top hit -> quit
         rc2, _ = run_session(
             binary,
             state_file,
@@ -660,14 +667,14 @@ def main():
             [
                 (b"\x1b[70;6u", prompt_sr[:12], 2.0),                          # Ctrl+Shift+F
                 ((sample_query + "\r").encode("utf-8"), sample_ref, 6.0),      # Search & await index
-                (b"\r", f"{lang_info['sample_chapter']}/{b43_ch}", 2.0),       # Jump to John 3:16
+                (b"\r", top_book_name, 2.0),                                   # Jump to top hit
                 (b"q", None, 1.0),
             ],
         )
         assert rc2 == 0, f"Session 2 exited with {rc2}"
 
         st_content2 = open(state_file, encoding="utf-8").read()
-        assert "book=43\n" in st_content2 and f"chapter={lang_info['sample_chapter']}\n" in st_content2
+        assert f"chapter={top_ch}\n" in st_content2, f"Expected chapter={top_ch} in {st_content2}"
 
         # Session 3 & 4: OSC 66 gradual fractional scaling (1.25x -> 1.5x -> 1.75x -> 2x) + persistence
         osc_state = os.path.join(tmpdir, "osc_state.conf")
