@@ -8,8 +8,21 @@
 
 #include <cstdlib>
 #include <filesystem>
+#include <fstream>
 #include <iostream>
 #include <string>
+
+#ifdef BIBLE_PLATFORM_LINUX
+#include <cerrno>
+#include <chrono>
+#include <csignal>
+#include <fcntl.h>
+#include <poll.h>
+#include <sys/ioctl.h>
+#include <sys/wait.h>
+#include <termios.h>
+#include <unistd.h>
+#endif
 
 #define REQUIRE(cond)                                                                         \
     do {                                                                                      \
@@ -178,14 +191,239 @@ void test_input_parser() {
     REQUIRE(ev.key == Key::Char && ev.utf8 == "Б" && consumed == 2);
 }
 
+#ifdef BIBLE_PLATFORM_LINUX
+std::string pty_read_until(int master_fd, const std::string& expected, int timeout_ms) {
+    using clock = std::chrono::steady_clock;
+    auto deadline = clock::now() + std::chrono::milliseconds(timeout_ms);
+    std::string out;
+    while (clock::now() < deadline) {
+        auto rem = std::chrono::duration_cast<std::chrono::milliseconds>(deadline - clock::now()).count();
+        if (rem <= 0) break;
+        struct pollfd pfd {};
+        pfd.fd = master_fd;
+        pfd.events = POLLIN;
+        int pr = ::poll(&pfd, 1, static_cast<int>(std::min<long long>(rem, 50)));
+        if (pr <= 0) continue;
+        char buf[4096];
+        ssize_t n = ::read(master_fd, buf, sizeof(buf));
+        if (n <= 0) break;
+        out.append(buf, static_cast<size_t>(n));
+        if (!expected.empty() && out.find(expected) != std::string::npos) {
+            return out;
+        }
+    }
+    return out;
+}
+
+std::string pty_drain(int master_fd, int quiet_ms, int max_ms) {
+    using clock = std::chrono::steady_clock;
+    auto hard_end = clock::now() + std::chrono::milliseconds(max_ms);
+    auto idle_end = hard_end;
+    bool got_any = false;
+    std::string out;
+    while (clock::now() < hard_end) {
+        auto target = got_any ? std::min(hard_end, idle_end) : hard_end;
+        auto rem = std::chrono::duration_cast<std::chrono::milliseconds>(target - clock::now()).count();
+        if (rem <= 0) break;
+        struct pollfd pfd {};
+        pfd.fd = master_fd;
+        pfd.events = POLLIN;
+        int pr = ::poll(&pfd, 1, static_cast<int>(std::min<long long>(rem, 40)));
+        if (pr <= 0) {
+            if (got_any && clock::now() >= idle_end) break;
+            continue;
+        }
+        char buf[4096];
+        ssize_t n = ::read(master_fd, buf, sizeof(buf));
+        if (n <= 0) break;
+        out.append(buf, static_cast<size_t>(n));
+        got_any = true;
+        idle_end = clock::now() + std::chrono::milliseconds(quiet_ms);
+    }
+    return out;
+}
+
+void pty_write_all(int fd, std::string_view data) {
+    const char* p = data.data();
+    size_t rem = data.size();
+    while (rem > 0) {
+        ssize_t n = ::write(fd, p, rem);
+        if (n > 0) {
+            p += n;
+            rem -= static_cast<size_t>(n);
+        } else if (n < 0 && errno == EINTR) {
+            continue;
+        } else {
+            break;
+        }
+    }
+}
+
+void test_native_linux_pty_zoom(const std::filesystem::path& bin_path) {
+    if (!std::filesystem::exists(bin_path)) {
+        return;
+    }
+    auto tmp_state = std::filesystem::temp_directory_path() / "biblefullsearch_native_pty_state.conf";
+    std::filesystem::remove(tmp_state);
+
+    auto run_native = [&](auto&& body) {
+        int master = ::posix_openpt(O_RDWR | O_NOCTTY);
+        REQUIRE(master >= 0);
+        REQUIRE(::grantpt(master) == 0);
+        REQUIRE(::unlockpt(master) == 0);
+        const char* slave_name = ::ptsname(master);
+        REQUIRE(slave_name != nullptr);
+        std::string slave_path(slave_name);
+
+        struct winsize ws {};
+        ws.ws_row = 24;
+        ws.ws_col = 90;
+        REQUIRE(::ioctl(master, TIOCSWINSZ, &ws) == 0);
+
+        pid_t pid = ::fork();
+        REQUIRE(pid >= 0);
+        if (pid == 0) {
+            ::close(master);
+            ::setsid();
+            int slave = ::open(slave_path.c_str(), O_RDWR);
+            if (slave < 0) ::_exit(126);
+            ::ioctl(slave, TIOCSCTTY, 0);
+            ::dup2(slave, STDIN_FILENO);
+            ::dup2(slave, STDOUT_FILENO);
+            ::dup2(slave, STDERR_FILENO);
+            if (slave > STDERR_FILENO) ::close(slave);
+
+            // Clean real SSH terminal environment: NO bridge port, NO xterm, NO python
+            ::unsetenv("BIBLE_SEARCH_NO_NATIVE_FONT");
+            ::unsetenv("BIBLE_SEARCH_FORCE_OSC66");
+            ::unsetenv("BIBLE_SEARCH_BRIDGE_PORT");
+            ::unsetenv("XTERM_VERSION");
+            ::unsetenv("GNOME_TERMINAL_SCREEN");
+            ::unsetenv("KITTY_WINDOW_ID");
+            ::unsetenv("ALACRITTY_SOCKET");
+            ::unsetenv("KONSOLE_DBUS_SERVICE");
+            ::setenv("TERM", "xterm-256color", 1);
+            ::setenv("SSH_CONNECTION", "127.0.0.1 10000 127.0.0.1 22", 1);
+            ::setenv("SSH_TTY", "/dev/pts/5", 1);
+
+            std::string bin_str = bin_path.string();
+            std::string st_str = tmp_state.string();
+            char* argv[] = {
+                bin_str.data(),
+                const_cast<char*>("--state"),
+                st_str.data(),
+                nullptr
+            };
+            ::execv(bin_str.c_str(), argv);
+            ::_exit(127);
+        }
+
+        body(master);
+
+        int status = 0;
+        pid_t w = ::waitpid(pid, &status, 0);
+        ::close(master);
+        REQUIRE(w == pid && WIFEXITED(status) && WEXITSTATUS(status) == 0);
+    };
+
+    // Session 1: verify native DECDHL 1x -> 2x -> 2x bold -> SIGWINCH -> 2x -> 1x -> save 2x
+    run_native([&](int master) {
+        std::string s0 = pty_read_until(master, "Бытие — Глава 1/50", 3000);
+        REQUIRE(s0.find("Бытие — Глава 1/50") != std::string::npos);
+        // Must NOT silently attach to external bridge (no "[12pt]"/"[24pt]"/"[30pt]")
+        REQUIRE(s0.find("pt]") == std::string::npos);
+
+        pty_write_all(master, "+");
+        std::string s1 = pty_read_until(master, "[2x]", 2000);
+        REQUIRE(s1.find("[2x]") != std::string::npos);
+        REQUIRE(s1.find("\x1b#3") != std::string::npos);
+        REQUIRE(s1.find("\x1b#4") != std::string::npos);
+
+        pty_write_all(master, "+");
+        std::string s2 = pty_read_until(master, "[2x bold]", 2000);
+        REQUIRE(s2.find("[2x bold]") != std::string::npos);
+        REQUIRE(s2.find("\x1b#3") != std::string::npos);
+        REQUIRE(s2.find("\x1b[1m") != std::string::npos);
+
+        // Real kernel SIGWINCH resize to 54x18
+        struct winsize ws2 {};
+        ws2.ws_row = 18;
+        ws2.ws_col = 54;
+        REQUIRE(::ioctl(master, TIOCSWINSZ, &ws2) == 0);
+        std::string s_winch = pty_read_until(master, "[2x bold]", 2000);
+        REQUIRE(s_winch.find("\x1b[18;1H") != std::string::npos);
+        REQUIRE(s_winch.find("[2x bold]") != std::string::npos);
+
+        pty_write_all(master, "-");
+        std::string s3 = pty_read_until(master, "[2x]", 2000);
+        REQUIRE(s3.find("[2x]") != std::string::npos);
+
+        // '_' (Shift + '-') also zooms out back to 1x
+        pty_write_all(master, "_");
+        std::string s4 = pty_drain(master, 80, 1000);
+        REQUIRE(s4.find("\x1b#5") != std::string::npos);
+        REQUIRE(s4.find("\x1b#3") == std::string::npos);
+
+        // '=' zooms in to 2x, Ctrl+- (0x1f) zooms back out to 1x
+        pty_write_all(master, "=");
+        std::string s5 = pty_read_until(master, "[2x]", 2000);
+        REQUIRE(s5.find("[2x]") != std::string::npos);
+        pty_write_all(master, "\x1f");
+        std::string s6 = pty_drain(master, 80, 1000);
+        REQUIRE(s6.find("\x1b#3") == std::string::npos);
+
+        // Leave at 2x and quit to verify persistence
+        pty_write_all(master, "+");
+        REQUIRE(pty_read_until(master, "[2x]", 2000).find("[2x]") != std::string::npos);
+        pty_write_all(master, "q");
+    });
+
+    {
+        std::ifstream in(tmp_state);
+        std::string content((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+        REQUIRE(content.find("zoom_level=1\n") != std::string::npos);
+    }
+
+    // Session 2: restore [2x] on startup, reset with '0', quit
+    run_native([&](int master) {
+        std::string s0 = pty_read_until(master, "[2x]", 3000);
+        REQUIRE(s0.find("[2x]") != std::string::npos);
+        REQUIRE(s0.find("\x1b#3") != std::string::npos);
+        pty_write_all(master, "0");
+        std::string s1 = pty_drain(master, 80, 1000);
+        REQUIRE(s1.find("\x1b#5") != std::string::npos);
+        REQUIRE(s1.find("\x1b#3") == std::string::npos);
+        pty_write_all(master, "q");
+    });
+
+    {
+        std::ifstream in(tmp_state);
+        std::string content((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+        REQUIRE(content.find("zoom_level=0\n") != std::string::npos);
+    }
+
+    std::filesystem::remove(tmp_state);
+    std::cout << "  [OK] Native C++20 POSIX PTY font zoom (no bridge, no xterm, no python)\n";
+}
+#endif
+
 } // namespace
 
-int main() {
+int main(int argc, char** argv) {
+    (void)argc;
     test_dataset();
     test_utf8_and_word_wrap();
     test_state_persistence();
     test_search_engine();
     test_input_parser();
+#ifdef BIBLE_PLATFORM_LINUX
+    if (argv != nullptr && argv[0] != nullptr) {
+        auto bin_path = std::filesystem::path(argv[0]).parent_path() / "bible_search";
+        test_native_linux_pty_zoom(bin_path);
+    }
+#else
+    (void)argv;
+#endif
     std::cout << "All core unit tests passed!\n";
     return 0;
 }

@@ -766,7 +766,9 @@ FontBackend FontZoom::detect_backend() noexcept {
     }
 
     const bool over_ssh = env_non_empty("SSH_CONNECTION") || env_non_empty("SSH_TTY");
-    if (over_ssh || bridge_port_explicit_) {
+    // Remote font bridge is strictly opt-in (BIBLE_SEARCH_BRIDGE_PORT) so default SSH runs
+    // always use native terminal output without silently depending on an external bridge.
+    if (bridge_port_explicit_) {
         std::string rep;
         if (bridge_request_with_retry(bridge_port_, "GET\n", 200, 1000, &rep, 2)) {
             try {

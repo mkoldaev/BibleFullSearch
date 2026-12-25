@@ -466,7 +466,11 @@ void App::handle_reading_key(const KeyEvent& ev) {
                 prev_book();
             } else if (ch == "+" || ch == "=") {
                 apply_zoom(+1);
+#ifdef BIBLE_PLATFORM_LINUX
+            } else if (ch == "-" || ch == "_") {
+#else
             } else if (ch == "-") {
+#endif
                 apply_zoom(-1);
             } else if (ch == "0") {
                 reset_zoom();
