@@ -16,6 +16,9 @@ add_library(bible_core STATIC
     src/state/app_state.cpp
     src/search/ru_stemmer.cpp
     src/search/search_engine.cpp
+    src/tui/terminal.cpp
+    src/tui/input.cpp
+    src/tui/app.cpp
 )
 target_include_directories(bible_core PUBLIC src)
 
