@@ -1,5 +1,6 @@
 CXX ?= c++
-CXXFLAGS ?= -std=c++20 -O2 -Wall -Wextra -Wpedantic -Isrc
+CXXFLAGS ?= -std=c++20 -O2 -Wall -Wextra -Wpedantic -pthread -Isrc
+LDFLAGS ?= -pthread
 
 CORE_SRCS := \
 	src/data/bible_ru_data.cpp \

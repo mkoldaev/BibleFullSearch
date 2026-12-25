@@ -129,8 +129,32 @@ void merge_spans(std::vector<HighlightSpan>& spans) {
 
 } // namespace
 
-SearchEngine::SearchEngine(const BibleDataset& dataset) : ds_(dataset) {
-    build_index();
+SearchEngine::SearchEngine(const BibleDataset& dataset, bool async_build) : ds_(dataset) {
+    if (async_build) {
+        bg_thread_ = std::thread([this]() { build_index(); });
+    } else {
+        build_index();
+    }
+}
+
+SearchEngine::~SearchEngine() {
+    stop_requested_.store(true, std::memory_order_relaxed);
+    if (bg_thread_.joinable()) {
+        bg_thread_.join();
+    }
+}
+
+void SearchEngine::ensure_indexed() const {
+    if (index_ready_.load(std::memory_order_acquire)) {
+        return;
+    }
+    std::unique_lock<std::mutex> lk(ready_mu_);
+    ready_cv_.wait(lk, [this]() { return index_ready_.load(std::memory_order_acquire); });
+}
+
+size_t SearchEngine::indexed_terms() const {
+    ensure_indexed();
+    return stem_index_.size();
 }
 
 void SearchEngine::build_index() {
@@ -144,6 +168,9 @@ void SearchEngine::build_index() {
     std::unordered_set<std::string> verse_exact;
 
     for (uint32_t vid = 0; vid < n; ++vid) {
+        if ((vid & 0xFF) == 0 && stop_requested_.load(std::memory_order_relaxed)) {
+            return;
+        }
         auto tokens = tokenize_text(ds_.verse_text(vid));
         doc_len_[vid] = static_cast<uint16_t>(std::min<size_t>(tokens.size(), 65535));
         total_tokens += tokens.size();
@@ -164,6 +191,10 @@ void SearchEngine::build_index() {
         }
     }
 
+    if (stop_requested_.load(std::memory_order_relaxed)) {
+        return;
+    }
+
     avg_doc_len_ = n > 0 ? static_cast<double>(total_tokens) / static_cast<double>(n) : 1.0;
 
     sorted_vocab_.reserve(exact_index_.size());
@@ -171,6 +202,12 @@ void SearchEngine::build_index() {
         sorted_vocab_.push_back(word);
     }
     std::sort(sorted_vocab_.begin(), sorted_vocab_.end());
+
+    {
+        std::lock_guard<std::mutex> lk(ready_mu_);
+        index_ready_.store(true, std::memory_order_release);
+    }
+    ready_cv_.notify_all();
 }
 
 std::vector<SearchEngine::QueryTerm> SearchEngine::parse_terms(std::string_view q) const {
@@ -298,6 +335,8 @@ SearchResponse SearchEngine::search(std::string_view query, size_t max_results) 
     if (terms.empty()) {
         return resp;
     }
+
+    ensure_indexed();
 
     const double N = static_cast<double>(ds_.verse_count);
     constexpr double k1 = 1.2;

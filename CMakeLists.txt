@@ -9,6 +9,8 @@ if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang|AppleClang")
     add_compile_options(-Wall -Wextra -Wpedantic)
 endif()
 
+find_package(Threads REQUIRED)
+
 add_library(bible_core STATIC
     src/data/bible_ru_data.cpp
     src/text/utf8.cpp
@@ -21,6 +23,7 @@ add_library(bible_core STATIC
     src/tui/app.cpp
 )
 target_include_directories(bible_core PUBLIC src)
+target_link_libraries(bible_core PUBLIC Threads::Threads)
 
 add_executable(bible_search
     src/main.cpp
