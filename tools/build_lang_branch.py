@@ -82,7 +82,7 @@ def main():
                 run(["git", "tag", "-f", "-a", tag_name, "-m", f"Release {tag_name} (Linux x86_64 & macOS arm64)"], cwd=repo)
 
             if args.push:
-                run(["git", "push", "-u", "origin", branch], cwd=repo)
+                run(["git", "push", "--force-with-lease", "-u", "origin", branch], cwd=repo)
                 if args.tag:
                     run(["git", "push", "origin", tag_name], cwd=repo)
     finally:

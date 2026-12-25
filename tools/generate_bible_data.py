@@ -29,19 +29,17 @@ def parse_verse_line(line: str, fallback_num: int):
     return fallback_num, s
 
 
-def load_from_gen_headers(gen_dir: str):
+def load_from_gen_headers(gen_dir: str, lang_code: str = ""):
     """Читает сгенерированные C++ заголовки Bible1.h .. Bible66.h из bible50cpp."""
     books_chapters = []
     view_re = re.compile(r"static void view(\d+)\(\)\s*\{")
     poem_re = re.compile(r'^\s*\{(\d+),\s*"(.*)"\},\s*$')
+    repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-    for b in range(1, 67):
-        hpath = os.path.join(gen_dir, f"Bible{b}.h")
-        if not os.path.isfile(hpath):
-            raise FileNotFoundError(f"Missing generated header: {hpath}")
+    def parse_header(path: str):
         chapters = {}
         cur_ch = None
-        with open(hpath, "r", encoding="utf-8") as f:
+        with open(path, "r", encoding="utf-8") as f:
             for raw in f:
                 vm = view_re.search(raw)
                 if vm:
@@ -55,7 +53,19 @@ def load_from_gen_headers(gen_dir: str):
                         raw_msg = pm.group(2).replace('\\"', '"').replace("\\\\", "\\")
                         vnum, vtext = parse_verse_line(raw_msg, idx)
                         chapters[cur_ch].append((vnum, vtext))
+        return chapters
+
+    for b in range(1, 67):
+        hpath = os.path.join(gen_dir, f"Bible{b}.h")
+        if not os.path.isfile(hpath):
+            raise FileNotFoundError(f"Missing generated header: {hpath}")
+        chapters = parse_header(hpath)
         ch_nums = sorted(chapters.keys())
+        if not ch_nums and lang_code:
+            patch_path = os.path.join(repo_root, "tools", "patches", lang_code, "gen", f"Bible{b}.h")
+            if os.path.isfile(patch_path):
+                chapters = parse_header(patch_path)
+                ch_nums = sorted(chapters.keys())
         if not ch_nums:
             print(f"Warning: {hpath} has 0 chapters in source corpus; inserting placeholder chapter", file=sys.stderr)
             books_chapters.append([[(1, "[—]")]])
@@ -108,7 +118,7 @@ def main():
         raise ValueError(f"Expected 66 books in {args.i18n}, got {len(books_meta)}")
 
     if args.mode == "gen":
-        books_data = load_from_gen_headers(os.path.join(args.source, "gen"))
+        books_data = load_from_gen_headers(os.path.join(args.source, "gen"), lang_code)
     else:
         books_data = load_from_txt(args.source, lang_code)
 
