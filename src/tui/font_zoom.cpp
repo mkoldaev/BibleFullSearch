@@ -249,7 +249,7 @@ FontBackend FontZoom::detect_backend() noexcept {
     // Check forwarded macOS Terminal.app font bridge on 127.0.0.1:47831 (fast non-blocking check)
     if (over_ssh) {
         std::string rep;
-        if (bridge_request(bridge_port_, "GET\n", 30, 250, &rep)) {
+        if (bridge_request(bridge_port_, "GET\n", 80, 800, &rep)) {
             try {
                 int pt = std::stoi(rep);
                 if (pt >= kMinFontPt && pt <= kMaxFontPt) {
