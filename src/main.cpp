@@ -3,6 +3,7 @@
 #include "state/app_state.hpp"
 #include "tui/app.hpp"
 
+#include <cstdio>
 #include <cstdlib>
 #include <iostream>
 #include <string>
@@ -17,6 +18,7 @@ void print_help() {
         << "  bible_search                     Запустить интерактивный режим\n"
         << "  bible_search --search \"запрос\"   Выполнить полнотекстовый поиск в stdout\n"
         << "  bible_search --state <файл>      Указать свой файл сохранения позиции\n"
+        << "  bible_search --debug-keys        Показать сырые коды нажатых клавиш (выход: q)\n"
         << "  bible_search --help              Показать эту справку\n\n"
         << "Горячие клавиши в интерактивном режиме:\n"
         << "  → / ←                  Глава вперёд / назад\n"
@@ -36,12 +38,17 @@ int main(int argc, char** argv) {
     std::string state_path = bible::default_state_file_path();
     std::string cli_search;
     size_t cli_limit = 30;
+    bool debug_keys = false;
 
     for (int i = 1; i < argc; ++i) {
         std::string_view arg(argv[i]);
         if (arg == "--help" || arg == "-h") {
             print_help();
             return 0;
+        }
+        if (arg == "--debug-keys") {
+            debug_keys = true;
+            continue;
         }
         if ((arg == "--state" || arg == "-s") && i + 1 < argc) {
             state_path = argv[++i];
@@ -53,6 +60,34 @@ int main(int argc, char** argv) {
             std::cerr << "Неизвестный аргумент: " << arg << "\nИспользуйте --help.\n";
             return 2;
         }
+    }
+
+    if (debug_keys) {
+        bible::tui::Terminal term;
+        if (!term.enter()) {
+            std::cerr << "Требуется TTY.\n";
+            return 1;
+        }
+        term.write_all("Нажимайте клавиши (выход: q). Коды:\r\n");
+        while (!term.termination_requested()) {
+            if (term.poll_input(50) > 0) {
+                char buf[64];
+                ssize_t n = term.read_bytes(buf, sizeof(buf));
+                if (n > 0) {
+                    std::string line = "bytes(" + std::to_string(n) + "): ";
+                    for (ssize_t k = 0; k < n; ++k) {
+                        char hex[8];
+                        std::snprintf(hex, sizeof(hex), "%02X ", static_cast<unsigned char>(buf[k]));
+                        line += hex;
+                    }
+                    line += "\r\n";
+                    term.write_all(line);
+                    if (n == 1 && buf[0] == 'q') break;
+                }
+            }
+        }
+        term.leave();
+        return 0;
     }
 
     const auto& ds = bible::get_ru_bible();

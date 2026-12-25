@@ -103,9 +103,9 @@ def main():
                 (b"\x1b[66;6u", "Номер книги", 2.0),            # Ctrl+Shift+B
                 (b"43\r", "От Иоанна — Глава 1/21", 2.0),       # Book 43 -> John 1
                 (b"\x1b[B\x1b[B\x1b[B\x1b[B\x1b[B", None, 0.5), # Scroll down 5 lines
-                (b"\x1b[43;5u", "[16pt]", 2.0),                 # Ctrl++ -> increase font
-                (b"\x1b[43;5u", "[18pt]", 2.0),                 # Ctrl++ -> 18pt
-                (b"\x1b[45;5u", "[16pt]", 2.0),                 # Ctrl+- -> 16pt
+                (b"\x1b[43;5u", "[14pt]", 2.0),                 # Ctrl++ -> increase font
+                (b"\x1b[43;5u", "[16pt]", 2.0),                 # Ctrl++ -> 16pt
+                (b"\x1b[45;5u", "[14pt]", 2.0),                 # Ctrl+- -> 14pt
                 (b"q", None, 1.0),                              # Quit and save state
             ],
         )
@@ -116,14 +116,14 @@ def main():
         assert "book=43\n" in st_content, f"Unexpected state: {st_content}"
         assert "chapter=1\n" in st_content, f"Unexpected state: {st_content}"
         assert "scroll_line=5\n" in st_content, f"Scroll position not saved: {st_content}"
-        assert "font_size=16\n" in st_content, f"Font size not saved: {st_content}"
+        assert "font_size=14\n" in st_content, f"Font size not saved: {st_content}"
         assert "zoom_level=1\n" in st_content, f"Zoom level not saved: {st_content}"
 
-        # Session 2: restore saved state (including 16pt font) -> full-text search -> jump to John 3:16 -> quit
+        # Session 2: restore saved state (including 14pt font) -> full-text search -> jump to John 3:16 -> quit
         rc2 = run_session(
             binary,
             state_file,
-            "[16pt]",
+            "[14pt]",
             [
                 (b"\x1b[70;6u", "Полнотекстовый поиск", 2.0),                  # Ctrl+Shift+F
                 ("возлюбил бог мир\r".encode("utf-8"), "От Иоанна 3:16", 5.0), # Search & await index
