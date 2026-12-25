@@ -42,7 +42,26 @@
 > - **По SSH на Linux из обычного macOS `Terminal.app` (`ssh kolda`)**: точно такое же плавное `pt`-изменение (`8..48 pt`, шаг `2 pt`) через фоновый агент `tools/macos_font_bridge.py` (`127.0.0.1:47831`), без обёрток вокруг `ssh` и запуска программы.
 > - **В терминалах с `OSC 66` / `xterm`**: автоматическое переключение на `OSC 66` / `OSC 50`, а в голом TTY без моста — на VT100 `DECDHL` (`1x` / `2x`).
 
-## Сборка и запуск (Linux и macOS)
+## Установка готового релиза (без сборки)
+
+В разделе [Releases](https://github.com/mkoldaev/BibleFullSearch/releases) опубликованы отдельные нативные сборки под **Linux (Ubuntu x86_64)** и **macOS (Apple Silicon arm64)**.
+
+### Ubuntu / Linux (x86_64)
+```bash
+curl -fL https://github.com/mkoldaev/BibleFullSearch/releases/latest/download/bible_search-linux-x86_64 -o bible_search
+chmod +x bible_search
+./bible_search
+```
+
+### macOS (Apple Silicon arm64)
+```bash
+curl -fL https://github.com/mkoldaev/BibleFullSearch/releases/latest/download/bible_search-macos-arm64 -o bible_search
+chmod +x bible_search
+xattr -d com.apple.quarantine bible_search 2>/dev/null || true
+./bible_search
+```
+
+## Сборка из исходников (Linux и macOS)
 
 Требуется только компилятор C++20 (`g++` или `clang++`), плюс `make` или `cmake` (3.16+).
 
