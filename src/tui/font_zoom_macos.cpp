@@ -1,3 +1,6 @@
+// FROZEN MACOS IMPLEMENTATION — DO NOT MODIFY WHEN WORKING ON UBUNTU/LINUX.
+// Compiled exclusively on Darwin (macOS) via CMakeLists.txt (if(APPLE)) and Makefile (UNAME_S == Darwin).
+
 #include "tui/font_zoom.hpp"
 
 #include <algorithm>
@@ -29,7 +32,11 @@ bool env_contains(const char* name, const char* substr) noexcept {
     return v != nullptr && std::strstr(v, substr) != nullptr;
 }
 
-// Fast localhost TCP request to macOS font bridge forwarded over SSH (127.0.0.1:port).
+bool env_equals(const char* name, const char* expected) noexcept {
+    const char* v = std::getenv(name);
+    return v != nullptr && std::string(v) == expected;
+}
+
 bool bridge_request(int port, std::string_view cmd, int connect_timeout_ms,
                     int read_timeout_ms, std::string* reply) {
     int fd = ::socket(AF_INET, SOCK_STREAM, 0);
@@ -68,7 +75,6 @@ bool bridge_request(int port, std::string_view cmd, int connect_timeout_ms,
         }
     }
 
-    // Restore blocking mode for simple short send/recv with poll
     if (flags >= 0) {
         ::fcntl(fd, F_SETFL, flags);
     }
@@ -110,13 +116,6 @@ bool bridge_request(int port, std::string_view cmd, int connect_timeout_ms,
     return true;
 }
 
-#ifdef __APPLE__
-bool env_equals(const char* name, const char* expected) noexcept {
-    const char* v = std::getenv(name);
-    return v != nullptr && std::string(v) == expected;
-}
-
-// Run external command without a shell, optionally capturing stdout/stderr.
 bool run_exec_capture(const std::vector<const char*>& argv,
                       std::string* captured_stdout,
                       std::string* captured_stderr = nullptr) {
@@ -199,7 +198,6 @@ bool run_exec_capture(const std::vector<const char*>& argv,
     }
     return WIFEXITED(status) && WEXITSTATUS(status) == 0;
 }
-#endif
 
 } // namespace
 
@@ -241,12 +239,9 @@ FontBackend FontZoom::detect_backend() noexcept {
         return FontBackend::KittyOsc66;
     }
     const bool over_ssh = env_non_empty("SSH_CONNECTION") || env_non_empty("SSH_TTY");
-#ifdef __APPLE__
     if (!over_ssh && env_equals("TERM_PROGRAM", "Apple_Terminal")) {
         return FontBackend::MacTerminal;
     }
-#endif
-    // Check forwarded macOS Terminal.app font bridge on 127.0.0.1:47831 (fast non-blocking check)
     if (over_ssh) {
         std::string rep;
         if (bridge_request(bridge_port_, "GET\n", 80, 800, &rep)) {
@@ -350,7 +345,6 @@ int FontZoom::query_native_font_size() const {
         }
         return 0;
     }
-#ifdef __APPLE__
     if (backend_ == FontBackend::MacTerminal) {
         std::string script;
         if (!tty_path_.empty()) {
@@ -378,7 +372,6 @@ int FontZoom::query_native_font_size() const {
             }
         }
     }
-#endif
     return 0;
 }
 
@@ -393,7 +386,6 @@ bool FontZoom::apply_native_font_size(int pt) {
         return ok && rep.rfind("OK", 0) == 0;
     }
 
-#ifdef __APPLE__
     if (backend_ == FontBackend::MacTerminal) {
         std::string target_block;
         if (!tty_path_.empty()) {
@@ -444,7 +436,6 @@ bool FontZoom::apply_native_font_size(int pt) {
         }
         return ok;
     }
-#endif
     return false;
 }
 
