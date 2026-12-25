@@ -1,0 +1,971 @@
+#include "tui/app.hpp"
+#include "text/utf8.hpp"
+
+#include <algorithm>
+#include <cstdio>
+#include <cstdlib>
+#include <iostream>
+
+namespace bible::tui {
+
+namespace {
+
+// ANSI styling helpers (standard 16-color + bold/reverse for universal headless Linux/macOS support)
+constexpr const char* kReset = "\x1b[0m";
+constexpr const char* kBold = "\x1b[1m";
+constexpr const char* kDim = "\x1b[2m";
+constexpr const char* kCyanBold = "\x1b[1;36m";
+constexpr const char* kYellowBold = "\x1b[1;33m";
+constexpr const char* kGreenBold = "\x1b[1;32m";
+constexpr const char* kHighlight = "\x1b[1;30;43m";       // black bold on yellow background
+constexpr const char* kSelectedRow = "\x1b[7m";           // reverse video
+constexpr const char* kStatusBar = "\x1b[1;37;44m";       // white bold on blue
+constexpr const char* kPromptBar = "\x1b[1;37;40m";       // white bold on black/dark
+constexpr const char* kErrorStyle = "\x1b[1;37;41m";      // white bold on red
+
+void move_to(std::string& out, size_t row_1based, size_t col_1based) {
+    char buf[32];
+    std::snprintf(buf, sizeof(buf), "\x1b[%zu;%zuH", row_1based, col_1based);
+    out += buf;
+}
+
+void append_padded_line(std::string& out, std::string_view text, size_t cols) {
+    std::string truncated = utf8::truncate(text, cols, false);
+    out += truncated;
+    size_t w = utf8::display_width(truncated);
+    if (w < cols) {
+        out.append(cols - w, ' ');
+    }
+}
+
+void append_highlighted_slice(
+    std::string& out,
+    std::string_view slice_text,
+    size_t slice_base_offset,
+    const std::vector<search::HighlightSpan>& spans,
+    const char* normal_style
+) {
+    if (spans.empty()) {
+        out += slice_text;
+        return;
+    }
+    const size_t slice_end = slice_base_offset + slice_text.size();
+    size_t cur = slice_base_offset;
+    for (const auto& sp : spans) {
+        size_t s = std::max(sp.byte_start, slice_base_offset);
+        size_t e = std::min(sp.byte_start + sp.byte_len, slice_end);
+        if (e <= s) continue;
+        if (s > cur) {
+            out.append(slice_text.substr(cur - slice_base_offset, s - cur));
+        }
+        out += kHighlight;
+        out.append(slice_text.substr(s - slice_base_offset, e - s));
+        out += kReset;
+        if (normal_style && normal_style[0] != '\0') {
+            out += normal_style;
+        }
+        cur = e;
+    }
+    if (cur < slice_end) {
+        out.append(slice_text.substr(cur - slice_base_offset, slice_end - cur));
+    }
+}
+
+bool is_ascii_digits(std::string_view s) {
+    if (s.empty()) return false;
+    for (char c : s) {
+        if (c < '0' || c > '9') return false;
+    }
+    return true;
+}
+
+} // namespace
+
+App::App(const BibleDataset& ds, const search::SearchEngine& engine, std::string state_path)
+    : ds_(ds), engine_(engine), state_path_(std::move(state_path)) {}
+
+void App::load_initial_state() {
+    ReadingState st = load_state(ds_, state_path_);
+    cur_book_ = st.book;
+    cur_chapter_ = st.chapter;
+    top_verse_ = st.top_verse;
+    verse_line_offset_ = st.verse_line_offset;
+    scroll_line_ = st.scroll_line;
+    relayout(true);
+}
+
+void App::persist_state() const {
+    ReadingState st;
+    st.book = cur_book_;
+    st.chapter = cur_chapter_;
+    st.top_verse = top_verse_;
+    st.verse_line_offset = verse_line_offset_;
+    st.scroll_line = static_cast<uint32_t>(scroll_line_);
+    save_state(st, state_path_);
+}
+
+void App::relayout(bool keep_verse_position) {
+    lines_ = layout_chapter(ds_, cur_book_, cur_chapter_, term_size_.cols);
+    if (keep_verse_position) {
+        scroll_line_ = find_line_for_verse(lines_, top_verse_, verse_line_offset_);
+    }
+    clamp_scroll();
+    sync_top_verse_from_scroll();
+}
+
+void App::clamp_scroll() {
+    size_t content_rows = (term_size_.rows > 1) ? (term_size_.rows - 1) : 1;
+    if (lines_.size() <= content_rows) {
+        scroll_line_ = 0;
+    } else {
+        size_t max_scroll = lines_.size() - content_rows;
+        if (scroll_line_ > max_scroll) {
+            scroll_line_ = max_scroll;
+        }
+    }
+}
+
+void App::sync_top_verse_from_scroll() {
+    if (lines_.empty()) {
+        top_verse_ = 1;
+        verse_line_offset_ = 0;
+        return;
+    }
+    size_t idx = std::min(scroll_line_, lines_.size() - 1);
+    // Find first verse line at or after scroll_line_
+    for (size_t i = idx; i < lines_.size(); ++i) {
+        if (lines_[i].verse_num > 0) {
+            top_verse_ = lines_[i].verse_num;
+            verse_line_offset_ = lines_[i].line_in_verse;
+            return;
+        }
+    }
+    top_verse_ = 1;
+    verse_line_offset_ = 0;
+}
+
+void App::go_to(uint16_t book_num, uint16_t chapter_num, uint16_t target_verse,
+                uint16_t line_offset, bool keep_search_highlight) {
+    if (book_num < 1) book_num = 1;
+    if (book_num > ds_.book_count) book_num = static_cast<uint16_t>(ds_.book_count);
+    const auto& b = ds_.book(book_num);
+    if (chapter_num < 1) chapter_num = 1;
+    if (chapter_num > b.chapter_count) chapter_num = b.chapter_count;
+
+    cur_book_ = book_num;
+    cur_chapter_ = chapter_num;
+    top_verse_ = target_verse;
+    verse_line_offset_ = line_offset;
+    if (!keep_search_highlight) {
+        highlighted_verse_id_ = kNoVerseId;
+        active_highlights_.clear();
+    }
+    relayout(true);
+    persist_state();
+}
+
+void App::next_chapter() {
+    const auto& b = ds_.book(cur_book_);
+    if (cur_chapter_ < b.chapter_count) {
+        go_to(cur_book_, static_cast<uint16_t>(cur_chapter_ + 1), 1, 0, false);
+    } else if (cur_book_ < ds_.book_count) {
+        go_to(static_cast<uint16_t>(cur_book_ + 1), 1, 1, 0, false);
+    }
+}
+
+void App::prev_chapter() {
+    if (cur_chapter_ > 1) {
+        go_to(cur_book_, static_cast<uint16_t>(cur_chapter_ - 1), 1, 0, false);
+    } else if (cur_book_ > 1) {
+        uint16_t prev_b = static_cast<uint16_t>(cur_book_ - 1);
+        go_to(prev_b, ds_.book(prev_b).chapter_count, 1, 0, false);
+    }
+}
+
+void App::next_book() {
+    if (cur_book_ < ds_.book_count) {
+        go_to(static_cast<uint16_t>(cur_book_ + 1), 1, 1, 0, false);
+    }
+}
+
+void App::prev_book() {
+    if (cur_book_ > 1) {
+        go_to(static_cast<uint16_t>(cur_book_ - 1), 1, 1, 0, false);
+    }
+}
+
+void App::scroll_by(int delta) {
+    if (delta < 0) {
+        size_t step = static_cast<size_t>(-delta);
+        scroll_line_ = (scroll_line_ > step) ? (scroll_line_ - step) : 0;
+    } else if (delta > 0) {
+        scroll_line_ += static_cast<size_t>(delta);
+    }
+    clamp_scroll();
+    sync_top_verse_from_scroll();
+}
+
+void App::open_chapter_prompt() {
+    mode_ = Mode::InputChapter;
+    input_buf_.clear();
+    error_msg_.clear();
+}
+
+void App::open_book_prompt() {
+    mode_ = Mode::InputBook;
+    input_buf_.clear();
+    error_msg_.clear();
+    update_book_candidates();
+    // Highlight current book by default
+    for (size_t i = 0; i < book_candidates_.size(); ++i) {
+        if (book_candidates_[i] == cur_book_) {
+            book_selected_ = i;
+            break;
+        }
+    }
+}
+
+void App::open_search_prompt() {
+    mode_ = Mode::InputSearch;
+    input_buf_ = last_query_;
+    error_msg_.clear();
+}
+
+void App::update_book_candidates() {
+    book_candidates_.clear();
+    std::string q = utf8::to_lower_string(input_buf_, true);
+    if (q.empty()) {
+        for (uint16_t b = 1; b <= ds_.book_count; ++b) {
+            book_candidates_.push_back(b);
+        }
+    } else if (is_ascii_digits(q)) {
+        try {
+            unsigned long num = std::stoul(q);
+            if (num >= 1 && num <= ds_.book_count) {
+                book_candidates_.push_back(static_cast<uint16_t>(num));
+            }
+        } catch (...) {
+        }
+        // Also match books whose number starts with digits (e.g., "1" -> 1, 10..19)
+        for (uint16_t b = 1; b <= ds_.book_count; ++b) {
+            std::string s = std::to_string(b);
+            if (s != q && s.rfind(q, 0) == 0) {
+                book_candidates_.push_back(b);
+            }
+        }
+    } else {
+        for (uint16_t b = 1; b <= ds_.book_count; ++b) {
+            const auto& bm = ds_.book(b);
+            std::string n1 = utf8::to_lower_string(bm.name, true);
+            std::string n2 = utf8::to_lower_string(bm.short_name, true);
+            if (n1.find(q) != std::string::npos || n2.find(q) != std::string::npos) {
+                book_candidates_.push_back(b);
+            }
+        }
+    }
+    book_selected_ = 0;
+}
+
+void App::execute_search() {
+    last_query_ = input_buf_;
+    search_resp_ = engine_.search(last_query_, 500);
+    search_selected_ = 0;
+    search_scroll_ = 0;
+    mode_ = Mode::SearchResults;
+}
+
+void App::jump_to_search_hit(size_t idx) {
+    if (idx >= search_resp_.hits.size()) {
+        return;
+    }
+    const auto& hit = search_resp_.hits[idx];
+    search_selected_ = idx;
+    highlighted_verse_id_ = hit.verse_id;
+    active_highlights_ = hit.highlights;
+    go_to(hit.book_num, hit.chapter_num, hit.verse_num, 0, true);
+    // Keep 2 lines of context above the matched verse when possible
+    if (scroll_line_ >= 2) {
+        scroll_line_ -= 2;
+        sync_top_verse_from_scroll();
+    }
+    persist_state();
+    mode_ = Mode::Reading;
+}
+
+int App::run() {
+    if (!term_.enter()) {
+        std::cerr << "Ошибка: интерактивный режим требует терминал (TTY).\n"
+                  << "Для неинтерактивного поиска используйте: bible_search --search \"запрос\"\n";
+        return 1;
+    }
+
+    term_size_ = term_.size();
+    load_initial_state();
+    render();
+
+    InputReader reader(term_);
+    while (running_ && !term_.termination_requested()) {
+        KeyEvent ev = reader.next_event(50);
+        if (ev.key == Key::None) {
+            continue;
+        }
+        handle_event(ev);
+        if (running_) {
+            render();
+        }
+    }
+
+    persist_state();
+    term_.leave();
+    return 0;
+}
+
+void App::handle_event(const KeyEvent& ev) {
+    if (ev.key == Key::Resize) {
+        term_size_ = term_.size();
+        relayout(true);
+        return;
+    }
+    if (ev.key == Key::CtrlQ) {
+        running_ = false;
+        return;
+    }
+
+    // Global hotkeys work from any mode
+    if (ev.key == Key::CtrlShiftC) {
+        open_chapter_prompt();
+        return;
+    }
+    if (ev.key == Key::CtrlShiftB) {
+        open_book_prompt();
+        return;
+    }
+    if (ev.key == Key::CtrlShiftF) {
+        open_search_prompt();
+        return;
+    }
+
+    switch (mode_) {
+        case Mode::Reading:
+            handle_reading_key(ev);
+            break;
+        case Mode::InputChapter:
+            handle_chapter_input_key(ev);
+            break;
+        case Mode::InputBook:
+            handle_book_input_key(ev);
+            break;
+        case Mode::InputSearch:
+            handle_search_input_key(ev);
+            break;
+        case Mode::SearchResults:
+            handle_search_results_key(ev);
+            break;
+    }
+}
+
+void App::handle_reading_key(const KeyEvent& ev) {
+    const int page_step = std::max(1, static_cast<int>(term_size_.rows) - 3);
+    switch (ev.key) {
+        case Key::Right:
+            next_chapter();
+            break;
+        case Key::Left:
+            prev_chapter();
+            break;
+        case Key::ShiftRight:
+            next_book();
+            break;
+        case Key::ShiftLeft:
+            prev_book();
+            break;
+        case Key::Up:
+        case Key::MouseWheelUp:
+            scroll_by(-1);
+            break;
+        case Key::Down:
+        case Key::MouseWheelDown:
+            scroll_by(1);
+            break;
+        case Key::PageUp:
+            scroll_by(-page_step);
+            break;
+        case Key::PageDown:
+            scroll_by(page_step);
+            break;
+        case Key::Home:
+            scroll_line_ = 0;
+            sync_top_verse_from_scroll();
+            break;
+        case Key::End:
+            scroll_line_ = lines_.size();
+            clamp_scroll();
+            sync_top_verse_from_scroll();
+            break;
+        case Key::Escape:
+            if (highlighted_verse_id_ != kNoVerseId) {
+                highlighted_verse_id_ = kNoVerseId;
+                active_highlights_.clear();
+            }
+            break;
+        case Key::Char: {
+            const std::string& ch = ev.utf8;
+            if (ch == "q" || ch == "Q" || ch == "й" || ch == "Й") {
+                running_ = false;
+            } else if (ch == "c" || ch == "C" || ch == "с" || ch == "С") {
+                open_chapter_prompt();
+            } else if (ch == "b" || ch == "B" || ch == "и" || ch == "И") {
+                open_book_prompt();
+            } else if (ch == "f" || ch == "F" || ch == "/" || ch == "а" || ch == "А") {
+                open_search_prompt();
+            } else if (ch == "]" || ch == ">") {
+                next_book();
+            } else if (ch == "[" || ch == "<") {
+                prev_book();
+            } else if (ch == "j") {
+                scroll_by(1);
+            } else if (ch == "k") {
+                scroll_by(-1);
+            } else if (ch == " ") {
+                scroll_by(page_step);
+            } else if (ch == "n" && !search_resp_.hits.empty()) {
+                jump_to_search_hit((search_selected_ + 1) % search_resp_.hits.size());
+            } else if (ch == "N" && !search_resp_.hits.empty()) {
+                size_t prev = (search_selected_ == 0) ? (search_resp_.hits.size() - 1)
+                                                      : (search_selected_ - 1);
+                jump_to_search_hit(prev);
+            } else if (ch == "r" && !search_resp_.hits.empty()) {
+                mode_ = Mode::SearchResults;
+            }
+            break;
+        }
+        default:
+            break;
+    }
+}
+
+void App::handle_chapter_input_key(const KeyEvent& ev) {
+    switch (ev.key) {
+        case Key::Escape:
+            mode_ = Mode::Reading;
+            error_msg_.clear();
+            break;
+        case Key::Backspace:
+            utf8::pop_back_char(input_buf_);
+            error_msg_.clear();
+            break;
+        case Key::Enter: {
+            if (input_buf_.empty()) {
+                mode_ = Mode::Reading;
+                return;
+            }
+            const auto& b = ds_.book(cur_book_);
+            if (!is_ascii_digits(input_buf_)) {
+                error_msg_ = "Введите число от 1 до " + std::to_string(b.chapter_count);
+                return;
+            }
+            unsigned long num = 0;
+            try {
+                num = std::stoul(input_buf_);
+            } catch (...) {
+                num = 0;
+            }
+            if (num < 1 || num > b.chapter_count) {
+                error_msg_ = "Допустимы главы от 1 до " + std::to_string(b.chapter_count);
+                return;
+            }
+            go_to(cur_book_, static_cast<uint16_t>(num), 1, 0, false);
+            mode_ = Mode::Reading;
+            error_msg_.clear();
+            break;
+        }
+        case Key::Char:
+            if (ev.utf8.size() == 1 && ev.utf8[0] >= '0' && ev.utf8[0] <= '9' && input_buf_.size() < 4) {
+                input_buf_ += ev.utf8;
+                error_msg_.clear();
+            }
+            break;
+        default:
+            break;
+    }
+}
+
+void App::handle_book_input_key(const KeyEvent& ev) {
+    switch (ev.key) {
+        case Key::Escape:
+            mode_ = Mode::Reading;
+            error_msg_.clear();
+            break;
+        case Key::Backspace:
+            utf8::pop_back_char(input_buf_);
+            error_msg_.clear();
+            update_book_candidates();
+            break;
+        case Key::Up:
+        case Key::MouseWheelUp:
+            if (!book_candidates_.empty() && book_selected_ > 0) {
+                --book_selected_;
+            }
+            break;
+        case Key::Down:
+        case Key::MouseWheelDown:
+            if (!book_candidates_.empty() && book_selected_ + 1 < book_candidates_.size()) {
+                ++book_selected_;
+            }
+            break;
+        case Key::PageUp:
+            book_selected_ = (book_selected_ > 8) ? (book_selected_ - 8) : 0;
+            break;
+        case Key::PageDown:
+            if (!book_candidates_.empty()) {
+                book_selected_ = std::min(book_selected_ + 8, book_candidates_.size() - 1);
+            }
+            break;
+        case Key::Enter: {
+            if (is_ascii_digits(input_buf_)) {
+                unsigned long num = 0;
+                try {
+                    num = std::stoul(input_buf_);
+                } catch (...) {
+                    num = 0;
+                }
+                if (num < 1 || num > ds_.book_count) {
+                    error_msg_ = "Допустимы книги от 1 до " + std::to_string(ds_.book_count);
+                    return;
+                }
+                go_to(static_cast<uint16_t>(num), 1, 1, 0, false);
+                mode_ = Mode::Reading;
+                error_msg_.clear();
+                return;
+            }
+            if (!book_candidates_.empty()) {
+                uint16_t chosen = book_candidates_[std::min(book_selected_, book_candidates_.size() - 1)];
+                go_to(chosen, 1, 1, 0, false);
+                mode_ = Mode::Reading;
+                error_msg_.clear();
+            } else {
+                error_msg_ = "Книга не найдена (введите номер 1..66 или часть названия)";
+            }
+            break;
+        }
+        case Key::Char:
+            if (input_buf_.size() < 64) {
+                input_buf_ += ev.utf8;
+                error_msg_.clear();
+                update_book_candidates();
+            }
+            break;
+        default:
+            break;
+    }
+}
+
+void App::handle_search_input_key(const KeyEvent& ev) {
+    switch (ev.key) {
+        case Key::Escape:
+            mode_ = Mode::Reading;
+            error_msg_.clear();
+            break;
+        case Key::Tab:
+        case Key::Down:
+            if (!search_resp_.hits.empty()) {
+                mode_ = Mode::SearchResults;
+            }
+            break;
+        case Key::Backspace:
+            utf8::pop_back_char(input_buf_);
+            error_msg_.clear();
+            break;
+        case Key::Enter:
+            if (input_buf_.empty()) {
+                mode_ = Mode::Reading;
+                return;
+            }
+            execute_search();
+            break;
+        case Key::Char:
+            if (input_buf_.size() < 200) {
+                input_buf_ += ev.utf8;
+                error_msg_.clear();
+            }
+            break;
+        default:
+            break;
+    }
+}
+
+void App::handle_search_results_key(const KeyEvent& ev) {
+    const size_t list_rows = (term_size_.rows > 4) ? ((term_size_.rows - 3) / 2) : 1;
+    switch (ev.key) {
+        case Key::Escape:
+            mode_ = Mode::Reading;
+            break;
+        case Key::Up:
+        case Key::MouseWheelUp:
+            if (search_selected_ > 0) {
+                --search_selected_;
+                if (search_selected_ < search_scroll_) {
+                    search_scroll_ = search_selected_;
+                }
+            }
+            break;
+        case Key::Down:
+        case Key::MouseWheelDown:
+            if (search_selected_ + 1 < search_resp_.hits.size()) {
+                ++search_selected_;
+                if (search_selected_ >= search_scroll_ + list_rows) {
+                    search_scroll_ = search_selected_ - list_rows + 1;
+                }
+            }
+            break;
+        case Key::PageUp:
+            search_selected_ = (search_selected_ > list_rows) ? (search_selected_ - list_rows) : 0;
+            if (search_selected_ < search_scroll_) {
+                search_scroll_ = search_selected_;
+            }
+            break;
+        case Key::PageDown:
+            if (!search_resp_.hits.empty()) {
+                search_selected_ = std::min(search_selected_ + list_rows, search_resp_.hits.size() - 1);
+                if (search_selected_ >= search_scroll_ + list_rows) {
+                    search_scroll_ = search_selected_ - list_rows + 1;
+                }
+            }
+            break;
+        case Key::Enter:
+            if (!search_resp_.hits.empty()) {
+                jump_to_search_hit(search_selected_);
+            } else {
+                open_search_prompt();
+            }
+            break;
+        case Key::Char:
+            if (ev.utf8 == "q" || ev.utf8 == "Q") {
+                running_ = false;
+            } else if (ev.utf8 == "f" || ev.utf8 == "/") {
+                open_search_prompt();
+            } else if (ev.utf8 == "j" && search_selected_ + 1 < search_resp_.hits.size()) {
+                ++search_selected_;
+                if (search_selected_ >= search_scroll_ + list_rows) {
+                    search_scroll_ = search_selected_ - list_rows + 1;
+                }
+            } else if (ev.utf8 == "k" && search_selected_ > 0) {
+                --search_selected_;
+                if (search_selected_ < search_scroll_) {
+                    search_scroll_ = search_selected_;
+                }
+            }
+            break;
+        default:
+            break;
+    }
+}
+
+void App::render_reading_area(std::string& out, size_t content_rows, size_t cols) const {
+    for (size_t r = 0; r < content_rows; ++r) {
+        move_to(out, r + 1, 1);
+        out += "\x1b[2K"; // clear line
+        const size_t li = scroll_line_ + r;
+        if (li >= lines_.size()) {
+            continue;
+        }
+        const auto& wl = lines_[li];
+        if (wl.is_header) {
+            out += kCyanBold;
+            out += utf8::truncate(wl.prefix + wl.text, cols, true);
+            out += kReset;
+            continue;
+        }
+        if (wl.verse_num == 0) {
+            continue;
+        }
+
+        const bool is_matched_verse = (wl.verse_id == highlighted_verse_id_);
+        if (wl.line_in_verse == 0) {
+            if (is_matched_verse) {
+                out += kGreenBold;
+                std::string p = wl.prefix;
+                if (!p.empty()) p[0] = '>';
+                out += p;
+                out += kReset;
+            } else {
+                out += kYellowBold;
+                out += wl.prefix;
+                out += kReset;
+            }
+        } else {
+            out += wl.prefix;
+        }
+
+        if (is_matched_verse && !active_highlights_.empty()) {
+            append_highlighted_slice(out, wl.text, wl.verse_byte_start, active_highlights_, "");
+        } else {
+            out += wl.text;
+        }
+    }
+}
+
+void App::render_book_picker_overlay(std::string& out, size_t content_rows, size_t cols) const {
+    if (content_rows < 3) return;
+    const size_t list_rows = std::min<size_t>(content_rows - 1, 14);
+    const size_t start_row = content_rows - list_rows;
+
+    size_t scroll = 0;
+    if (book_selected_ >= list_rows) {
+        scroll = book_selected_ - list_rows + 1;
+    }
+
+    // Header separator line
+    move_to(out, start_row, 1);
+    out += "\x1b[2K";
+    out += kCyanBold;
+    std::string hdr = " Книги Библии (↑/↓ выбор, Enter переход, Esc отмена) — совпадений: " +
+                      std::to_string(book_candidates_.size());
+    append_padded_line(out, hdr, cols);
+    out += kReset;
+
+    for (size_t i = 0; i < list_rows; ++i) {
+        move_to(out, start_row + 1 + i, 1);
+        out += "\x1b[2K";
+        size_t idx = scroll + i;
+        if (idx >= book_candidates_.size()) {
+            continue;
+        }
+        uint16_t bnum = book_candidates_[idx];
+        const auto& bm = ds_.book(bnum);
+        char line_buf[256];
+        std::snprintf(line_buf, sizeof(line_buf), " %2u. %s (%u гл.)",
+                      bnum, bm.name, bm.chapter_count);
+        if (idx == book_selected_) {
+            out += kSelectedRow;
+            append_padded_line(out, line_buf, cols);
+            out += kReset;
+        } else {
+            out += utf8::truncate(line_buf, cols, true);
+        }
+    }
+}
+
+void App::render_search_results(std::string& out, size_t content_rows, size_t cols) const {
+    if (content_rows == 0) return;
+
+    // Header line
+    move_to(out, 1, 1);
+    out += "\x1b[2K";
+    out += kCyanBold;
+    char hdr_buf[512];
+    std::snprintf(
+        hdr_buf, sizeof(hdr_buf),
+        " Поиск: \"%s\" — найдено: %zu%s (%.2f мс)  [↑/↓ выбор, Enter открыть, Esc назад]",
+        search_resp_.query.c_str(),
+        search_resp_.total_matches,
+        search_resp_.partial_fallback ? " (частичное)" : "",
+        search_resp_.elapsed_ms
+    );
+    out += utf8::truncate(hdr_buf, cols, true);
+    out += kReset;
+
+    // Divider
+    if (content_rows >= 2) {
+        move_to(out, 2, 1);
+        out += "\x1b[2K";
+        out += kDim;
+        for (size_t i = 0; i < cols; ++i) out += "─";
+        out += kReset;
+    }
+
+    if (search_resp_.hits.empty()) {
+        if (content_rows >= 4) {
+            move_to(out, 4, 1);
+            out += "\x1b[2K  Ничего не найдено. Нажмите Ctrl+Shift+F (или f) для нового поиска, Esc для возврата.";
+        }
+        for (size_t r = 5; r <= content_rows; ++r) {
+            move_to(out, r, 1);
+            out += "\x1b[2K";
+        }
+        return;
+    }
+
+    // Render 2 lines per result: line 1 = address, line 2 = snippet with highlights
+    size_t row = 3;
+    size_t idx = search_scroll_;
+    while (row + 1 <= content_rows) {
+        if (idx >= search_resp_.hits.size()) {
+            move_to(out, row, 1);
+            out += "\x1b[2K";
+            ++row;
+            continue;
+        }
+        const auto& hit = search_resp_.hits[idx];
+        const auto& bm = ds_.book(hit.book_num);
+        const bool selected = (idx == search_selected_);
+
+        // Address row
+        move_to(out, row, 1);
+        out += "\x1b[2K";
+        char ref_buf[160];
+        std::snprintf(ref_buf, sizeof(ref_buf), " %s %u:%u  (%zu/%zu)",
+                      bm.name, hit.chapter_num, hit.verse_num,
+                      idx + 1, search_resp_.hits.size());
+        if (selected) {
+            out += kSelectedRow;
+            append_padded_line(out, ref_buf, cols);
+            out += kReset;
+        } else {
+            out += kYellowBold;
+            out += utf8::truncate(ref_buf, cols, true);
+            out += kReset;
+        }
+        ++row;
+
+        if (row > content_rows) break;
+
+        // Snippet row with word highlights
+        move_to(out, row, 1);
+        out += "\x1b[2K";
+        std::string_view vtext = ds_.verse_text(hit.verse_id);
+        const size_t avail = (cols > 4) ? (cols - 4) : cols;
+
+        // Center snippet around first highlight if verse is longer than screen width
+        size_t start_byte = 0;
+        if (utf8::display_width(vtext) > avail && !hit.highlights.empty()) {
+            size_t hpos = hit.highlights.front().byte_start;
+            if (hpos > 40) {
+                start_byte = hpos - 40;
+                // Align to valid UTF-8 leading byte
+                while (start_byte < vtext.size() &&
+                       (static_cast<unsigned char>(vtext[start_byte]) & 0xC0) == 0x80) {
+                    ++start_byte;
+                }
+                // Advance to next space for cleaner snippet start
+                size_t sp = vtext.find(' ', start_byte);
+                if (sp != std::string_view::npos && sp < hpos) {
+                    start_byte = sp + 1;
+                }
+            }
+        }
+
+        std::string_view tail = vtext.substr(start_byte);
+        std::string shown = utf8::truncate(tail, avail > 3 ? (avail - 3) : avail, false);
+        bool prefix_dots = (start_byte > 0);
+        bool suffix_dots = (shown.size() < tail.size());
+
+        out += "   ";
+        if (prefix_dots) out += "...";
+        append_highlighted_slice(out, shown, start_byte, hit.highlights, "");
+        if (suffix_dots) out += "...";
+
+        ++row;
+        ++idx;
+    }
+    while (row <= content_rows) {
+        move_to(out, row, 1);
+        out += "\x1b[2K";
+        ++row;
+    }
+}
+
+void App::render_prompt_bar(std::string& out, size_t row_1based, size_t cols,
+                            size_t& cursor_row, size_t& cursor_col) const {
+    move_to(out, row_1based, 1);
+    out += "\x1b[2K";
+
+    std::string label;
+    if (mode_ == Mode::InputChapter) {
+        const auto& b = ds_.book(cur_book_);
+        label = " Номер главы (" + std::string(b.name) + ", 1.." +
+                std::to_string(b.chapter_count) + "): ";
+    } else if (mode_ == Mode::InputBook) {
+        label = " Номер книги (1.." + std::to_string(ds_.book_count) + " или название): ";
+    } else if (mode_ == Mode::InputSearch) {
+        label = " Полнотекстовый поиск (Enter — найти, Esc — отмена): ";
+    }
+
+    if (!error_msg_.empty()) {
+        out += kErrorStyle;
+        append_padded_line(out, " " + error_msg_ + " | " + label + input_buf_, cols);
+        out += kReset;
+    } else {
+        out += kPromptBar;
+        std::string full = label + input_buf_;
+        append_padded_line(out, full, cols);
+        out += kReset;
+    }
+
+    cursor_row = row_1based;
+    size_t col_pos = 1 + utf8::display_width(label) + utf8::display_width(input_buf_);
+    if (!error_msg_.empty()) {
+        col_pos = 1 + utf8::display_width(" " + error_msg_ + " | " + label + input_buf_);
+    }
+    cursor_col = std::min(col_pos, cols);
+}
+
+void App::render_status_bar(std::string& out, size_t row_1based, size_t cols) const {
+    move_to(out, row_1based, 1);
+    out += "\x1b[2K";
+    out += kStatusBar;
+
+    const auto& b = ds_.book(cur_book_);
+    char left_buf[256];
+    std::snprintf(left_buf, sizeof(left_buf), " [%u/%u] %s — Глава %u/%u (стих %u)",
+                  b.number, ds_.book_count, b.name, cur_chapter_, b.chapter_count, top_verse_);
+    std::string left(left_buf);
+
+    std::string right = "←/→ гл  ⇧←/→ кн  ^⇧B/^⇧C  ^⇧F поиск  q выход ";
+    size_t lw = utf8::display_width(left);
+    size_t rw = utf8::display_width(right);
+
+    if (lw + rw + 2 <= cols) {
+        out += left;
+        out.append(cols - lw - rw, ' ');
+        out += right;
+    } else if (lw < cols) {
+        out += left;
+        out.append(cols - lw, ' ');
+    } else {
+        out += utf8::truncate(left, cols, true);
+    }
+    out += kReset;
+}
+
+void App::render() {
+    const size_t cols = std::max<size_t>(term_size_.cols, 20);
+    const size_t rows = std::max<size_t>(term_size_.rows, 5);
+    const bool has_prompt = (mode_ == Mode::InputChapter ||
+                             mode_ == Mode::InputBook ||
+                             mode_ == Mode::InputSearch);
+    const size_t status_row = rows;
+    const size_t prompt_row = has_prompt ? (rows - 1) : 0;
+    const size_t content_rows = has_prompt ? (rows - 2) : (rows - 1);
+
+    std::string frame;
+    frame.reserve(cols * rows * 2);
+    frame += "\x1b[?25l"; // hide cursor during redraw
+
+    if (mode_ == Mode::SearchResults) {
+        render_search_results(frame, content_rows, cols);
+    } else {
+        render_reading_area(frame, content_rows, cols);
+        if (mode_ == Mode::InputBook) {
+            render_book_picker_overlay(frame, content_rows, cols);
+        }
+    }
+
+    size_t cursor_row = 1;
+    size_t cursor_col = 1;
+    if (has_prompt) {
+        render_prompt_bar(frame, prompt_row, cols, cursor_row, cursor_col);
+    }
+
+    // Bottom status bar with current book title and chapter is ALWAYS visible
+    render_status_bar(frame, status_row, cols);
+
+    if (has_prompt) {
+        move_to(frame, cursor_row, cursor_col);
+        frame += "\x1b[?25h"; // show cursor in input prompt
+    }
+
+    term_.write_all(frame);
+}
+
+} // namespace bible::tui
