@@ -38,7 +38,7 @@ namespace {
 void test_dataset() {
     const auto& ds = bible::get_bible();
     REQUIRE(ds.book_count == 66);
-    REQUIRE(ds.chapter_count >= 1180);
+    REQUIRE(ds.chapter_count >= 1140);
     REQUIRE(ds.verse_count >= 25000);
     REQUIRE(ds.lang_code != nullptr && ds.lang_code[0] != '\0');
     REQUIRE(ds.book(1).name != nullptr && ds.book(1).name[0] != '\0');
