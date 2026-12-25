@@ -56,16 +56,15 @@ def load_from_gen_headers(gen_dir: str, lang_code: str = ""):
         return chapters
 
     for b in range(1, 67):
-        hpath = os.path.join(gen_dir, f"Bible{b}.h")
+        patch_path = os.path.join(repo_root, "tools", "patches", lang_code, "gen", f"Bible{b}.h") if lang_code else ""
+        if patch_path and os.path.isfile(patch_path):
+            hpath = patch_path
+        else:
+            hpath = os.path.join(gen_dir, f"Bible{b}.h")
         if not os.path.isfile(hpath):
             raise FileNotFoundError(f"Missing generated header: {hpath}")
         chapters = parse_header(hpath)
         ch_nums = sorted(chapters.keys())
-        if not ch_nums and lang_code:
-            patch_path = os.path.join(repo_root, "tools", "patches", lang_code, "gen", f"Bible{b}.h")
-            if os.path.isfile(patch_path):
-                chapters = parse_header(patch_path)
-                ch_nums = sorted(chapters.keys())
         if not ch_nums:
             print(f"Warning: {hpath} has 0 chapters in source corpus; inserting placeholder chapter", file=sys.stderr)
             books_chapters.append([[(1, "[—]")]])
