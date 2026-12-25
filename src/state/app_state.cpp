@@ -57,7 +57,11 @@ ReadingState load_state(const BibleDataset& ds, const std::string& path) {
                 }
             } else if (key == "zoom_level") {
                 int zl = std::stoi(val);
+#ifdef BIBLE_PLATFORM_LINUX
                 if (zl >= -4 && zl <= 18) {
+#else
+                if (zl >= -4 && zl <= 8) {
+#endif
                     st.zoom_level = zl;
                 }
             }

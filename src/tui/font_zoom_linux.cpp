@@ -535,6 +535,10 @@ FontZoom::FontZoom(const Terminal& term) : term_(term) {
             bridge_port_explicit_ = true;
         }
     }
+    // Ghostty does not render VT100 DECDHL (\x1b#3/\x1b#4) and prints both halves as duplicate lines.
+    if (env_contains("TERM", "ghostty") || env_non_empty("GHOSTTY_RESOURCES_DIR")) {
+        decdhl_supported_ = false;
+    }
     backend_ = detect_backend();
 }
 
@@ -935,6 +939,9 @@ TextScale FontZoom::text_scale() const noexcept {
         }
     }
     if (backend_ == FontBackend::None) {
+        if (!decdhl_supported_) {
+            return {};
+        }
         if (zoom_level_ == 1) return {false, true, false, 2, 0, 0, 2, 2};
         if (zoom_level_ >= 2) return {false, true, true, 2, 0, 0, 2, 2};
     }
@@ -1087,6 +1094,11 @@ std::string FontZoom::step(int direction) {
         return "Шрифт xterm: " + std::string(zoom_level_ >= 0 ? "+" : "") + std::to_string(zoom_level_);
     }
 
+    if (!decdhl_supported_) {
+        zoom_level_ = 0;
+        font_size_ = 0;
+        return "Используйте Cmd++/Cmd+-";
+    }
     zoom_level_ = std::clamp(zoom_level_ + dir, 0, 2);
     font_size_ = (zoom_level_ == 0) ? 0 : (zoom_level_ == 1 ? 24 : 28);
     if (zoom_level_ == 0) return "Шрифт: 1x";
@@ -1136,6 +1148,9 @@ std::string FontZoom::status_label() const {
         }
     }
     if (backend_ == FontBackend::None) {
+        if (!decdhl_supported_) {
+            return "Cmd+/-";
+        }
         if (zoom_level_ == 1) return "2x";
         if (zoom_level_ >= 2) return "2x bold";
         return {};
