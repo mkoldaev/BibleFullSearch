@@ -108,8 +108,9 @@ void App::persist_state() const {
 }
 
 void App::relayout(bool keep_verse_position) {
-    const size_t wrap_cols = font_zoom_.is_double_size()
-                                 ? std::max<size_t>(20, term_size_.cols / 2)
+    const auto scale = font_zoom_.text_scale();
+    const size_t wrap_cols = (scale.cell_w > 1)
+                                 ? std::max<size_t>(16, term_size_.cols / static_cast<size_t>(scale.cell_w))
                                  : term_size_.cols;
     lines_ = layout_chapter(ds_, cur_book_, cur_chapter_, wrap_cols);
     if (keep_verse_position) {
@@ -121,9 +122,9 @@ void App::relayout(bool keep_verse_position) {
 
 void App::clamp_scroll() {
     size_t content_rows = (term_size_.rows > 1) ? (term_size_.rows - 1) : 1;
-    size_t visible_lines = font_zoom_.is_double_size()
-                               ? std::max<size_t>(1, content_rows / 2)
-                               : content_rows;
+    const auto scale = font_zoom_.text_scale();
+    const size_t step_h = static_cast<size_t>(std::max(1, scale.cell_h));
+    size_t visible_lines = std::max<size_t>(1, content_rows / step_h);
     if (lines_.size() <= visible_lines) {
         scroll_line_ = 0;
     } else {
@@ -323,6 +324,7 @@ int App::run() {
     }
 
     term_size_ = term_.size();
+    font_zoom_.probe_terminal();
     load_initial_state();
     render();
 
@@ -404,7 +406,8 @@ void App::handle_event(const KeyEvent& ev) {
 
 void App::handle_reading_key(const KeyEvent& ev) {
     const int raw_rows = std::max(1, static_cast<int>(term_size_.rows) - 3);
-    const int page_step = font_zoom_.is_double_size() ? std::max(1, raw_rows / 2) : raw_rows;
+    const int step_h = std::max(1, font_zoom_.text_scale().cell_h);
+    const int page_step = std::max(1, raw_rows / step_h);
     switch (ev.key) {
         case Key::Right:
             next_chapter();
@@ -707,9 +710,103 @@ void App::handle_search_results_key(const KeyEvent& ev) {
 }
 
 void App::render_reading_area(std::string& out, size_t content_rows, size_t cols) const {
-    const bool double_size = font_zoom_.is_double_size();
-    const bool bold_text = font_zoom_.is_bold_text();
-    const size_t effective_cols = double_size ? std::max<size_t>(20, cols / 2) : cols;
+    const auto scale = font_zoom_.text_scale();
+    const size_t effective_cols = (scale.cell_w > 1)
+                                      ? std::max<size_t>(16, cols / static_cast<size_t>(scale.cell_w))
+                                      : cols;
+
+    // Kitty Text Sizing Protocol (OSC 66): native fractional & integer scaling over SSH
+    if (scale.use_osc66) {
+        const std::string meta = scale.osc66_meta();
+        const size_t step_h = static_cast<size_t>(std::max(1, scale.cell_h));
+
+        auto emit_osc66 = [&](std::string_view text) {
+            if (text.empty()) return;
+            out += "\x1b]66;";
+            out += meta;
+            out += ";";
+            out += text;
+            out += "\x1b\\";
+        };
+
+        auto emit_osc66_highlighted = [&](std::string_view slice_text,
+                                          size_t slice_base_offset,
+                                          const std::vector<search::HighlightSpan>& spans) {
+            if (spans.empty()) {
+                emit_osc66(slice_text);
+                return;
+            }
+            const size_t slice_end = slice_base_offset + slice_text.size();
+            size_t cur = slice_base_offset;
+            for (const auto& sp : spans) {
+                size_t s = std::max(sp.byte_start, slice_base_offset);
+                size_t e = std::min(sp.byte_start + sp.byte_len, slice_end);
+                if (e <= s) continue;
+                if (s > cur) {
+                    emit_osc66(slice_text.substr(cur - slice_base_offset, s - cur));
+                }
+                out += kHighlight;
+                emit_osc66(slice_text.substr(s - slice_base_offset, e - s));
+                out += kReset;
+                cur = e;
+            }
+            if (cur < slice_end) {
+                emit_osc66(slice_text.substr(cur - slice_base_offset, slice_end - cur));
+            }
+        };
+
+        size_t screen_row = 1;
+        size_t li = scroll_line_;
+        while (screen_row + step_h - 1 <= content_rows) {
+            for (size_t k = 0; k < step_h; ++k) {
+                move_to(out, screen_row + k, 1);
+                out += "\x1b[2K";
+            }
+            if (li < lines_.size()) {
+                const auto& wl = lines_[li];
+                move_to(out, screen_row, 1);
+                if (wl.is_header) {
+                    out += kCyanBold;
+                    emit_osc66(utf8::truncate(wl.prefix + wl.text, effective_cols, true));
+                    out += kReset;
+                } else if (wl.verse_num > 0) {
+                    const bool is_matched_verse = (wl.verse_id == highlighted_verse_id_);
+                    if (wl.line_in_verse == 0) {
+                        if (is_matched_verse) {
+                            out += kGreenBold;
+                            std::string p = wl.prefix;
+                            if (!p.empty()) p[0] = '>';
+                            emit_osc66(p);
+                            out += kReset;
+                        } else {
+                            out += kYellowBold;
+                            emit_osc66(wl.prefix);
+                            out += kReset;
+                        }
+                    } else {
+                        emit_osc66(wl.prefix);
+                    }
+                    if (is_matched_verse && !active_highlights_.empty()) {
+                        emit_osc66_highlighted(wl.text, wl.verse_byte_start, active_highlights_);
+                    } else {
+                        emit_osc66(wl.text);
+                    }
+                }
+            }
+            screen_row += step_h;
+            ++li;
+        }
+        while (screen_row <= content_rows) {
+            move_to(out, screen_row, 1);
+            out += "\x1b[2K";
+            ++screen_row;
+        }
+        return;
+    }
+
+    const bool double_size = scale.use_decdhl;
+    const bool bold_text = scale.bold;
+    const char* clear_1x = (font_zoom_.backend() == FontBackend::None) ? "\x1b#5\x1b[2K" : "\x1b[2K";
 
     auto format_line = [&](const WrappedLine& wl, std::string& dst) {
         if (wl.is_header) {
@@ -756,7 +853,7 @@ void App::render_reading_area(std::string& out, size_t content_rows, size_t cols
     if (!double_size) {
         for (size_t r = 0; r < content_rows; ++r) {
             move_to(out, r + 1, 1);
-            out += "\x1b#5\x1b[2K"; // reset to normal 1x line & clear
+            out += clear_1x; // reset to normal 1x line & clear
             const size_t li = scroll_line_ + r;
             if (li >= lines_.size()) {
                 continue;
@@ -807,9 +904,11 @@ void App::render_book_picker_overlay(std::string& out, size_t content_rows, size
         scroll = book_selected_ - list_rows + 1;
     }
 
+    const char* clear_1x = (font_zoom_.backend() == FontBackend::None) ? "\x1b#5\x1b[2K" : "\x1b[2K";
+
     // Header separator line
     move_to(out, start_row, 1);
-    out += "\x1b#5\x1b[2K";
+    out += clear_1x;
     out += kCyanBold;
     std::string hdr = " Книги Библии (↑/↓ выбор, Enter переход, Esc отмена) — совпадений: " +
                       std::to_string(book_candidates_.size());
@@ -818,7 +917,7 @@ void App::render_book_picker_overlay(std::string& out, size_t content_rows, size
 
     for (size_t i = 0; i < list_rows; ++i) {
         move_to(out, start_row + 1 + i, 1);
-        out += "\x1b#5\x1b[2K";
+        out += clear_1x;
         size_t idx = scroll + i;
         if (idx >= book_candidates_.size()) {
             continue;
@@ -841,9 +940,11 @@ void App::render_book_picker_overlay(std::string& out, size_t content_rows, size
 void App::render_search_results(std::string& out, size_t content_rows, size_t cols) const {
     if (content_rows == 0) return;
 
+    const char* clear_1x = (font_zoom_.backend() == FontBackend::None) ? "\x1b#5\x1b[2K" : "\x1b[2K";
+
     // Header line
     move_to(out, 1, 1);
-    out += "\x1b#5\x1b[2K";
+    out += clear_1x;
     out += kCyanBold;
     char hdr_buf[512];
     std::snprintf(
@@ -860,7 +961,7 @@ void App::render_search_results(std::string& out, size_t content_rows, size_t co
     // Divider
     if (content_rows >= 2) {
         move_to(out, 2, 1);
-        out += "\x1b#5\x1b[2K";
+        out += clear_1x;
         out += kDim;
         for (size_t i = 0; i < cols; ++i) out += "─";
         out += kReset;
@@ -869,11 +970,12 @@ void App::render_search_results(std::string& out, size_t content_rows, size_t co
     if (search_resp_.hits.empty()) {
         if (content_rows >= 4) {
             move_to(out, 4, 1);
-            out += "\x1b#5\x1b[2K  Ничего не найдено. Нажмите Ctrl+Shift+F (или f) для нового поиска, Esc для возврата.";
+            out += clear_1x;
+            out += "  Ничего не найдено. Нажмите Ctrl+Shift+F (или f) для нового поиска, Esc для возврата.";
         }
         for (size_t r = 5; r <= content_rows; ++r) {
             move_to(out, r, 1);
-            out += "\x1b#5\x1b[2K";
+            out += clear_1x;
         }
         return;
     }
@@ -884,7 +986,7 @@ void App::render_search_results(std::string& out, size_t content_rows, size_t co
     while (row + 1 <= content_rows) {
         if (idx >= search_resp_.hits.size()) {
             move_to(out, row, 1);
-            out += "\x1b#5\x1b[2K";
+            out += clear_1x;
             ++row;
             continue;
         }
@@ -894,7 +996,7 @@ void App::render_search_results(std::string& out, size_t content_rows, size_t co
 
         // Address row
         move_to(out, row, 1);
-        out += "\x1b#5\x1b[2K";
+        out += clear_1x;
         char ref_buf[160];
         std::snprintf(ref_buf, sizeof(ref_buf), " %s %u:%u  (%zu/%zu)",
                       bm.name, hit.chapter_num, hit.verse_num,
@@ -914,7 +1016,7 @@ void App::render_search_results(std::string& out, size_t content_rows, size_t co
 
         // Snippet row with word highlights
         move_to(out, row, 1);
-        out += "\x1b#5\x1b[2K";
+        out += clear_1x;
         std::string_view vtext = ds_.verse_text(hit.verse_id);
         const size_t avail = (cols > 4) ? (cols - 4) : cols;
 
@@ -952,7 +1054,7 @@ void App::render_search_results(std::string& out, size_t content_rows, size_t co
     }
     while (row <= content_rows) {
         move_to(out, row, 1);
-        out += "\x1b#5\x1b[2K";
+        out += clear_1x;
         ++row;
     }
 }
@@ -960,7 +1062,7 @@ void App::render_search_results(std::string& out, size_t content_rows, size_t co
 void App::render_prompt_bar(std::string& out, size_t row_1based, size_t cols,
                             size_t& cursor_row, size_t& cursor_col) const {
     move_to(out, row_1based, 1);
-    out += "\x1b#5\x1b[2K";
+    out += (font_zoom_.backend() == FontBackend::None) ? "\x1b#5\x1b[2K" : "\x1b[2K";
 
     std::string label;
     if (mode_ == Mode::InputChapter) {
@@ -994,7 +1096,7 @@ void App::render_prompt_bar(std::string& out, size_t row_1based, size_t cols,
 
 void App::render_status_bar(std::string& out, size_t row_1based, size_t cols) const {
     move_to(out, row_1based, 1);
-    out += "\x1b#5\x1b[2K";
+    out += (font_zoom_.backend() == FontBackend::None) ? "\x1b#5\x1b[2K" : "\x1b[2K";
     out += kStatusBar;
 
     const auto& b = ds_.book(cur_book_);

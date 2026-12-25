@@ -3,6 +3,7 @@
 #include <algorithm>
 #include <cstdio>
 #include <cstdlib>
+#include <cstring>
 #include <fcntl.h>
 #include <string>
 #include <sys/wait.h>
@@ -18,12 +19,16 @@ bool env_non_empty(const char* name) noexcept {
     return v != nullptr && v[0] != '\0';
 }
 
+bool env_contains(const char* name, const char* substr) noexcept {
+    const char* v = std::getenv(name);
+    return v != nullptr && std::strstr(v, substr) != nullptr;
+}
+
 #ifdef __APPLE__
 bool env_equals(const char* name, const char* expected) noexcept {
     const char* v = std::getenv(name);
     return v != nullptr && std::string(v) == expected;
 }
-#endif
 
 // Run external command without a shell, optionally capturing stdout/stderr.
 bool run_exec_capture(const std::vector<const char*>& argv,
@@ -108,8 +113,20 @@ bool run_exec_capture(const std::vector<const char*>& argv,
     }
     return WIFEXITED(status) && WEXITSTATUS(status) == 0;
 }
+#endif
 
 } // namespace
+
+std::string TextScale::osc66_meta() const {
+    if (!use_osc66 || s <= 1) {
+        return {};
+    }
+    std::string m = "s=" + std::to_string(s);
+    if (n > 0 && d > n) {
+        m += ":n=" + std::to_string(n) + ":d=" + std::to_string(d) + ":v=2";
+    }
+    return m;
+}
 
 FontZoom::FontZoom(const Terminal& term) : term_(term) {
     if (const char* tn = ::ttyname(STDIN_FILENO); tn != nullptr && tn[0] != '\0') {
@@ -128,21 +145,96 @@ FontBackend FontZoom::detect_backend() const noexcept {
     if (env_non_empty("BIBLE_SEARCH_NO_NATIVE_FONT")) {
         return FontBackend::None;
     }
-    if (env_non_empty("SSH_CONNECTION") || env_non_empty("SSH_TTY")) {
-        return FontBackend::None;
+    if (env_non_empty("BIBLE_SEARCH_FORCE_OSC66")) {
+        return FontBackend::KittyOsc66;
     }
 #ifdef __APPLE__
-    if (env_equals("TERM_PROGRAM", "Apple_Terminal")) {
+    const bool over_ssh = env_non_empty("SSH_CONNECTION") || env_non_empty("SSH_TTY");
+    if (!over_ssh && env_equals("TERM_PROGRAM", "Apple_Terminal")) {
         return FontBackend::MacTerminal;
     }
 #endif
-    if (env_non_empty("KITTY_WINDOW_ID")) {
-        return FontBackend::Kitty;
+    if (env_non_empty("KITTY_WINDOW_ID") || env_contains("TERM", "kitty")) {
+        return FontBackend::KittyOsc66;
     }
     if (env_non_empty("XTERM_VERSION")) {
         return FontBackend::XtermOsc50;
     }
     return FontBackend::None;
+}
+
+bool FontZoom::probe_osc66_support() const {
+    if (!term_.is_active()) {
+        return false;
+    }
+    // Official Kitty Text Sizing Protocol probe:
+    // Move to (1,1), emit 2x space via OSC 66, query cursor position (DSR 6n).
+    // Supporting terminals advance cursor to column 3 (ESC[1;3R); others stay at column 1.
+    term_.write_all("\x1b[1;1H\x1b[2K\x1b]66;s=2; \x1b\\\x1b[6n");
+
+    std::string resp;
+    for (int iter = 0; iter < 6; ++iter) {
+        if (term_.poll_input(25) <= 0) {
+            if (!resp.empty()) break;
+            continue;
+        }
+        char buf[64];
+        ssize_t n = term_.read_bytes(buf, sizeof(buf));
+        if (n <= 0) break;
+        resp.append(buf, static_cast<size_t>(n));
+        if (resp.find('R') != std::string::npos) {
+            break;
+        }
+    }
+
+    // Clear probe line
+    term_.write_all("\x1b[1;1H\x1b[2K");
+
+    auto esc = resp.find("\x1b[");
+    if (esc == std::string::npos) {
+        return false;
+    }
+    auto semi = resp.find(';', esc + 2);
+    auto rpos = resp.find('R', esc + 2);
+    if (semi == std::string::npos || rpos == std::string::npos || semi >= rpos) {
+        return false;
+    }
+    try {
+        int col = std::stoi(resp.substr(semi + 1, rpos - semi - 1));
+        return col >= 3;
+    } catch (...) {
+        return false;
+    }
+}
+
+void FontZoom::probe_terminal() {
+    if (env_non_empty("BIBLE_SEARCH_NO_NATIVE_FONT")) {
+        return;
+    }
+    if (backend_ == FontBackend::None) {
+        if (probe_osc66_support()) {
+            backend_ = FontBackend::KittyOsc66;
+        }
+    }
+}
+
+TextScale FontZoom::text_scale() const noexcept {
+    if (backend_ == FontBackend::KittyOsc66) {
+        switch (zoom_level_) {
+            case 1: return {true, false, false, 2, 5, 8, 2, 2}; // 1.25x
+            case 2: return {true, false, false, 2, 3, 4, 2, 2}; // 1.50x
+            case 3: return {true, false, false, 2, 7, 8, 2, 2}; // 1.75x
+            case 4: return {true, false, false, 2, 0, 0, 2, 2}; // 2.00x
+            case 5: return {true, false, false, 3, 5, 6, 3, 3}; // 2.50x
+            case 6: return {true, false, false, 3, 0, 0, 3, 3}; // 3.00x
+            default: return {};                                 // 1.00x
+        }
+    }
+    if (backend_ == FontBackend::None) {
+        if (zoom_level_ == 1) return {false, true, false, 2, 0, 0, 2, 2}; // DECDHL 2x
+        if (zoom_level_ >= 2) return {false, true, true, 2, 0, 0, 2, 2};  // DECDHL 2x bold
+    }
+    return {};
 }
 
 int FontZoom::query_native_font_size() const {
@@ -220,13 +312,10 @@ bool FontZoom::apply_native_font_size(int pt) {
             "    set b0 to bounds of targetWin\n"
             "    set c0 to number of columns of targetTab\n"
             "    set r0 to number of rows of targetTab\n"
-            "    set f0 to font size of current settings of targetTab\n"
             "    set font size of current settings of targetTab to " + pt_s + "\n"
             "    delay 0.06\n"
             "    set bounds of targetWin to b0\n"
             "    delay 0.04\n"
-            "    -- If tab had a Cmd++/Cmd+- temporary zoom override, Apple Terminal ignores\n"
-            "    -- font size changes until Cmd+0 (Default Font Size) resets the override.\n"
             "    if ((number of columns of targetTab) is c0) and ((number of rows of targetTab) is r0) then\n"
             "      try\n"
             "        if (id of targetWin) is (id of front window) then\n"
@@ -250,10 +339,6 @@ bool FontZoom::apply_native_font_size(int pt) {
         return ok;
     }
 #endif
-    if (backend_ == FontBackend::Kitty) {
-        std::string arg = std::to_string(pt);
-        return run_exec_capture({"kitten", "@", "set-font-size", arg.c_str()}, nullptr);
-    }
     return false;
 }
 
@@ -271,6 +356,13 @@ void FontZoom::apply_xterm_delta(int delta_steps) const {
 }
 
 void FontZoom::restore(int saved_font_size, int saved_zoom_level) {
+    if (backend_ == FontBackend::KittyOsc66) {
+        zoom_level_ = std::clamp(saved_zoom_level, 0, kMaxOsc66Level);
+        font_size_ = (saved_font_size >= kMinFontPt && saved_font_size <= kMaxFontPt)
+                         ? saved_font_size
+                         : 0;
+        return;
+    }
     if (backend_ == FontBackend::None) {
         zoom_level_ = std::clamp(saved_zoom_level, 0, 2);
         font_size_ = (saved_font_size >= kMinFontPt && saved_font_size <= kMaxFontPt)
@@ -281,7 +373,7 @@ void FontZoom::restore(int saved_font_size, int saved_zoom_level) {
     zoom_level_ = std::clamp(saved_zoom_level, kMinZoomLevel, kMaxZoomLevel);
     if (saved_font_size >= kMinFontPt && saved_font_size <= kMaxFontPt) {
         font_size_ = saved_font_size;
-        if (backend_ == FontBackend::MacTerminal || backend_ == FontBackend::Kitty) {
+        if (backend_ == FontBackend::MacTerminal) {
             apply_native_font_size(font_size_);
         }
     } else {
@@ -307,8 +399,8 @@ std::string FontZoom::step(int direction) {
     }
     const int dir = (direction > 0) ? 1 : -1;
 
-    if (backend_ == FontBackend::MacTerminal || backend_ == FontBackend::Kitty) {
-        int live = (backend_ == FontBackend::MacTerminal) ? query_native_font_size() : 0;
+    if (backend_ == FontBackend::MacTerminal) {
+        int live = query_native_font_size();
         int base = (live >= kMinFontPt && live <= kMaxFontPt)
                        ? live
                        : ((font_size_ > 0) ? font_size_ : initial_font_size_);
@@ -317,6 +409,13 @@ std::string FontZoom::step(int direction) {
         zoom_level_ = std::clamp(zoom_level_ + dir, kMinZoomLevel, kMaxZoomLevel);
         apply_native_font_size(font_size_);
         return "Шрифт: " + std::to_string(font_size_) + " pt";
+    }
+
+    if (backend_ == FontBackend::KittyOsc66) {
+        zoom_level_ = std::clamp(zoom_level_ + dir, 0, kMaxOsc66Level);
+        static constexpr int kApproxPt[] = {12, 15, 18, 21, 24, 30, 36};
+        font_size_ = (zoom_level_ == 0) ? 0 : kApproxPt[zoom_level_];
+        return "Шрифт: " + status_label();
     }
 
     if (backend_ == FontBackend::XtermOsc50) {
@@ -329,8 +428,7 @@ std::string FontZoom::step(int direction) {
         return "Шрифт xterm: " + std::string(zoom_level_ >= 0 ? "+" : "") + std::to_string(zoom_level_);
     }
 
-    // Headless Linux / SSH / tmux: use VT100 DECDHL 2x double-size font levels:
-    // 0 = 1x normal, 1 = 2x double-height/double-width, 2 = 2x bold
+    // Basic headless TTY / SSH fallback: VT100 DECDHL 2x
     zoom_level_ = std::clamp(zoom_level_ + dir, 0, 2);
     font_size_ = (zoom_level_ == 0) ? 0 : (zoom_level_ == 1 ? 24 : 28);
     if (zoom_level_ == 0) return "Шрифт: 1x";
@@ -345,12 +443,6 @@ std::string FontZoom::reset() {
         apply_native_font_size(font_size_);
         return "Шрифт сброшен: " + std::to_string(font_size_) + " pt";
     }
-    if (backend_ == FontBackend::Kitty) {
-        font_size_ = 0;
-        zoom_level_ = 0;
-        run_exec_capture({"kitten", "@", "set-font-size", "0"}, nullptr);
-        return "Шрифт сброшен";
-    }
     if (backend_ == FontBackend::XtermOsc50 && zoom_level_ != 0) {
         apply_xterm_delta(-zoom_level_);
     }
@@ -362,6 +454,17 @@ std::string FontZoom::reset() {
 std::string FontZoom::status_label() const {
     if (!last_error_.empty()) {
         return "err: " + last_error_;
+    }
+    if (backend_ == FontBackend::KittyOsc66) {
+        switch (zoom_level_) {
+            case 1: return "1.25x";
+            case 2: return "1.5x";
+            case 3: return "1.75x";
+            case 4: return "2x";
+            case 5: return "2.5x";
+            case 6: return "3x";
+            default: return {};
+        }
     }
     if (backend_ == FontBackend::None) {
         if (zoom_level_ == 1) return "2x";
