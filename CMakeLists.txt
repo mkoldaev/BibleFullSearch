@@ -10,7 +10,7 @@ if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang|AppleClang")
 endif()
 
 add_library(bible_core STATIC
-    src/placeholder.cpp
+    src/data/bible_ru_data.cpp
 )
 target_include_directories(bible_core PUBLIC src)
 
