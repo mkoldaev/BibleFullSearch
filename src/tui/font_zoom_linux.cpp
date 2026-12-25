@@ -539,7 +539,8 @@ FontZoom::FontZoom(const Terminal& term) : term_(term) {
 }
 
 bool FontZoom::is_pt_backend() const noexcept {
-    return backend_ == FontBackend::RemoteBridge ||
+    return (backend_ == FontBackend::XtermOsc50 && xterm_absolute_) ||
+           backend_ == FontBackend::RemoteBridge ||
            backend_ == FontBackend::GnomeTerminal ||
            backend_ == FontBackend::Alacritty ||
            backend_ == FontBackend::KittyRemote ||
@@ -844,9 +845,72 @@ bool FontZoom::probe_osc66_support() const {
     }
 }
 
+// Query xterm font via OSC 50 "?" + cell size via CSI 16 t, terminated by DSR sentinel (CSI 5 n).
+// Stock xterm ignores relative "#+1" with TrueType (-fa) fonts, so absolute "face:size=N" is used.
+// If xterm does not answer (allowFontOps=false), font ops are impossible -> DECDHL fallback.
+bool FontZoom::probe_xterm_font() {
+    if (!term_.is_active()) {
+        return false;
+    }
+    term_.write_all("\x1b]50;?\x07\x1b[16t\x1b[5n");
+    std::string resp;
+    const int64_t deadline = monotonic_ms() + 600;
+    while (resp.find("\x1b[0n") == std::string::npos) {
+        int64_t rem = deadline - monotonic_ms();
+        if (rem <= 0) break;
+        if (term_.poll_input(static_cast<int>(rem)) <= 0) continue;
+        char buf[256];
+        ssize_t n = term_.read_bytes(buf, sizeof(buf));
+        if (n <= 0) continue;
+        resp.append(buf, static_cast<size_t>(n));
+    }
+
+    int cell_h = 0;
+    if (auto p = resp.find("\x1b[6;"); p != std::string::npos) {
+        cell_h = std::atoi(resp.c_str() + p + 4);
+    }
+
+    auto o = resp.find("\x1b]50;");
+    if (o == std::string::npos) {
+        return false;
+    }
+    size_t start = o + 5;
+    size_t end = resp.find_first_of("\x07\x1b", start);
+    std::string face = resp.substr(start, end == std::string::npos ? std::string::npos : end - start);
+    if (face.rfind("xft:", 0) == 0) {
+        face.erase(0, 4);
+    }
+    int pt = 0;
+    if (auto sp = face.find(":size="); sp != std::string::npos) {
+        pt = static_cast<int>(std::lround(std::strtod(face.c_str() + sp + 6, nullptr)));
+        face.erase(sp);
+    } else if (auto colon = face.find(':'); colon != std::string::npos) {
+        face.erase(colon);
+    }
+    if (face.empty()) {
+        return false;
+    }
+    if (face[0] == '-' || face.find('*') != std::string::npos) {
+        // Bitmap XLFD font: relative font-menu stepping (#+1) works for bitmap fonts.
+        xterm_absolute_ = false;
+        return true;
+    }
+    if (pt < kMinFontPt || pt > kMaxFontPt) {
+        // Estimate from cell height: line height ~= 1.67 * pt px at 96 dpi.
+        pt = (cell_h > 0) ? static_cast<int>(std::lround(cell_h * 0.6)) : kDefaultFontPt;
+    }
+    xterm_face_ = face;
+    xterm_absolute_ = true;
+    initial_font_size_ = std::clamp(pt, kMinFontPt, kMaxFontPt);
+    return true;
+}
+
 void FontZoom::probe_terminal() {
     if (env_non_empty("BIBLE_SEARCH_NO_NATIVE_FONT")) {
         return;
+    }
+    if (backend_ == FontBackend::XtermOsc50 && !probe_xterm_font()) {
+        backend_ = FontBackend::None;  // xterm with allowFontOps=false: visible DECDHL 2x fallback
     }
     if (backend_ == FontBackend::None) {
         if (probe_osc66_support()) {
@@ -900,6 +964,11 @@ bool FontZoom::apply_native_font_size(int pt) {
         std::string rep;
         bool ok = bridge_request_with_retry(bridge_port_, cmd, 200, 1200, &rep, 2);
         return ok && rep.rfind("OK", 0) == 0;
+    }
+    if (backend_ == FontBackend::XtermOsc50 && xterm_absolute_) {
+        std::string seq = "\x1b]50;" + xterm_face_ + ":size=" + std::to_string(pt) + "\x07";
+        term_.write_all(seq);
+        return true;
     }
     if (backend_ == FontBackend::GnomeTerminal) {
         return apply_gnome_terminal_font_size(pt);

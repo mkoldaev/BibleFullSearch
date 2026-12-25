@@ -112,6 +112,10 @@ private:
     bool apply_alacritty_font_size(int pt);
     bool apply_kitty_remote_font_size(int pt);
     bool apply_konsole_step(int delta_pt, bool reset_default);
+    bool probe_xterm_font();
+
+    std::string xterm_face_;        // TrueType face reported by xterm OSC 50 query
+    bool xterm_absolute_ = false;   // xterm accepts absolute "face:size=N" (allowFontOps)
 
     bool bridge_port_explicit_ = false;
     std::string gnome_profile_path_;

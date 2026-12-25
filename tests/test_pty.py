@@ -678,6 +678,17 @@ def main():
         if sys.platform.startswith("linux"):
             test_linux_bridge_latency_and_fragmentation(binary, tmpdir)
             test_linux_native_desktop_backends(binary, tmpdir)
+            # Real xterm under Xvfb, no bridge: pixel-measured font steps (skips if tools absent)
+            script = os.path.join(os.path.dirname(os.path.abspath(__file__)), "native_xterm_check.sh")
+            res = subprocess.run(["bash", script, binary], capture_output=True, text=True, timeout=120)
+            out = res.stdout.strip()
+            if "SKIP:" in out:
+                print("  [SKIP] Native xterm check: " + out.splitlines()[-1])
+            else:
+                assert res.returncode == 0 and "NATIVE_XTERM_FONT_ZOOM_OK" in out, (
+                    "Native xterm font zoom check failed:\n" + out
+                )
+                print("  [OK] Native Ubuntu xterm (no bridge): 12->14->16->18->16->14->12 pt, pixel-verified")
 
         # Live bridge test when 127.0.0.1:47831 is active (with mandatory font size restoration)
         test_live_bridge_47831(binary, tmpdir)
