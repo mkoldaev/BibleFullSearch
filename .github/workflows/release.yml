@@ -1,0 +1,145 @@
+name: Build & Publish Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag (e.g. v1.0.0)"
+        required: true
+        default: "v1.0.0"
+
+permissions:
+  contents: write
+
+jobs:
+  build-linux:
+    name: Build Linux x86_64 (Ubuntu)
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and test (Linux x86_64)
+        run: |
+          cmake -S . -B build \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DCMAKE_EXE_LINKER_FLAGS="-static-libstdc++ -static-libgcc"
+          cmake --build build -j
+          ctest --test-dir build --output-on-failure
+          LC_ALL=C python3 tests/test_pty.py ./build/bible_search
+          strip build/bible_search
+
+      - name: Package Linux artifacts
+        run: |
+          mkdir -p dist/bible_search-linux-x86_64
+          cp build/bible_search dist/bible_search-linux-x86_64/bible_search
+          cp README.md dist/bible_search-linux-x86_64/README.md
+          cp build/bible_search dist/bible_search-linux-x86_64-bin
+          mv dist/bible_search-linux-x86_64-bin dist/bible_search-linux-x86_64.bin
+          tar -czf dist/bible_search-linux-x86_64.tar.gz -C dist bible_search-linux-x86_64
+          cp build/bible_search dist/bible_search-linux-x86_64-raw
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linux-x86_64
+          path: |
+            dist/bible_search-linux-x86_64.tar.gz
+            dist/bible_search-linux-x86_64-raw
+
+  build-macos:
+    name: Build macOS arm64
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build and test (macOS arm64)
+        run: |
+          cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
+          cmake --build build -j
+          ctest --test-dir build --output-on-failure
+          python3 tests/test_pty.py ./build/bible_search
+          strip build/bible_search
+
+      - name: Package macOS artifacts
+        run: |
+          mkdir -p dist/bible_search-macos-arm64
+          cp build/bible_search dist/bible_search-macos-arm64/bible_search
+          cp tools/macos_font_bridge.py dist/bible_search-macos-arm64/macos_font_bridge.py
+          cp README.md dist/bible_search-macos-arm64/README.md
+          tar -czf dist/bible_search-macos-arm64.tar.gz -C dist bible_search-macos-arm64
+          cp build/bible_search dist/bible_search-macos-arm64-raw
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: macos-arm64
+          path: |
+            dist/bible_search-macos-arm64.tar.gz
+            dist/bible_search-macos-arm64-raw
+
+  publish-release:
+    name: Publish GitHub Release
+    needs: [build-linux, build-macos]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+
+      - name: Prepare release files & checksums
+        run: |
+          mkdir -p release_assets
+          cp artifacts/linux-x86_64/bible_search-linux-x86_64.tar.gz release_assets/
+          cp artifacts/linux-x86_64/bible_search-linux-x86_64-raw release_assets/bible_search-linux-x86_64
+          cp artifacts/macos-arm64/bible_search-macos-arm64.tar.gz release_assets/
+          cp artifacts/macos-arm64/bible_search-macos-arm64-raw release_assets/bible_search-macos-arm64
+          chmod +x release_assets/bible_search-linux-x86_64 release_assets/bible_search-macos-arm64
+          cd release_assets
+          sha256sum bible_search-* > SHA256SUMS.txt
+          ls -lh
+
+      - name: Create or update GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="${GITHUB_REF_NAME}"
+          if [[ "${GITHUB_EVENT_NAME}" == "workflow_dispatch" ]]; then
+            TAG="${{ inputs.tag }}"
+          fi
+          cat <<'EOF' > release_notes.md
+          ## BibleFullSearch — Готовые сборки для Linux и macOS
+
+          Автономные исполняемые файлы со встроенным русским Синодальным переводом Библии (66 книг, 1191 глава, 31 274 стиха) и полнотекстовым поиском — внешние файлы и библиотеки не требуются.
+
+          ### Быстрая установка и запуск на Ubuntu / Linux (x86_64)
+          ```bash
+          curl -fL https://github.com/mkoldaev/BibleFullSearch/releases/latest/download/bible_search-linux-x86_64 -o bible_search
+          chmod +x bible_search
+          ./bible_search
+          ```
+
+          ### Быстрая установка и запуск на macOS (Apple Silicon arm64)
+          ```bash
+          curl -fL https://github.com/mkoldaev/BibleFullSearch/releases/latest/download/bible_search-macos-arm64 -o bible_search
+          chmod +x bible_search
+          xattr -d com.apple.quarantine bible_search 2>/dev/null || true
+          ./bible_search
+          ```
+
+          ### Архивы
+          - `bible_search-linux-x86_64.tar.gz` — бинарник для Linux x86_64 (Ubuntu 22.04+ / Debian 12+) + `README.md`
+          - `bible_search-macos-arm64.tar.gz` — бинарник для macOS Apple Silicon + `macos_font_bridge.py` + `README.md`
+          - `SHA256SUMS.txt` — контрольные суммы SHA-256
+          EOF
+          sed -i 's/^          //' release_notes.md
+
+          if gh release view "${TAG}" --repo "${GITHUB_REPOSITORY}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" release_assets/* --clobber --repo "${GITHUB_REPOSITORY}"
+            gh release edit "${TAG}" --notes-file release_notes.md --repo "${GITHUB_REPOSITORY}"
+          else
+            gh release create "${TAG}" release_assets/* \
+              --title "BibleFullSearch ${TAG} (Linux x86_64 & macOS arm64)" \
+              --notes-file release_notes.md \
+              --repo "${GITHUB_REPOSITORY}"
+          fi
