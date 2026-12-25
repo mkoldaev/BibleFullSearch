@@ -11,6 +11,16 @@ endif()
 
 find_package(Threads REQUIRED)
 
+if(APPLE)
+    # Frozen macOS build path — completely isolated from Ubuntu/Linux changes
+    set(PLATFORM_FONT_ZOOM_SRC src/tui/font_zoom_macos.cpp)
+    set(PLATFORM_COMPILE_DEFS BIBLE_PLATFORM_MACOS=1)
+else()
+    # Separate Ubuntu / Linux build path
+    set(PLATFORM_FONT_ZOOM_SRC src/tui/font_zoom_linux.cpp)
+    set(PLATFORM_COMPILE_DEFS BIBLE_PLATFORM_LINUX=1)
+endif()
+
 add_library(bible_core STATIC
     src/data/bible_ru_data.cpp
     src/text/utf8.cpp
@@ -19,11 +29,12 @@ add_library(bible_core STATIC
     src/search/ru_stemmer.cpp
     src/search/search_engine.cpp
     src/tui/terminal.cpp
-    src/tui/font_zoom.cpp
+    ${PLATFORM_FONT_ZOOM_SRC}
     src/tui/input.cpp
     src/tui/app.cpp
 )
 target_include_directories(bible_core PUBLIC src)
+target_compile_definitions(bible_core PUBLIC ${PLATFORM_COMPILE_DEFS})
 target_link_libraries(bible_core PUBLIC Threads::Threads)
 
 add_executable(bible_search
