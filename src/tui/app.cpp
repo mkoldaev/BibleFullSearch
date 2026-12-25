@@ -81,7 +81,7 @@ bool is_ascii_digits(std::string_view s) {
 } // namespace
 
 App::App(const BibleDataset& ds, const search::SearchEngine& engine, std::string state_path)
-    : ds_(ds), engine_(engine), state_path_(std::move(state_path)) {}
+    : ds_(ds), engine_(engine), state_path_(std::move(state_path)), font_zoom_(term_) {}
 
 void App::load_initial_state() {
     ReadingState st = load_state(ds_, state_path_);
@@ -90,6 +90,8 @@ void App::load_initial_state() {
     top_verse_ = st.top_verse;
     verse_line_offset_ = st.verse_line_offset;
     scroll_line_ = st.scroll_line;
+    font_zoom_.restore(st.font_size, st.zoom_level);
+    term_size_ = term_.size();
     relayout(true);
 }
 
@@ -100,6 +102,8 @@ void App::persist_state() const {
     st.top_verse = top_verse_;
     st.verse_line_offset = verse_line_offset_;
     st.scroll_line = static_cast<uint32_t>(scroll_line_);
+    st.font_size = font_zoom_.font_size();
+    st.zoom_level = font_zoom_.zoom_level();
     save_state(st, state_path_);
 }
 
@@ -230,6 +234,20 @@ void App::open_search_prompt() {
     error_msg_.clear();
 }
 
+void App::apply_zoom(int delta) {
+    font_zoom_.step(delta);
+    term_size_ = term_.size();
+    relayout(true);
+    persist_state();
+}
+
+void App::reset_zoom() {
+    font_zoom_.reset();
+    term_size_ = term_.size();
+    relayout(true);
+    persist_state();
+}
+
 void App::update_book_candidates() {
     book_candidates_.clear();
     std::string q = utf8::to_lower_string(input_buf_, true);
@@ -343,6 +361,18 @@ void App::handle_event(const KeyEvent& ev) {
         open_search_prompt();
         return;
     }
+    if (ev.key == Key::ZoomIn) {
+        apply_zoom(+1);
+        return;
+    }
+    if (ev.key == Key::ZoomOut) {
+        apply_zoom(-1);
+        return;
+    }
+    if (ev.key == Key::ZoomReset) {
+        reset_zoom();
+        return;
+    }
 
     switch (mode_) {
         case Mode::Reading:
@@ -421,6 +451,12 @@ void App::handle_reading_key(const KeyEvent& ev) {
                 next_book();
             } else if (ch == "[" || ch == "<") {
                 prev_book();
+            } else if (ch == "+" || ch == "=") {
+                apply_zoom(+1);
+            } else if (ch == "-") {
+                apply_zoom(-1);
+            } else if (ch == "0") {
+                reset_zoom();
             } else if (ch == "j") {
                 scroll_by(1);
             } else if (ch == "k") {
@@ -909,8 +945,11 @@ void App::render_status_bar(std::string& out, size_t row_1based, size_t cols) co
     std::snprintf(left_buf, sizeof(left_buf), " [%u/%u] %s — Глава %u/%u (стих %u)",
                   b.number, ds_.book_count, b.name, cur_chapter_, b.chapter_count, top_verse_);
     std::string left(left_buf);
+    if (std::string z = font_zoom_.status_label(); !z.empty()) {
+        left += " [" + z + "]";
+    }
 
-    std::string right = "←/→ гл  ⇧←/→ кн  ^⇧B/^⇧C  ^⇧F поиск  q выход ";
+    std::string right = "←/→ гл  ⇧←/→ кн  ^⇧B/^⇧C  ^⇧F поиск  ^+/^- шрифт  q выход ";
     size_t lw = utf8::display_width(left);
     size_t rw = utf8::display_width(right);
 

@@ -40,17 +40,26 @@ ReadingState load_state(const BibleDataset& ds, const std::string& path) {
         std::string key = line.substr(0, eq);
         std::string val = line.substr(eq + 1);
         try {
-            unsigned long num = std::stoul(val);
             if (key == "book") {
-                st.book = static_cast<uint16_t>(num);
+                st.book = static_cast<uint16_t>(std::stoul(val));
             } else if (key == "chapter") {
-                st.chapter = static_cast<uint16_t>(num);
+                st.chapter = static_cast<uint16_t>(std::stoul(val));
             } else if (key == "top_verse") {
-                st.top_verse = static_cast<uint16_t>(num);
+                st.top_verse = static_cast<uint16_t>(std::stoul(val));
             } else if (key == "verse_line_offset") {
-                st.verse_line_offset = static_cast<uint16_t>(num);
+                st.verse_line_offset = static_cast<uint16_t>(std::stoul(val));
             } else if (key == "scroll_line") {
-                st.scroll_line = static_cast<uint32_t>(num);
+                st.scroll_line = static_cast<uint32_t>(std::stoul(val));
+            } else if (key == "font_size") {
+                int fs_val = std::stoi(val);
+                if (fs_val == 0 || (fs_val >= 8 && fs_val <= 48)) {
+                    st.font_size = fs_val;
+                }
+            } else if (key == "zoom_level") {
+                int zl = std::stoi(val);
+                if (zl >= -4 && zl <= 8) {
+                    st.zoom_level = zl;
+                }
             }
         } catch (...) {
             // Ignore malformed lines
@@ -95,6 +104,8 @@ bool save_state(const ReadingState& state, const std::string& path) {
             out << "top_verse=" << state.top_verse << "\n";
             out << "verse_line_offset=" << state.verse_line_offset << "\n";
             out << "scroll_line=" << state.scroll_line << "\n";
+            out << "font_size=" << state.font_size << "\n";
+            out << "zoom_level=" << state.zoom_level << "\n";
             out.flush();
             if (!out.good()) {
                 return false;

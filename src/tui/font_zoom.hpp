@@ -1,0 +1,58 @@
+#pragma once
+
+#include "tui/terminal.hpp"
+
+#include <string>
+
+namespace bible::tui {
+
+enum class FontBackend {
+    None,           // Headless TTY / SSH / tmux (layout zoom fallback)
+    MacTerminal,    // macOS Terminal.app via AppleScript (real font pt size)
+    Kitty,          // Kitty terminal via kitten remote control (real font pt size)
+    XtermOsc50      // xterm relative font size via OSC 50
+};
+
+class FontZoom {
+public:
+    static constexpr int kMinFontPt = 8;
+    static constexpr int kMaxFontPt = 48;
+    static constexpr int kDefaultFontPt = 14;
+    static constexpr int kFontStepPt = 2;
+    static constexpr int kMinZoomLevel = -4;
+    static constexpr int kMaxZoomLevel = 8;
+
+    explicit FontZoom(const Terminal& term);
+
+    FontBackend backend() const noexcept { return backend_; }
+    bool supports_native_font() const noexcept { return backend_ != FontBackend::None; }
+
+    int font_size() const noexcept { return font_size_; }
+    int zoom_level() const noexcept { return zoom_level_; }
+
+    // Apply previously saved state at startup.
+    void restore(int saved_font_size, int saved_zoom_level);
+
+    // Adjust font size (+1 = increase, -1 = decrease). Returns human-readable short status label.
+    std::string step(int direction);
+
+    // Reset to default font size / zoom level.
+    std::string reset();
+
+    // Short label for status bar (empty when at default).
+    std::string status_label() const;
+
+private:
+    FontBackend detect_backend() const noexcept;
+    int query_native_font_size() const;
+    bool apply_native_font_size(int pt) const;
+    void apply_xterm_delta(int delta_steps) const;
+
+    const Terminal& term_;
+    FontBackend backend_ = FontBackend::None;
+    int initial_font_size_ = kDefaultFontPt;
+    int font_size_ = 0;   // 0 = unchanged / default
+    int zoom_level_ = 0;  // relative zoom steps (-4..+8)
+};
+
+} // namespace bible::tui
