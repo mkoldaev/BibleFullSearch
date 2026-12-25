@@ -55,11 +55,13 @@ def read_until(fd, expected=None, timeout=3.0):
     return b"".join(chunks).decode("utf-8", errors="replace")
 
 
-def run_session(binary, state_file, initial_expect, steps):
+def run_session(binary, state_file, initial_expect, steps, extra_env=None):
     master, slave = pty.openpty()
     set_winsize(slave, 24, 90)
     env = os.environ.copy()
     env["BIBLE_SEARCH_NO_NATIVE_FONT"] = "1"
+    if extra_env:
+        env.update(extra_env)
     proc = subprocess.Popen(
         [binary, "--state", state_file],
         stdin=slave,
@@ -134,6 +136,33 @@ def main():
 
         st_content2 = open(state_file, encoding="utf-8").read()
         assert "book=43\n" in st_content2 and "chapter=3\n" in st_content2
+
+        # Session 3: OSC 66 gradual fractional scaling (1.25x -> 1.5x -> 1.75x -> 2x) + persistence
+        osc_state = os.path.join(tmpdir, "osc_state.conf")
+        osc_env = {"BIBLE_SEARCH_NO_NATIVE_FONT": "", "BIBLE_SEARCH_FORCE_OSC66": "1"}
+        rc3 = run_session(
+            binary,
+            osc_state,
+            "Бытие — Глава 1/50",
+            [
+                (b"\x1b[43;5u", "[1.25x]", 2.0),
+                (b"\x1b[43;5u", "[1.5x]", 2.0),
+                (b"\x1b[43;5u", "[1.75x]", 2.0),
+                (b"\x1b[43;5u", "[2x]", 2.0),
+                (b"\x1b[45;5u", "[1.75x]", 2.0),
+                (b"q", None, 1.0),
+            ],
+            extra_env=osc_env,
+        )
+        assert rc3 == 0, f"Session 3 exited with {rc3}"
+        rc4 = run_session(
+            binary,
+            osc_state,
+            "[1.75x]",
+            [(b"q", None, 1.0)],
+            extra_env=osc_env,
+        )
+        assert rc4 == 0, f"Session 4 exited with {rc4}"
 
     print("All PTY integration tests passed!")
 

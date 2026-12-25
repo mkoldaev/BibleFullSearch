@@ -7,10 +7,23 @@
 namespace bible::tui {
 
 enum class FontBackend {
-    None,           // Headless TTY / SSH / tmux (layout zoom fallback)
-    MacTerminal,    // macOS Terminal.app via AppleScript (real font pt size)
-    Kitty,          // Kitty terminal via kitten remote control (real font pt size)
-    XtermOsc50      // xterm relative font size via OSC 50
+    None,           // Basic headless TTY / SSH (VT100 DECDHL 2x fallback)
+    MacTerminal,    // Local macOS Terminal.app via AppleScript (real font pt size)
+    KittyOsc66,     // Kitty / Ghostty Text Sizing Protocol (OSC 66, works natively over SSH!)
+    XtermOsc50      // xterm relative font size via OSC 50 (works over SSH too)
+};
+
+struct TextScale {
+    bool use_osc66 = false;
+    bool use_decdhl = false;
+    bool bold = false;
+    int s = 1;       // OSC 66 integer scale (1..4)
+    int n = 0;       // OSC 66 fractional numerator (0 = none)
+    int d = 0;       // OSC 66 fractional denominator
+    int cell_h = 1;  // screen rows consumed by one wrapped line
+    int cell_w = 1;  // screen cols consumed per character (for word-wrap width)
+
+    std::string osc66_meta() const;
 };
 
 class FontZoom {
@@ -21,17 +34,19 @@ public:
     static constexpr int kFontStepPt = 2;
     static constexpr int kMinZoomLevel = -4;
     static constexpr int kMaxZoomLevel = 8;
+    static constexpr int kMaxOsc66Level = 6; // 0=1x, 1=1.25x, 2=1.5x, 3=1.75x, 4=2x, 5=2.5x, 6=3x
 
     explicit FontZoom(const Terminal& term);
 
+    // Probe active TTY (after Terminal::enter()) to auto-detect OSC 66 over SSH.
+    void probe_terminal();
+
     FontBackend backend() const noexcept { return backend_; }
-    bool supports_native_font() const noexcept { return backend_ != FontBackend::None; }
+    bool supports_native_font() const noexcept {
+        return backend_ == FontBackend::MacTerminal || backend_ == FontBackend::XtermOsc50;
+    }
 
-    // True when running in headless/SSH mode with VT100 DECDHL 2x double-size font enabled.
-    bool is_double_size() const noexcept { return backend_ == FontBackend::None && zoom_level_ >= 1; }
-
-    // True when bold text rendering is active in headless/SSH 2x+ mode.
-    bool is_bold_text() const noexcept { return backend_ == FontBackend::None && zoom_level_ >= 2; }
+    TextScale text_scale() const noexcept;
 
     int font_size() const noexcept { return font_size_; }
     int zoom_level() const noexcept { return zoom_level_; }
@@ -39,7 +54,7 @@ public:
     // Apply previously saved state at startup.
     void restore(int saved_font_size, int saved_zoom_level);
 
-    // Sync current font size from native terminal (e.g., if user zoomed via Cmd++/Cmd+-) before saving.
+    // Sync current font size from native terminal (macOS Terminal.app) before saving.
     void sync_from_terminal();
 
     // Adjust font size (+1 = increase, -1 = decrease). Returns human-readable short status label.
@@ -55,6 +70,7 @@ public:
 
 private:
     FontBackend detect_backend() const noexcept;
+    bool probe_osc66_support() const;
     int query_native_font_size() const;
     bool apply_native_font_size(int pt);
     void apply_xterm_delta(int delta_steps) const;
@@ -64,7 +80,7 @@ private:
     std::string tty_path_;
     int initial_font_size_ = kDefaultFontPt;
     int font_size_ = 0;   // 0 = unchanged / default
-    int zoom_level_ = 0;  // relative zoom steps (-4..+8)
+    int zoom_level_ = 0;  // relative zoom steps
     std::string last_error_;
 };
 
