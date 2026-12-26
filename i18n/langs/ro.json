@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-ro-v1.0.0",
+  "release_tag": "lang-ro-v1.0.4",
   "branch": "lang/ro",
   "books": [
-    ["Geneza", "Gen."],
-    ["Exodul", "Ex."],
-    ["Leviticul", "Lev."],
-    ["Numeri", "Num."],
-    ["Deuteronomul", "Deut."],
-    ["Iosua", "Ios."],
-    ["Judecători", "Jud."],
-    ["Rut", "Rut"],
-    ["1 Samuel", "1 Sam."],
-    ["2 Samuel", "2 Sam."],
-    ["1 Împărați", "1 Împ."],
-    ["2 Împărați", "2 Împ."],
-    ["1 Cronici", "1 Cron."],
-    ["2 Cronici", "2 Cron."],
-    ["Ezra", "Ezra"],
-    ["Neemia", "Neem."],
-    ["Estera", "Est."],
-    ["Iov", "Iov"],
-    ["Psalmii", "Ps."],
-    ["Proverbele", "Prov."],
-    ["Eclesiastul", "Ecl."],
-    ["Cântarea Cântărilor", "Cânt."],
-    ["Isaia", "Is."],
-    ["Ieremia", "Ier."],
-    ["Plângerile lui Ieremia", "Plâng."],
-    ["Ezechiel", "Ezec."],
-    ["Daniel", "Dan."],
-    ["Osea", "Os."],
-    ["Ioel", "Ioel"],
-    ["Amos", "Am."],
-    ["Obadia", "Ob."],
-    ["Iona", "Iona"],
-    ["Mica", "Mica"],
-    ["Naum", "Naum"],
-    ["Habacuc", "Hab."],
-    ["Țefania", "Țef."],
-    ["Hagai", "Hag."],
-    ["Zaharia", "Zah."],
-    ["Maleahi", "Mal."],
-    ["Matei", "Mat."],
-    ["Marcu", "Marcu"],
-    ["Luca", "Luca"],
-    ["Ioan", "Ioan"],
-    ["Faptele Apostolilor", "Fap."],
-    ["Romani", "Rom."],
-    ["1 Corinteni", "1 Cor."],
-    ["2 Corinteni", "2 Cor."],
-    ["Galateni", "Gal."],
-    ["Efeseni", "Ef."],
-    ["Filipeni", "Fil."],
-    ["Coloseni", "Col."],
-    ["1 Tesaloniceni", "1 Tes."],
-    ["2 Tesaloniceni", "2 Tes."],
-    ["1 Timotei", "1 Tim."],
-    ["2 Timotei", "2 Tim."],
-    ["Tit", "Tit"],
-    ["Filimon", "Filim."],
-    ["Evrei", "Evr."],
-    ["Iacov", "Iac."],
-    ["1 Petru", "1 Pet."],
-    ["2 Petru", "2 Pet."],
-    ["1 Ioan", "1 Ioan"],
-    ["2 Ioan", "2 Ioan"],
-    ["3 Ioan", "3 Ioan"],
-    ["Iuda", "Iuda"],
-    ["Apocalipsa", "Apoc."]
+    [
+      "Geneza",
+      "Gen."
+    ],
+    [
+      "Exodul",
+      "Ex."
+    ],
+    [
+      "Leviticul",
+      "Lev."
+    ],
+    [
+      "Numeri",
+      "Num."
+    ],
+    [
+      "Deuteronomul",
+      "Deut."
+    ],
+    [
+      "Iosua",
+      "Ios."
+    ],
+    [
+      "Judecători",
+      "Jud."
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1 Samuel",
+      "1 Sam."
+    ],
+    [
+      "2 Samuel",
+      "2 Sam."
+    ],
+    [
+      "1 Împărați",
+      "1 Împ."
+    ],
+    [
+      "2 Împărați",
+      "2 Împ."
+    ],
+    [
+      "1 Cronici",
+      "1 Cron."
+    ],
+    [
+      "2 Cronici",
+      "2 Cron."
+    ],
+    [
+      "Ezra",
+      "Ezra"
+    ],
+    [
+      "Neemia",
+      "Neem."
+    ],
+    [
+      "Estera",
+      "Est."
+    ],
+    [
+      "Iov",
+      "Iov"
+    ],
+    [
+      "Psalmii",
+      "Ps."
+    ],
+    [
+      "Proverbele",
+      "Prov."
+    ],
+    [
+      "Eclesiastul",
+      "Ecl."
+    ],
+    [
+      "Cântarea Cântărilor",
+      "Cânt."
+    ],
+    [
+      "Isaia",
+      "Is."
+    ],
+    [
+      "Ieremia",
+      "Ier."
+    ],
+    [
+      "Plângerile lui Ieremia",
+      "Plâng."
+    ],
+    [
+      "Ezechiel",
+      "Ezec."
+    ],
+    [
+      "Daniel",
+      "Dan."
+    ],
+    [
+      "Osea",
+      "Os."
+    ],
+    [
+      "Ioel",
+      "Ioel"
+    ],
+    [
+      "Amos",
+      "Am."
+    ],
+    [
+      "Obadia",
+      "Ob."
+    ],
+    [
+      "Iona",
+      "Iona"
+    ],
+    [
+      "Mica",
+      "Mica"
+    ],
+    [
+      "Naum",
+      "Naum"
+    ],
+    [
+      "Habacuc",
+      "Hab."
+    ],
+    [
+      "Țefania",
+      "Țef."
+    ],
+    [
+      "Hagai",
+      "Hag."
+    ],
+    [
+      "Zaharia",
+      "Zah."
+    ],
+    [
+      "Maleahi",
+      "Mal."
+    ],
+    [
+      "Matei",
+      "Mat."
+    ],
+    [
+      "Marcu",
+      "Marcu"
+    ],
+    [
+      "Luca",
+      "Luca"
+    ],
+    [
+      "Ioan",
+      "Ioan"
+    ],
+    [
+      "Faptele Apostolilor",
+      "Fap."
+    ],
+    [
+      "Romani",
+      "Rom."
+    ],
+    [
+      "1 Corinteni",
+      "1 Cor."
+    ],
+    [
+      "2 Corinteni",
+      "2 Cor."
+    ],
+    [
+      "Galateni",
+      "Gal."
+    ],
+    [
+      "Efeseni",
+      "Ef."
+    ],
+    [
+      "Filipeni",
+      "Fil."
+    ],
+    [
+      "Coloseni",
+      "Col."
+    ],
+    [
+      "1 Tesaloniceni",
+      "1 Tes."
+    ],
+    [
+      "2 Tesaloniceni",
+      "2 Tes."
+    ],
+    [
+      "1 Timotei",
+      "1 Tim."
+    ],
+    [
+      "2 Timotei",
+      "2 Tim."
+    ],
+    [
+      "Tit",
+      "Tit"
+    ],
+    [
+      "Filimon",
+      "Filim."
+    ],
+    [
+      "Evrei",
+      "Evr."
+    ],
+    [
+      "Iacov",
+      "Iac."
+    ],
+    [
+      "1 Petru",
+      "1 Pet."
+    ],
+    [
+      "2 Petru",
+      "2 Pet."
+    ],
+    [
+      "1 Ioan",
+      "1 Ioan"
+    ],
+    [
+      "2 Ioan",
+      "2 Ioan"
+    ],
+    [
+      "3 Ioan",
+      "3 Ioan"
+    ],
+    [
+      "Iuda",
+      "Iuda"
+    ],
+    [
+      "Apocalipsa",
+      "Apoc."
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Capitolul {1} din {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Acțiune",
     "tbl_alt": "Alternativă (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Capitolul următor / anterior (trece între cărți)", "—"],
-      ["`Left Shift + →` / `←`", "Cartea următoare / anterioară", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Derulează textul capitolului", "`j` / `k`, `Space`, rotița mouse-ului"],
-      ["`Ctrl + Shift + C`", "Sari la numărul capitolului din cartea curentă", "`c`"],
-      ["`Ctrl + Shift + B`", "Selectează cartea după număr (`1..66`) sau filtru după nume", "`b`"],
-      ["`Ctrl + Shift + F`", "Deschide căutarea în text integral în toată Biblia", "`f` sau `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Mărește / micșorează / resetează dimensiunea fontului", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (în rezultatele căutării)", "Sari la versetul selectat cu evidențiere", "—"],
-      ["`n` / `N`", "Următorul / anteriorul rezultat al căutării", "`r` (înapoi la rezultate)"],
-      ["`Esc`", "Închide câmpul de introducere / elimină evidențierea", "—"],
-      ["`q` / `Ctrl + Q`", "Ieșire și salvarea poziției de citire", "—"]
+      [
+        "`→` / `←`",
+        "Capitolul următor / anterior (trece între cărți)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Cartea următoare / anterioară",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Derulează textul capitolului",
+        "`j` / `k`, `Space`, rotița mouse-ului"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Sari la numărul capitolului din cartea curentă",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Selectează cartea după număr (`1..66`) sau filtru după nume",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Deschide căutarea în text integral în toată Biblia",
+        "`f` sau `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Mărește / micșorează / resetează dimensiunea fontului",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (în rezultatele căutării)",
+        "Sari la versetul selectat cu evidențiere",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Următorul / anteriorul rezultat al căutării",
+        "`r` (înapoi la rezultate)"
+      ],
+      [
+        "`Esc`",
+        "Închide câmpul de introducere / elimină evidențierea",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Ieșire și salvarea poziției de citire",
+        "—"
+      ]
     ],
     "zoom_note": "**Scalarea fontului și suportul pentru terminale**:\n- **Local pe macOS (`Terminal.app`)**: scalare nativă fluidă în puncte (`8..48 pt`, pas de `2 pt`) cu păstrarea dimensiunii ferestrei.\n- **Prin SSH spre Linux în `Ghostty`**: zoom nativ fluid prin `Cmd++` / `Cmd+-` / `Cmd+0` cu reîncadrare instantanee `SIGWINCH`.\n- **Prin SSH spre Linux în `Kitty 0.40+`**: 6 trepte fluide (`1.25x` .. `3x`) prin `OSC 66` detectat automat, fără niciun bridge.\n- **Local pe Ubuntu Desktop**: scalare nativă în `pt` în `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) și `XTerm` (`OSC 50`).\n- **TTY / SSH simplu**: VT100 hardware `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Instalare versiune precompilată (fără compilare)",

@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-sq-v1.0.0",
+  "release_tag": "lang-sq-v1.0.4",
   "branch": "lang/sq",
   "books": [
-    ["Zanafilla", "Zan."],
-    ["Eksodi", "Eks."],
-    ["Levitiku", "Lev."],
-    ["Numrat", "Num."],
-    ["Ligji i Përtërirë", "Ligj."],
-    ["Jozueu", "Joz."],
-    ["Gjyqtarët", "Gjyq."],
-    ["Ruthi", "Ruth."],
-    ["1 i Samuelit", "1 Sam."],
-    ["2 i Samuelit", "2 Sam."],
-    ["1 i Mbretërve", "1 Mbr."],
-    ["2 i Mbretërve", "2 Mbr."],
-    ["1 i Kronikave", "1 Kron."],
-    ["2 i Kronikave", "2 Kron."],
-    ["Esdra", "Esdr."],
-    ["Nehemia", "Neh."],
-    ["Esteri", "Est."],
-    ["Jobi", "Job."],
-    ["Psalmet", "Ps."],
-    ["Fjalët e Urta", "Fj. u."],
-    ["Predikuesi", "Pred."],
-    ["Kantiku i Kantikëve", "Kant."],
-    ["Isaia", "Isa."],
-    ["Jeremia", "Jer."],
-    ["Vajtimet", "Vajt."],
-    ["Ezekieli", "Ezek."],
-    ["Danieli", "Dan."],
-    ["Osea", "Os."],
-    ["Joeli", "Joel."],
-    ["Amosi", "Am."],
-    ["Abdia", "Abd."],
-    ["Jona", "Jon."],
-    ["Mikea", "Mik."],
-    ["Nahumi", "Nah."],
-    ["Habakuku", "Hab."],
-    ["Sofonia", "Sof."],
-    ["Hagai", "Hag."],
-    ["Zakaria", "Zak."],
-    ["Malakia", "Mal."],
-    ["Mateu", "Mat."],
-    ["Marku", "Mark."],
-    ["Luka", "Luk."],
-    ["Gjoni", "Gjon."],
-    ["Veprat e Apostujve", "Vepr."],
-    ["Romakëve", "Rom."],
-    ["1 e Korintasve", "1 Kor."],
-    ["2 e Korintasve", "2 Kor."],
-    ["Galatasve", "Gal."],
-    ["Efesianëve", "Ef."],
-    ["Filipianëve", "Fil."],
-    ["Kolosianëve", "Kol."],
-    ["1 e Thesalonikasve", "1 Thes."],
-    ["2 e Thesalonikasve", "2 Thes."],
-    ["1 e Timoteut", "1 Tim."],
-    ["2 e Timoteut", "2 Tim."],
-    ["Titit", "Tit."],
-    ["Filemonit", "Filem."],
-    ["Hebrenjve", "Hebr."],
-    ["Jakobi", "Jak."],
-    ["1 e Pjetrit", "1 Pjet."],
-    ["2 e Pjetrit", "2 Pjet."],
-    ["1 e Gjonit", "1 Gjon."],
-    ["2 e Gjonit", "2 Gjon."],
-    ["3 e Gjonit", "3 Gjon."],
-    ["Juda", "Jud."],
-    ["Zbulesa", "Zbul."]
+    [
+      "Zanafilla",
+      "Zan."
+    ],
+    [
+      "Eksodi",
+      "Eks."
+    ],
+    [
+      "Levitiku",
+      "Lev."
+    ],
+    [
+      "Numrat",
+      "Num."
+    ],
+    [
+      "Ligji i Përtërirë",
+      "Ligj."
+    ],
+    [
+      "Jozueu",
+      "Joz."
+    ],
+    [
+      "Gjyqtarët",
+      "Gjyq."
+    ],
+    [
+      "Ruthi",
+      "Ruth."
+    ],
+    [
+      "1 i Samuelit",
+      "1 Sam."
+    ],
+    [
+      "2 i Samuelit",
+      "2 Sam."
+    ],
+    [
+      "1 i Mbretërve",
+      "1 Mbr."
+    ],
+    [
+      "2 i Mbretërve",
+      "2 Mbr."
+    ],
+    [
+      "1 i Kronikave",
+      "1 Kron."
+    ],
+    [
+      "2 i Kronikave",
+      "2 Kron."
+    ],
+    [
+      "Esdra",
+      "Esdr."
+    ],
+    [
+      "Nehemia",
+      "Neh."
+    ],
+    [
+      "Esteri",
+      "Est."
+    ],
+    [
+      "Jobi",
+      "Job."
+    ],
+    [
+      "Psalmet",
+      "Ps."
+    ],
+    [
+      "Fjalët e Urta",
+      "Fj. u."
+    ],
+    [
+      "Predikuesi",
+      "Pred."
+    ],
+    [
+      "Kantiku i Kantikëve",
+      "Kant."
+    ],
+    [
+      "Isaia",
+      "Isa."
+    ],
+    [
+      "Jeremia",
+      "Jer."
+    ],
+    [
+      "Vajtimet",
+      "Vajt."
+    ],
+    [
+      "Ezekieli",
+      "Ezek."
+    ],
+    [
+      "Danieli",
+      "Dan."
+    ],
+    [
+      "Osea",
+      "Os."
+    ],
+    [
+      "Joeli",
+      "Joel."
+    ],
+    [
+      "Amosi",
+      "Am."
+    ],
+    [
+      "Abdia",
+      "Abd."
+    ],
+    [
+      "Jona",
+      "Jon."
+    ],
+    [
+      "Mikea",
+      "Mik."
+    ],
+    [
+      "Nahumi",
+      "Nah."
+    ],
+    [
+      "Habakuku",
+      "Hab."
+    ],
+    [
+      "Sofonia",
+      "Sof."
+    ],
+    [
+      "Hagai",
+      "Hag."
+    ],
+    [
+      "Zakaria",
+      "Zak."
+    ],
+    [
+      "Malakia",
+      "Mal."
+    ],
+    [
+      "Mateu",
+      "Mat."
+    ],
+    [
+      "Marku",
+      "Mark."
+    ],
+    [
+      "Luka",
+      "Luk."
+    ],
+    [
+      "Gjoni",
+      "Gjon."
+    ],
+    [
+      "Veprat e Apostujve",
+      "Vepr."
+    ],
+    [
+      "Romakëve",
+      "Rom."
+    ],
+    [
+      "1 e Korintasve",
+      "1 Kor."
+    ],
+    [
+      "2 e Korintasve",
+      "2 Kor."
+    ],
+    [
+      "Galatasve",
+      "Gal."
+    ],
+    [
+      "Efesianëve",
+      "Ef."
+    ],
+    [
+      "Filipianëve",
+      "Fil."
+    ],
+    [
+      "Kolosianëve",
+      "Kol."
+    ],
+    [
+      "1 e Thesalonikasve",
+      "1 Thes."
+    ],
+    [
+      "2 e Thesalonikasve",
+      "2 Thes."
+    ],
+    [
+      "1 e Timoteut",
+      "1 Tim."
+    ],
+    [
+      "2 e Timoteut",
+      "2 Tim."
+    ],
+    [
+      "Titit",
+      "Tit."
+    ],
+    [
+      "Filemonit",
+      "Filem."
+    ],
+    [
+      "Hebrenjve",
+      "Hebr."
+    ],
+    [
+      "Jakobi",
+      "Jak."
+    ],
+    [
+      "1 e Pjetrit",
+      "1 Pjet."
+    ],
+    [
+      "2 e Pjetrit",
+      "2 Pjet."
+    ],
+    [
+      "1 e Gjonit",
+      "1 Gjon."
+    ],
+    [
+      "2 e Gjonit",
+      "2 Gjon."
+    ],
+    [
+      "3 e Gjonit",
+      "3 Gjon."
+    ],
+    [
+      "Juda",
+      "Jud."
+    ],
+    [
+      "Zbulesa",
+      "Zbul."
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Kapitulli {1} nga {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Veprimi",
     "tbl_alt": "Tasti alternativ (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Kapitulli tjetër / i mëparshëm (kalon kufijtë e librave)", "—"],
-      ["`Left Shift + →` / `←`", "Libri tjetër / i mëparshëm", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Lëviz në tekstin e kapitullit", "`j` / `k`, `Space`, rrota e mausit"],
-      ["`Ctrl + Shift + C`", "Kalo te numri i kapitullit në librin aktual", "`c`"],
-      ["`Ctrl + Shift + B`", "Zgjidh librin sipas numrit (`1..66`) ose filtrit të emrit", "`b`"],
-      ["`Ctrl + Shift + F`", "Hap kërkimin e plotë tekstual në të gjithë Biblën", "`f` ose `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Zmadho / zvogëlo / rikthe madhësinë e shkronjave", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (në rezultatet e kërkimit)", "Kalo te vargu i zgjedhur me theksim", "—"],
-      ["`n` / `N`", "Rezultati tjetër / i mëparshëm i kërkimit", "`r` (kthim te rezultatet)"],
-      ["`Esc`", "Mbyll fushën e futjes / hiq theksimin", "—"],
-      ["`q` / `Ctrl + Q`", "Dil dhe ruaj pozicionin e leximit", "—"]
+      [
+        "`→` / `←`",
+        "Kapitulli tjetër / i mëparshëm (kalon kufijtë e librave)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Libri tjetër / i mëparshëm",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Lëviz në tekstin e kapitullit",
+        "`j` / `k`, `Space`, rrota e mausit"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Kalo te numri i kapitullit në librin aktual",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Zgjidh librin sipas numrit (`1..66`) ose filtrit të emrit",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Hap kërkimin e plotë tekstual në të gjithë Biblën",
+        "`f` ose `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Zmadho / zvogëlo / rikthe madhësinë e shkronjave",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (në rezultatet e kërkimit)",
+        "Kalo te vargu i zgjedhur me theksim",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Rezultati tjetër / i mëparshëm i kërkimit",
+        "`r` (kthim te rezultatet)"
+      ],
+      [
+        "`Esc`",
+        "Mbyll fushën e futjes / hiq theksimin",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Dil dhe ruaj pozicionin e leximit",
+        "—"
+      ]
     ],
     "zoom_note": "**Zmadhimi i shkronjave dhe mbështetja e terminaleve**:\n- **Lokalisht në macOS (`Terminal.app`)**: zmadhim nativ i butë në pika (`8..48 pt`, hap `2 pt`) duke ruajtur përmasat e dritares.\n- **Përmes SSH drejt Linux në `Ghostty`**: zmadhim nativ i butë me `Cmd++` / `Cmd+-` / `Cmd+0` dhe riformatim të menjëhershëm `SIGWINCH`.\n- **Përmes SSH drejt Linux në `Kitty 0.40+`**: 6 hapa të butë (`1.25x` .. `3x`) përmes `OSC 66` të zbuluar automatikisht pa urë shtesë.\n- **Lokalisht në Ubuntu Desktop**: shkallëzim nativ në `pt` në `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) dhe `XTerm` (`OSC 50`).\n- **TTY / SSH i thjeshtë**: VT100 harduerik `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Instalimi i versionit të gatshëm (pa kompilim)",

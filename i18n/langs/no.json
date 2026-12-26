@@ -7,7 +7,7 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-no-v1.0.2",
+  "release_tag": "lang-no-v1.0.4",
   "branch": "lang/no",
   "books": [
     [

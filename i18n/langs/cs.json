@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-cs-v1.0.0",
+  "release_tag": "lang-cs-v1.0.4",
   "branch": "lang/cs",
   "books": [
-    ["Genesis", "Gn"],
-    ["Exodus", "Ex"],
-    ["Leviticus", "Lv"],
-    ["Numeri", "Nu"],
-    ["Deuteronomium", "Dt"],
-    ["Jozue", "Joz"],
-    ["Soudců", "Sd"],
-    ["Rút", "Rt"],
-    ["1. Samuelova", "1 S"],
-    ["2. Samuelova", "2 S"],
-    ["1. Královská", "1 Kr"],
-    ["2. Královská", "2 Kr"],
-    ["1. Paralipomenon", "1 Pa"],
-    ["2. Paralipomenon", "2 Pa"],
-    ["Ezdráš", "Ezd"],
-    ["Nehemjáš", "Neh"],
-    ["Ester", "Est"],
-    ["Jób", "Jb"],
-    ["Žalmy", "Ž"],
-    ["Přísloví", "Př"],
-    ["Kazatel", "Kaz"],
-    ["Píseň písní", "Pís"],
-    ["Izajáš", "Iz"],
-    ["Jeremjáš", "Jr"],
-    ["Pláč", "Pl"],
-    ["Ezechiel", "Ez"],
-    ["Daniel", "Da"],
-    ["Ozeáš", "Oz"],
-    ["Jóel", "Jl"],
-    ["Ámos", "Am"],
-    ["Abdijáš", "Abd"],
-    ["Jonáš", "Jon"],
-    ["Micheáš", "Mi"],
-    ["Nahum", "Na"],
-    ["Abakuk", "Abk"],
-    ["Sofonjáš", "Sf"],
-    ["Ageus", "Ag"],
-    ["Zacharjáš", "Za"],
-    ["Malachiáš", "Mal"],
-    ["Matouš", "Mt"],
-    ["Marek", "Mk"],
-    ["Lukáš", "L"],
-    ["Jan", "J"],
-    ["Skutky apoštolů", "Sk"],
-    ["Římanům", "Ř"],
-    ["1. Korintským", "1 K"],
-    ["2. Korintským", "2 K"],
-    ["Galatským", "Ga"],
-    ["Efezským", "Ef"],
-    ["Filipským", "Fp"],
-    ["Koloským", "Ko"],
-    ["1. Tesalonickým", "1 Te"],
-    ["2. Tesalonickým", "2 Te"],
-    ["1. Timoteovi", "1 Tm"],
-    ["2. Timoteovi", "2 Tm"],
-    ["Titovi", "Tt"],
-    ["Filemonovi", "Fm"],
-    ["Židům", "Žd"],
-    ["Jakubův", "Jk"],
-    ["1. Petrův", "1 Pt"],
-    ["2. Petrův", "2 Pt"],
-    ["1. Janův", "1 J"],
-    ["2. Janův", "2 J"],
-    ["3. Janův", "3 J"],
-    ["Judův", "Ju"],
-    ["Zjevení Janovo", "Zj"]
+    [
+      "Genesis",
+      "Gn"
+    ],
+    [
+      "Exodus",
+      "Ex"
+    ],
+    [
+      "Leviticus",
+      "Lv"
+    ],
+    [
+      "Numeri",
+      "Nu"
+    ],
+    [
+      "Deuteronomium",
+      "Dt"
+    ],
+    [
+      "Jozue",
+      "Joz"
+    ],
+    [
+      "Soudců",
+      "Sd"
+    ],
+    [
+      "Rút",
+      "Rt"
+    ],
+    [
+      "1. Samuelova",
+      "1 S"
+    ],
+    [
+      "2. Samuelova",
+      "2 S"
+    ],
+    [
+      "1. Královská",
+      "1 Kr"
+    ],
+    [
+      "2. Královská",
+      "2 Kr"
+    ],
+    [
+      "1. Paralipomenon",
+      "1 Pa"
+    ],
+    [
+      "2. Paralipomenon",
+      "2 Pa"
+    ],
+    [
+      "Ezdráš",
+      "Ezd"
+    ],
+    [
+      "Nehemjáš",
+      "Neh"
+    ],
+    [
+      "Ester",
+      "Est"
+    ],
+    [
+      "Jób",
+      "Jb"
+    ],
+    [
+      "Žalmy",
+      "Ž"
+    ],
+    [
+      "Přísloví",
+      "Př"
+    ],
+    [
+      "Kazatel",
+      "Kaz"
+    ],
+    [
+      "Píseň písní",
+      "Pís"
+    ],
+    [
+      "Izajáš",
+      "Iz"
+    ],
+    [
+      "Jeremjáš",
+      "Jr"
+    ],
+    [
+      "Pláč",
+      "Pl"
+    ],
+    [
+      "Ezechiel",
+      "Ez"
+    ],
+    [
+      "Daniel",
+      "Da"
+    ],
+    [
+      "Ozeáš",
+      "Oz"
+    ],
+    [
+      "Jóel",
+      "Jl"
+    ],
+    [
+      "Ámos",
+      "Am"
+    ],
+    [
+      "Abdijáš",
+      "Abd"
+    ],
+    [
+      "Jonáš",
+      "Jon"
+    ],
+    [
+      "Micheáš",
+      "Mi"
+    ],
+    [
+      "Nahum",
+      "Na"
+    ],
+    [
+      "Abakuk",
+      "Abk"
+    ],
+    [
+      "Sofonjáš",
+      "Sf"
+    ],
+    [
+      "Ageus",
+      "Ag"
+    ],
+    [
+      "Zacharjáš",
+      "Za"
+    ],
+    [
+      "Malachiáš",
+      "Mal"
+    ],
+    [
+      "Matouš",
+      "Mt"
+    ],
+    [
+      "Marek",
+      "Mk"
+    ],
+    [
+      "Lukáš",
+      "L"
+    ],
+    [
+      "Jan",
+      "J"
+    ],
+    [
+      "Skutky apoštolů",
+      "Sk"
+    ],
+    [
+      "Římanům",
+      "Ř"
+    ],
+    [
+      "1. Korintským",
+      "1 K"
+    ],
+    [
+      "2. Korintským",
+      "2 K"
+    ],
+    [
+      "Galatským",
+      "Ga"
+    ],
+    [
+      "Efezským",
+      "Ef"
+    ],
+    [
+      "Filipským",
+      "Fp"
+    ],
+    [
+      "Koloským",
+      "Ko"
+    ],
+    [
+      "1. Tesalonickým",
+      "1 Te"
+    ],
+    [
+      "2. Tesalonickým",
+      "2 Te"
+    ],
+    [
+      "1. Timoteovi",
+      "1 Tm"
+    ],
+    [
+      "2. Timoteovi",
+      "2 Tm"
+    ],
+    [
+      "Titovi",
+      "Tt"
+    ],
+    [
+      "Filemonovi",
+      "Fm"
+    ],
+    [
+      "Židům",
+      "Žd"
+    ],
+    [
+      "Jakubův",
+      "Jk"
+    ],
+    [
+      "1. Petrův",
+      "1 Pt"
+    ],
+    [
+      "2. Petrův",
+      "2 Pt"
+    ],
+    [
+      "1. Janův",
+      "1 J"
+    ],
+    [
+      "2. Janův",
+      "2 J"
+    ],
+    [
+      "3. Janův",
+      "3 J"
+    ],
+    [
+      "Judův",
+      "Ju"
+    ],
+    [
+      "Zjevení Janovo",
+      "Zj"
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Kapitola {1} z {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Akce",
     "tbl_alt": "Alternativní klávesa (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Další / předchozí kapitola (přechází mezi knihami)", "—"],
-      ["`Left Shift + →` / `←`", "Další / předchozí kniha", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Posun textu kapitoly", "`j` / `k`, `Space`, kolečko myši"],
-      ["`Ctrl + Shift + C`", "Přejít na číslo kapitoly v aktuální knize", "`c`"],
-      ["`Ctrl + Shift + B`", "Přejít na knihu podle čísla (`1..66`) nebo živého filtru názvu", "`b`"],
-      ["`Ctrl + Shift + F`", "Otevřít fulltextové vyhledávání v celé Bibli", "`f` nebo `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Zvětšit / zmenšit / obnovit velikost písma", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (ve výsledcích hledání)", "Přejít na vybraný verš se zvýrazněním", "—"],
-      ["`n` / `N`", "Další / předchozí výsledek hledání", "`r` (zpět na výsledky)"],
-      ["`Esc`", "Zavřít vstupní řádek / zrušit zvýraznění", "—"],
-      ["`q` / `Ctrl + Q`", "Ukončit a uložit pozici čtení", "—"]
+      [
+        "`→` / `←`",
+        "Další / předchozí kapitola (přechází mezi knihami)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Další / předchozí kniha",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Posun textu kapitoly",
+        "`j` / `k`, `Space`, kolečko myši"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Přejít na číslo kapitoly v aktuální knize",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Přejít na knihu podle čísla (`1..66`) nebo živého filtru názvu",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Otevřít fulltextové vyhledávání v celé Bibli",
+        "`f` nebo `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Zvětšit / zmenšit / obnovit velikost písma",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (ve výsledcích hledání)",
+        "Přejít na vybraný verš se zvýrazněním",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Další / předchozí výsledek hledání",
+        "`r` (zpět na výsledky)"
+      ],
+      [
+        "`Esc`",
+        "Zavřít vstupní řádek / zrušit zvýraznění",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Ukončit a uložit pozici čtení",
+        "—"
+      ]
     ],
     "zoom_note": "**Změna velikosti písma a podpora terminálů**:\n- **Lokální macOS (`Terminal.app`)**: plynulá nativní změna velikosti v bodech (`8..48 pt`, krok `2 pt`) se zachováním rozměrů okna.\n- **Přes SSH na Linux v `Ghostty`**: plynulý nativní zoom přes `Cmd++` / `Cmd+-` / `Cmd+0` s okamžitým přelomením přes `SIGWINCH`.\n- **Přes SSH na Linux v `Kitty 0.40+`**: 6 plynulých kroků (`1.25x` .. `3x`) přes automaticky detekovaný `OSC 66` bez pomocného mostu.\n- **Lokální Ubuntu Desktop**: nativní škálování `pt` v `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) a `XTerm` (`OSC 50`).\n- **Prostý TTY / SSH**: hardwarové VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Instalace předkompilovaného vydání (bez kompilace)",

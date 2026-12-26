@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-et-v1.0.0",
+  "release_tag": "lang-et-v1.0.4",
   "branch": "lang/et",
   "books": [
-    ["1. Moosese", "1Ms"],
-    ["2. Moosese", "2Ms"],
-    ["3. Moosese", "3Ms"],
-    ["4. Moosese", "4Ms"],
-    ["5. Moosese", "5Ms"],
-    ["Joosua", "Jos"],
-    ["Kohtumõistjate", "Km"],
-    ["Rutt", "Rt"],
-    ["1. Saamueli", "1Sm"],
-    ["2. Saamueli", "2Sm"],
-    ["1. Kuningate", "1Kn"],
-    ["2. Kuningate", "2Kn"],
-    ["1. Ajaraamat", "1Aj"],
-    ["2. Ajaraamat", "2Aj"],
-    ["Esra", "Esr"],
-    ["Nehemja", "Ne"],
-    ["Ester", "Est"],
-    ["Iiob", "Ii"],
-    ["Psalmid", "Ps"],
-    ["Õpetussõnad", "Õp"],
-    ["Koguja", "Kg"],
-    ["Ülemlaul", "Ül"],
-    ["Jesaja", "Js"],
-    ["Jeremija", "Jr"],
-    ["Nutulaulud", "Nl"],
-    ["Hesekiel", "Hs"],
-    ["Taaniel", "Tn"],
-    ["Hoosea", "Ho"],
-    ["Joel", "Jl"],
-    ["Aamos", "Am"],
-    ["Obadja", "Ob"],
-    ["Joona", "Jn"],
-    ["Miika", "Mi"],
-    ["Nahum", "Na"],
-    ["Habakuk", "Ha"],
-    ["Sefanja", "Sf"],
-    ["Haggai", "Hg"],
-    ["Sakarja", "Sk"],
-    ["Malaki", "Ml"],
-    ["Matteuse", "Mt"],
-    ["Markuse", "Mk"],
-    ["Luuka", "Lk"],
-    ["Johannese", "Jh"],
-    ["Apostlite teod", "Ap"],
-    ["Roomlastele", "Rm"],
-    ["1. Korintlastele", "1Kr"],
-    ["2. Korintlastele", "2Kr"],
-    ["Galaatlastele", "Gl"],
-    ["Efeslastele", "Ef"],
-    ["Filiplastele", "Fl"],
-    ["Koloslastele", "Kl"],
-    ["1. Tessalooniklastele", "1Ts"],
-    ["2. Tessalooniklastele", "2Ts"],
-    ["1. Timoteosele", "1Tm"],
-    ["2. Timoteosele", "2Tm"],
-    ["Tiitusele", "Tt"],
-    ["Fileemonile", "Fm"],
-    ["Heebrealastele", "Hb"],
-    ["Jaakobuse", "Jk"],
-    ["1. Peetruse", "1Pt"],
-    ["2. Peetruse", "2Pt"],
-    ["1. Johannese", "1Jh"],
-    ["2. Johannese", "2Jh"],
-    ["3. Johannese", "3Jh"],
-    ["Juuda", "Jd"],
-    ["Ilmutus", "Ilm"]
+    [
+      "1. Moosese",
+      "1Ms"
+    ],
+    [
+      "2. Moosese",
+      "2Ms"
+    ],
+    [
+      "3. Moosese",
+      "3Ms"
+    ],
+    [
+      "4. Moosese",
+      "4Ms"
+    ],
+    [
+      "5. Moosese",
+      "5Ms"
+    ],
+    [
+      "Joosua",
+      "Jos"
+    ],
+    [
+      "Kohtumõistjate",
+      "Km"
+    ],
+    [
+      "Rutt",
+      "Rt"
+    ],
+    [
+      "1. Saamueli",
+      "1Sm"
+    ],
+    [
+      "2. Saamueli",
+      "2Sm"
+    ],
+    [
+      "1. Kuningate",
+      "1Kn"
+    ],
+    [
+      "2. Kuningate",
+      "2Kn"
+    ],
+    [
+      "1. Ajaraamat",
+      "1Aj"
+    ],
+    [
+      "2. Ajaraamat",
+      "2Aj"
+    ],
+    [
+      "Esra",
+      "Esr"
+    ],
+    [
+      "Nehemja",
+      "Ne"
+    ],
+    [
+      "Ester",
+      "Est"
+    ],
+    [
+      "Iiob",
+      "Ii"
+    ],
+    [
+      "Psalmid",
+      "Ps"
+    ],
+    [
+      "Õpetussõnad",
+      "Õp"
+    ],
+    [
+      "Koguja",
+      "Kg"
+    ],
+    [
+      "Ülemlaul",
+      "Ül"
+    ],
+    [
+      "Jesaja",
+      "Js"
+    ],
+    [
+      "Jeremija",
+      "Jr"
+    ],
+    [
+      "Nutulaulud",
+      "Nl"
+    ],
+    [
+      "Hesekiel",
+      "Hs"
+    ],
+    [
+      "Taaniel",
+      "Tn"
+    ],
+    [
+      "Hoosea",
+      "Ho"
+    ],
+    [
+      "Joel",
+      "Jl"
+    ],
+    [
+      "Aamos",
+      "Am"
+    ],
+    [
+      "Obadja",
+      "Ob"
+    ],
+    [
+      "Joona",
+      "Jn"
+    ],
+    [
+      "Miika",
+      "Mi"
+    ],
+    [
+      "Nahum",
+      "Na"
+    ],
+    [
+      "Habakuk",
+      "Ha"
+    ],
+    [
+      "Sefanja",
+      "Sf"
+    ],
+    [
+      "Haggai",
+      "Hg"
+    ],
+    [
+      "Sakarja",
+      "Sk"
+    ],
+    [
+      "Malaki",
+      "Ml"
+    ],
+    [
+      "Matteuse",
+      "Mt"
+    ],
+    [
+      "Markuse",
+      "Mk"
+    ],
+    [
+      "Luuka",
+      "Lk"
+    ],
+    [
+      "Johannese",
+      "Jh"
+    ],
+    [
+      "Apostlite teod",
+      "Ap"
+    ],
+    [
+      "Roomlastele",
+      "Rm"
+    ],
+    [
+      "1. Korintlastele",
+      "1Kr"
+    ],
+    [
+      "2. Korintlastele",
+      "2Kr"
+    ],
+    [
+      "Galaatlastele",
+      "Gl"
+    ],
+    [
+      "Efeslastele",
+      "Ef"
+    ],
+    [
+      "Filiplastele",
+      "Fl"
+    ],
+    [
+      "Koloslastele",
+      "Kl"
+    ],
+    [
+      "1. Tessalooniklastele",
+      "1Ts"
+    ],
+    [
+      "2. Tessalooniklastele",
+      "2Ts"
+    ],
+    [
+      "1. Timoteosele",
+      "1Tm"
+    ],
+    [
+      "2. Timoteosele",
+      "2Tm"
+    ],
+    [
+      "Tiitusele",
+      "Tt"
+    ],
+    [
+      "Fileemonile",
+      "Fm"
+    ],
+    [
+      "Heebrealastele",
+      "Hb"
+    ],
+    [
+      "Jaakobuse",
+      "Jk"
+    ],
+    [
+      "1. Peetruse",
+      "1Pt"
+    ],
+    [
+      "2. Peetruse",
+      "2Pt"
+    ],
+    [
+      "1. Johannese",
+      "1Jh"
+    ],
+    [
+      "2. Johannese",
+      "2Jh"
+    ],
+    [
+      "3. Johannese",
+      "3Jh"
+    ],
+    [
+      "Juuda",
+      "Jd"
+    ],
+    [
+      "Ilmutus",
+      "Ilm"
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — {1}. peatükk / {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Tegevus",
     "tbl_alt": "Varuklahv (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Järgmine / eelmine peatükk (ületab raamatute piire)", "—"],
-      ["`Left Shift + →` / `←`", "Järgmine / eelmine raamat", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Keri peatüki teksti", "`j` / `k`, `Space`, hiireratas"],
-      ["`Ctrl + Shift + C`", "Liigu praeguse raamatu peatüki numbrile", "`c`"],
-      ["`Ctrl + Shift + B`", "Vali raamat numbri (`1..66`) või reaalajas nimefiltri järgi", "`b`"],
-      ["`Ctrl + Shift + F`", "Ava täistekstotsing kogu Piiblist", "`f` või `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Suurenda / vähenda / lähtesta fondi suurus", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (otsingutulemustes)", "Liigu valitud salmile koos esiletõstmisega", "—"],
-      ["`n` / `N`", "Järgmine / eelmine otsingutulemus", "`r` (tagasi tulemustesse)"],
-      ["`Esc`", "Sulge sisestusväli / eemalda esiletõstmised", "—"],
-      ["`q` / `Ctrl + Q`", "Välju ja salvesta lugemisjärg", "—"]
+      [
+        "`→` / `←`",
+        "Järgmine / eelmine peatükk (ületab raamatute piire)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Järgmine / eelmine raamat",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Keri peatüki teksti",
+        "`j` / `k`, `Space`, hiireratas"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Liigu praeguse raamatu peatüki numbrile",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Vali raamat numbri (`1..66`) või reaalajas nimefiltri järgi",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Ava täistekstotsing kogu Piiblist",
+        "`f` või `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Suurenda / vähenda / lähtesta fondi suurus",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (otsingutulemustes)",
+        "Liigu valitud salmile koos esiletõstmisega",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Järgmine / eelmine otsingutulemus",
+        "`r` (tagasi tulemustesse)"
+      ],
+      [
+        "`Esc`",
+        "Sulge sisestusväli / eemalda esiletõstmised",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Välju ja salvesta lugemisjärg",
+        "—"
+      ]
     ],
     "zoom_note": "**Fondi skaleerimine ja terminalide tugi**:\n- **Kohalik macOS (`Terminal.app`)**: sujuv natiivne punktisuuruse muutmine (`8..48 pt`, samm `2 pt`) akna mõõtmeid säilitades.\n- **Üle SSH Linuxisse rakenduses `Ghostty`**: sujuv fondi suumimine klahvidega `Cmd++` / `Cmd+-` / `Cmd+0` koos kohese `SIGWINCH` ümbermurdmisega.\n- **Üle SSH Linuxisse rakenduses `Kitty 0.40+`**: 6 sujuvat astet (`1.25x` .. `3x`) automaatselt tuvastatud `OSC 66` kaudu.\n- **Kohalik Ubuntu Desktop**: natiivne `pt`-skaleerimine terminalides `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) ja `XTerm` (`OSC 50`).\n- **Tavaline TTY / SSH**: riistvaraline VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Eelkompileeritud väljalaske paigaldamine (ilma kompileerimata)",

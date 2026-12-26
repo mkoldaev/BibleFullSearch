@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-hu-v1.0.0",
+  "release_tag": "lang-hu-v1.0.4",
   "branch": "lang/hu",
   "books": [
-    ["1. Mózes", "1Móz"],
-    ["2. Mózes", "2Móz"],
-    ["3. Mózes", "3Móz"],
-    ["4. Mózes", "4Móz"],
-    ["5. Mózes", "5Móz"],
-    ["Józsué", "Józs"],
-    ["Bírák", "Bír"],
-    ["Ruth", "Ruth"],
-    ["1. Sámuel", "1Sám"],
-    ["2. Sámuel", "2Sám"],
-    ["1. Királyok", "1Kir"],
-    ["2. Királyok", "2Kir"],
-    ["1. Krónika", "1Krón"],
-    ["2. Krónika", "2Krón"],
-    ["Ezsdrás", "Ezsd"],
-    ["Nehémiás", "Neh"],
-    ["Eszter", "Eszt"],
-    ["Jób", "Jób"],
-    ["Zsoltárok", "Zsolt"],
-    ["Példabeszédek", "Péld"],
-    ["Prédikátor", "Préd"],
-    ["Énekek éneke", "Ének"],
-    ["Ézsaiás", "Ézs"],
-    ["Jeremiás", "Jer"],
-    ["Jeremiás siralmai", "JSir"],
-    ["Ezékiel", "Ez"],
-    ["Dániel", "Dán"],
-    ["Hóseás", "Hós"],
-    ["Jóel", "Jóel"],
-    ["Ámósz", "Ám"],
-    ["Abdiás", "Abd"],
-    ["Jónás", "Jón"],
-    ["Mikeás", "Mik"],
-    ["Náhum", "Náh"],
-    ["Habakuk", "Hab"],
-    ["Sofóniás", "Sof"],
-    ["Haggeus", "Hag"],
-    ["Zakariás", "Zak"],
-    ["Malakiás", "Mal"],
-    ["Máté", "Mt"],
-    ["Márk", "Mk"],
-    ["Lukács", "Lk"],
-    ["János", "Jn"],
-    ["Apostolok cselekedetei", "ApCsel"],
-    ["Rómaiakhoz", "Róm"],
-    ["1. Korinthusbeliekhez", "1Kor"],
-    ["2. Korinthusbeliekhez", "2Kor"],
-    ["Galátziabeliekhez", "Gal"],
-    ["Efézusbeliekhez", "Ef"],
-    ["Filippibeliekhez", "Fil"],
-    ["Kolossébeliekhez", "Kol"],
-    ["1. Thesszalonikabeliekhez", "1Thessz"],
-    ["2. Thesszalonikabeliekhez", "2Thessz"],
-    ["1. Timótheushoz", "1Tim"],
-    ["2. Timótheushoz", "2Tim"],
-    ["Títushoz", "Tit"],
-    ["Filemonhoz", "Filem"],
-    ["Zsidókhoz", "Zsid"],
-    ["Jakab", "Jak"],
-    ["1. Péter", "1Pt"],
-    ["2. Péter", "2Pt"],
-    ["1. János", "1Jn"],
-    ["2. János", "2Jn"],
-    ["3. János", "3Jn"],
-    ["Júdás", "Júd"],
-    ["Jelenések", "Jel"]
+    [
+      "1. Mózes",
+      "1Móz"
+    ],
+    [
+      "2. Mózes",
+      "2Móz"
+    ],
+    [
+      "3. Mózes",
+      "3Móz"
+    ],
+    [
+      "4. Mózes",
+      "4Móz"
+    ],
+    [
+      "5. Mózes",
+      "5Móz"
+    ],
+    [
+      "Józsué",
+      "Józs"
+    ],
+    [
+      "Bírák",
+      "Bír"
+    ],
+    [
+      "Ruth",
+      "Ruth"
+    ],
+    [
+      "1. Sámuel",
+      "1Sám"
+    ],
+    [
+      "2. Sámuel",
+      "2Sám"
+    ],
+    [
+      "1. Királyok",
+      "1Kir"
+    ],
+    [
+      "2. Királyok",
+      "2Kir"
+    ],
+    [
+      "1. Krónika",
+      "1Krón"
+    ],
+    [
+      "2. Krónika",
+      "2Krón"
+    ],
+    [
+      "Ezsdrás",
+      "Ezsd"
+    ],
+    [
+      "Nehémiás",
+      "Neh"
+    ],
+    [
+      "Eszter",
+      "Eszt"
+    ],
+    [
+      "Jób",
+      "Jób"
+    ],
+    [
+      "Zsoltárok",
+      "Zsolt"
+    ],
+    [
+      "Példabeszédek",
+      "Péld"
+    ],
+    [
+      "Prédikátor",
+      "Préd"
+    ],
+    [
+      "Énekek éneke",
+      "Ének"
+    ],
+    [
+      "Ézsaiás",
+      "Ézs"
+    ],
+    [
+      "Jeremiás",
+      "Jer"
+    ],
+    [
+      "Jeremiás siralmai",
+      "JSir"
+    ],
+    [
+      "Ezékiel",
+      "Ez"
+    ],
+    [
+      "Dániel",
+      "Dán"
+    ],
+    [
+      "Hóseás",
+      "Hós"
+    ],
+    [
+      "Jóel",
+      "Jóel"
+    ],
+    [
+      "Ámósz",
+      "Ám"
+    ],
+    [
+      "Abdiás",
+      "Abd"
+    ],
+    [
+      "Jónás",
+      "Jón"
+    ],
+    [
+      "Mikeás",
+      "Mik"
+    ],
+    [
+      "Náhum",
+      "Náh"
+    ],
+    [
+      "Habakuk",
+      "Hab"
+    ],
+    [
+      "Sofóniás",
+      "Sof"
+    ],
+    [
+      "Haggeus",
+      "Hag"
+    ],
+    [
+      "Zakariás",
+      "Zak"
+    ],
+    [
+      "Malakiás",
+      "Mal"
+    ],
+    [
+      "Máté",
+      "Mt"
+    ],
+    [
+      "Márk",
+      "Mk"
+    ],
+    [
+      "Lukács",
+      "Lk"
+    ],
+    [
+      "János",
+      "Jn"
+    ],
+    [
+      "Apostolok cselekedetei",
+      "ApCsel"
+    ],
+    [
+      "Rómaiakhoz",
+      "Róm"
+    ],
+    [
+      "1. Korinthusbeliekhez",
+      "1Kor"
+    ],
+    [
+      "2. Korinthusbeliekhez",
+      "2Kor"
+    ],
+    [
+      "Galátziabeliekhez",
+      "Gal"
+    ],
+    [
+      "Efézusbeliekhez",
+      "Ef"
+    ],
+    [
+      "Filippibeliekhez",
+      "Fil"
+    ],
+    [
+      "Kolossébeliekhez",
+      "Kol"
+    ],
+    [
+      "1. Thesszalonikabeliekhez",
+      "1Thessz"
+    ],
+    [
+      "2. Thesszalonikabeliekhez",
+      "2Thessz"
+    ],
+    [
+      "1. Timótheushoz",
+      "1Tim"
+    ],
+    [
+      "2. Timótheushoz",
+      "2Tim"
+    ],
+    [
+      "Títushoz",
+      "Tit"
+    ],
+    [
+      "Filemonhoz",
+      "Filem"
+    ],
+    [
+      "Zsidókhoz",
+      "Zsid"
+    ],
+    [
+      "Jakab",
+      "Jak"
+    ],
+    [
+      "1. Péter",
+      "1Pt"
+    ],
+    [
+      "2. Péter",
+      "2Pt"
+    ],
+    [
+      "1. János",
+      "1Jn"
+    ],
+    [
+      "2. János",
+      "2Jn"
+    ],
+    [
+      "3. János",
+      "3Jn"
+    ],
+    [
+      "Júdás",
+      "Júd"
+    ],
+    [
+      "Jelenések",
+      "Jel"
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — {1}. fejezet / {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Művelet",
     "tbl_alt": "Alternatív billentyű (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Következő / előző fejezet (könyvhatárokon át is)", "—"],
-      ["`Left Shift + →` / `←`", "Következő / előző könyv", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Fejezet szövegének görgetése", "`j` / `k`, `Space`, egérgörgő"],
-      ["`Ctrl + Shift + C`", "Ugrás fejezetszámra az aktuális könyvben", "`c`"],
-      ["`Ctrl + Shift + B`", "Könyv választása szám (`1..66`) vagy élő névszűrés alapján", "`b`"],
-      ["`Ctrl + Shift + F`", "Teljes szövegű keresés megnyitása az egész Bibliában", "`f` vagy `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Betűméret növelése / csökkentése / alaphelyzet", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (a találatok között)", "Ugrás a kiválasztott versre kiemeléssel", "—"],
-      ["`n` / `N`", "Következő / előző keresési találat", "`r` (vissza a találatokhoz)"],
-      ["`Esc`", "Beviteli mező bezárása / kiemelések törlése", "—"],
-      ["`q` / `Ctrl + Q`", "Kilépés és az olvasási pozíció mentése", "—"]
+      [
+        "`→` / `←`",
+        "Következő / előző fejezet (könyvhatárokon át is)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Következő / előző könyv",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Fejezet szövegének görgetése",
+        "`j` / `k`, `Space`, egérgörgő"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Ugrás fejezetszámra az aktuális könyvben",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Könyv választása szám (`1..66`) vagy élő névszűrés alapján",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Teljes szövegű keresés megnyitása az egész Bibliában",
+        "`f` vagy `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Betűméret növelése / csökkentése / alaphelyzet",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (a találatok között)",
+        "Ugrás a kiválasztott versre kiemeléssel",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Következő / előző keresési találat",
+        "`r` (vissza a találatokhoz)"
+      ],
+      [
+        "`Esc`",
+        "Beviteli mező bezárása / kiemelések törlése",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Kilépés és az olvasási pozíció mentése",
+        "—"
+      ]
     ],
     "zoom_note": "**Betűméret-skálázás és termináltámogatás**:\n- **Helyi macOS (`Terminal.app`)**: fokozatmentes natív pontméret-állítás (`8..48 pt`, lépésköz `2 pt`) az ablakméret megőrzésével.\n- **SSH-n keresztül Linuxra `Ghostty`-ban**: sima natív nagyítás a `Cmd++` / `Cmd+-` / `Cmd+0` billentyűkkel, azonnali `SIGWINCH` újratördeléssel.\n- **SSH-n keresztül Linuxra `Kitty 0.40+`-ban**: 6 finom fokozat (`1.25x` .. `3x`) automatikusan felismert `OSC 66` protokollon át.\n- **Helyi Ubuntu Desktop**: natív `pt` méretezés `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) és `XTerm` (`OSC 50`) terminálokban.\n- **Egyszerű TTY / SSH**: hardveres VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Előre lefordított kiadás telepítése (fordítás nélkül)",
