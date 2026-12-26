@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-pt-v1.0.0",
+  "release_tag": "lang-pt-v1.0.5",
   "branch": "lang/pt",
   "books": [
-    ["Gênesis", "Gn"],
-    ["Êxodo", "Êx"],
-    ["Levítico", "Lv"],
-    ["Números", "Nm"],
-    ["Deuteronômio", "Dt"],
-    ["Josué", "Js"],
-    ["Juízes", "Jz"],
-    ["Rute", "Rt"],
-    ["1 Samuel", "1 Sm"],
-    ["2 Samuel", "2 Sm"],
-    ["1 Reis", "1 Rs"],
-    ["2 Reis", "2 Rs"],
-    ["1 Crônicas", "1 Cr"],
-    ["2 Crônicas", "2 Cr"],
-    ["Esdras", "Ed"],
-    ["Neemias", "Ne"],
-    ["Ester", "Et"],
-    ["Jó", "Jó"],
-    ["Salmos", "Sl"],
-    ["Provérbios", "Pv"],
-    ["Eclesiastes", "Ec"],
-    ["Cantares", "Ct"],
-    ["Isaías", "Is"],
-    ["Jeremias", "Jr"],
-    ["Lamentações", "Lm"],
-    ["Ezequiel", "Ez"],
-    ["Daniel", "Dn"],
-    ["Oséias", "Os"],
-    ["Joel", "Jl"],
-    ["Amós", "Am"],
-    ["Obadias", "Ob"],
-    ["Jonas", "Jn"],
-    ["Miquéias", "Mq"],
-    ["Naum", "Na"],
-    ["Habacuque", "Hc"],
-    ["Sofonias", "Sf"],
-    ["Ageu", "Ag"],
-    ["Zacarias", "Zc"],
-    ["Malaquias", "Ml"],
-    ["Mateus", "Mt"],
-    ["Marcos", "Mc"],
-    ["Lucas", "Lc"],
-    ["João", "Jo"],
-    ["Atos", "At"],
-    ["Romanos", "Rm"],
-    ["1 Coríntios", "1 Co"],
-    ["2 Coríntios", "2 Co"],
-    ["Gálatas", "Gl"],
-    ["Efésios", "Ef"],
-    ["Filipenses", "Fp"],
-    ["Colossenses", "Cl"],
-    ["1 Tessalonicenses", "1 Ts"],
-    ["2 Tessalonicenses", "2 Ts"],
-    ["1 Timóteo", "1 Tm"],
-    ["2 Timóteo", "2 Tm"],
-    ["Tito", "Tt"],
-    ["Filemom", "Fm"],
-    ["Hebreus", "Hb"],
-    ["Tiago", "Tg"],
-    ["1 Pedro", "1 Pe"],
-    ["2 Pedro", "2 Pe"],
-    ["1 João", "1 Jo"],
-    ["2 João", "2 Jo"],
-    ["3 João", "3 Jo"],
-    ["Judas", "Jd"],
-    ["Apocalipse", "Ap"]
+    [
+      "Gênesis",
+      "Gn"
+    ],
+    [
+      "Êxodo",
+      "Êx"
+    ],
+    [
+      "Levítico",
+      "Lv"
+    ],
+    [
+      "Números",
+      "Nm"
+    ],
+    [
+      "Deuteronômio",
+      "Dt"
+    ],
+    [
+      "Josué",
+      "Js"
+    ],
+    [
+      "Juízes",
+      "Jz"
+    ],
+    [
+      "Rute",
+      "Rt"
+    ],
+    [
+      "1 Samuel",
+      "1 Sm"
+    ],
+    [
+      "2 Samuel",
+      "2 Sm"
+    ],
+    [
+      "1 Reis",
+      "1 Rs"
+    ],
+    [
+      "2 Reis",
+      "2 Rs"
+    ],
+    [
+      "1 Crônicas",
+      "1 Cr"
+    ],
+    [
+      "2 Crônicas",
+      "2 Cr"
+    ],
+    [
+      "Esdras",
+      "Ed"
+    ],
+    [
+      "Neemias",
+      "Ne"
+    ],
+    [
+      "Ester",
+      "Et"
+    ],
+    [
+      "Jó",
+      "Jó"
+    ],
+    [
+      "Salmos",
+      "Sl"
+    ],
+    [
+      "Provérbios",
+      "Pv"
+    ],
+    [
+      "Eclesiastes",
+      "Ec"
+    ],
+    [
+      "Cantares",
+      "Ct"
+    ],
+    [
+      "Isaías",
+      "Is"
+    ],
+    [
+      "Jeremias",
+      "Jr"
+    ],
+    [
+      "Lamentações",
+      "Lm"
+    ],
+    [
+      "Ezequiel",
+      "Ez"
+    ],
+    [
+      "Daniel",
+      "Dn"
+    ],
+    [
+      "Oséias",
+      "Os"
+    ],
+    [
+      "Joel",
+      "Jl"
+    ],
+    [
+      "Amós",
+      "Am"
+    ],
+    [
+      "Obadias",
+      "Ob"
+    ],
+    [
+      "Jonas",
+      "Jn"
+    ],
+    [
+      "Miquéias",
+      "Mq"
+    ],
+    [
+      "Naum",
+      "Na"
+    ],
+    [
+      "Habacuque",
+      "Hc"
+    ],
+    [
+      "Sofonias",
+      "Sf"
+    ],
+    [
+      "Ageu",
+      "Ag"
+    ],
+    [
+      "Zacarias",
+      "Zc"
+    ],
+    [
+      "Malaquias",
+      "Ml"
+    ],
+    [
+      "Mateus",
+      "Mt"
+    ],
+    [
+      "Marcos",
+      "Mc"
+    ],
+    [
+      "Lucas",
+      "Lc"
+    ],
+    [
+      "João",
+      "Jo"
+    ],
+    [
+      "Atos",
+      "At"
+    ],
+    [
+      "Romanos",
+      "Rm"
+    ],
+    [
+      "1 Coríntios",
+      "1 Co"
+    ],
+    [
+      "2 Coríntios",
+      "2 Co"
+    ],
+    [
+      "Gálatas",
+      "Gl"
+    ],
+    [
+      "Efésios",
+      "Ef"
+    ],
+    [
+      "Filipenses",
+      "Fp"
+    ],
+    [
+      "Colossenses",
+      "Cl"
+    ],
+    [
+      "1 Tessalonicenses",
+      "1 Ts"
+    ],
+    [
+      "2 Tessalonicenses",
+      "2 Ts"
+    ],
+    [
+      "1 Timóteo",
+      "1 Tm"
+    ],
+    [
+      "2 Timóteo",
+      "2 Tm"
+    ],
+    [
+      "Tito",
+      "Tt"
+    ],
+    [
+      "Filemom",
+      "Fm"
+    ],
+    [
+      "Hebreus",
+      "Hb"
+    ],
+    [
+      "Tiago",
+      "Tg"
+    ],
+    [
+      "1 Pedro",
+      "1 Pe"
+    ],
+    [
+      "2 Pedro",
+      "2 Pe"
+    ],
+    [
+      "1 João",
+      "1 Jo"
+    ],
+    [
+      "2 João",
+      "2 Jo"
+    ],
+    [
+      "3 João",
+      "3 Jo"
+    ],
+    [
+      "Judas",
+      "Jd"
+    ],
+    [
+      "Apocalipse",
+      "Ap"
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Capítulo {1} de {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Ação",
     "tbl_alt": "Tecla alternativa (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Próximo capítulo / capítulo anterior (cruza limites de livros)", "—"],
-      ["`Left Shift + →` / `←`", "Próximo livro / livro anterior", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Rolar texto do capítulo", "`j` / `k`, `Space`, roda do mouse"],
-      ["`Ctrl + Shift + C`", "Ir para o número do capítulo no livro atual", "`c`"],
-      ["`Ctrl + Shift + B`", "Ir para livro por número (`1..66`) ou filtro dinâmico por nome", "`b`"],
-      ["`Ctrl + Shift + F`", "Abrir busca de texto completo em toda a Bíblia", "`f` ou `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Aumentar / diminuir / redefinir tamanho da fonte", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (nos resultados da busca)", "Ir para o versículo selecionado com destaque", "—"],
-      ["`n` / `N`", "Próxima / anterior ocorrência da busca", "`r` (voltar aos resultados)"],
-      ["`Esc`", "Fechar campo de entrada / limpar destaques", "—"],
-      ["`q` / `Ctrl + Q`", "Sair e salvar posição de leitura", "—"]
+      [
+        "`→` / `←`",
+        "Próximo capítulo / capítulo anterior (cruza limites de livros)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Próximo livro / livro anterior",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Rolar texto do capítulo",
+        "`j` / `k`, `Space`, roda do mouse"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Ir para o número do capítulo no livro atual",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Ir para livro por número (`1..66`) ou filtro dinâmico por nome",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Abrir busca de texto completo em toda a Bíblia",
+        "`f` ou `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Aumentar / diminuir / redefinir tamanho da fonte",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (nos resultados da busca)",
+        "Ir para o versículo selecionado com destaque",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Próxima / anterior ocorrência da busca",
+        "`r` (voltar aos resultados)"
+      ],
+      [
+        "`Esc`",
+        "Fechar campo de entrada / limpar destaques",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Sair e salvar posição de leitura",
+        "—"
+      ]
     ],
     "zoom_note": "**Zoom de Fonte e Suporte a Terminais**:\n- **Local no macOS (`Terminal.app`)**: ajuste nativo suave em pontos (`8..48 pt`, passo de `2 pt`) preservando as dimensões da janela.\n- **Via SSH para Linux no `Ghostty`**: zoom nativo suave com `Cmd++` / `Cmd+-` / `Cmd+0` e reajuste instantâneo via `SIGWINCH`.\n- **Via SSH para Linux no `Kitty 0.40+`**: 6 níveis suaves (`1.25x` .. `3x`) via `OSC 66` detectado automaticamente sem necessidade de ponte.\n- **Local no Ubuntu Desktop**: escala nativa em `pt` no `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) e `XTerm` (`OSC 50`).\n- **TTY / SSH simples**: VT100 `DECDHL` nativo (`1x` / `2x` / `2x bold`).",
     "sec_install": "Instalar Versão Pré-compilada (Sem Compilação)",

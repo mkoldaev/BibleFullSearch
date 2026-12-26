@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-de-v1.0.0",
+  "release_tag": "lang-de-v1.0.5",
   "branch": "lang/de",
   "books": [
-    ["1. Mose", "1. Mo."],
-    ["2. Mose", "2. Mo."],
-    ["3. Mose", "3. Mo."],
-    ["4. Mose", "4. Mo."],
-    ["5. Mose", "5. Mo."],
-    ["Josua", "Jos."],
-    ["Richter", "Ri."],
-    ["Rut", "Rut"],
-    ["1. Samuel", "1. Sam."],
-    ["2. Samuel", "2. Sam."],
-    ["1. Könige", "1. Kön."],
-    ["2. Könige", "2. Kön."],
-    ["1. Chronik", "1. Chr."],
-    ["2. Chronik", "2. Chr."],
-    ["Esra", "Esra"],
-    ["Nehemia", "Neh."],
-    ["Ester", "Est."],
-    ["Hiob", "Hiob"],
-    ["Psalmen", "Ps."],
-    ["Sprüche", "Spr."],
-    ["Prediger", "Pred."],
-    ["Hohelied", "Hld."],
-    ["Jesaja", "Jes."],
-    ["Jeremia", "Jer."],
-    ["Klagelieder", "Klgl."],
-    ["Hesekiel", "Hes."],
-    ["Daniel", "Dan."],
-    ["Hosea", "Hos."],
-    ["Joel", "Joel"],
-    ["Amos", "Am."],
-    ["Obadja", "Obd."],
-    ["Jona", "Jona"],
-    ["Micha", "Mi."],
-    ["Nahum", "Nah."],
-    ["Habakuk", "Hab."],
-    ["Zefanja", "Zef."],
-    ["Haggai", "Hag."],
-    ["Sacharja", "Sach."],
-    ["Maleachi", "Mal."],
-    ["Matthäus", "Mt."],
-    ["Markus", "Mk."],
-    ["Lukas", "Lk."],
-    ["Johannes", "Joh."],
-    ["Apostelgeschichte", "Apg."],
-    ["Römer", "Röm."],
-    ["1. Korinther", "1. Kor."],
-    ["2. Korinther", "2. Kor."],
-    ["Galater", "Gal."],
-    ["Epheser", "Eph."],
-    ["Philipper", "Phil."],
-    ["Kolosser", "Kol."],
-    ["1. Thessalonicher", "1. Thess."],
-    ["2. Thessalonicher", "2. Thess."],
-    ["1. Timotheus", "1. Tim."],
-    ["2. Timotheus", "2. Tim."],
-    ["Titus", "Tit."],
-    ["Philemon", "Phlm."],
-    ["Hebräer", "Hebr."],
-    ["Jakobus", "Jak."],
-    ["1. Petrus", "1. Petr."],
-    ["2. Petrus", "2. Petr."],
-    ["1. Johannes", "1. Joh."],
-    ["2. Johannes", "2. Joh."],
-    ["3. Johannes", "3. Joh."],
-    ["Judas", "Jud."],
-    ["Offenbarung", "Offb."]
+    [
+      "1. Mose",
+      "1. Mo."
+    ],
+    [
+      "2. Mose",
+      "2. Mo."
+    ],
+    [
+      "3. Mose",
+      "3. Mo."
+    ],
+    [
+      "4. Mose",
+      "4. Mo."
+    ],
+    [
+      "5. Mose",
+      "5. Mo."
+    ],
+    [
+      "Josua",
+      "Jos."
+    ],
+    [
+      "Richter",
+      "Ri."
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1. Samuel",
+      "1. Sam."
+    ],
+    [
+      "2. Samuel",
+      "2. Sam."
+    ],
+    [
+      "1. Könige",
+      "1. Kön."
+    ],
+    [
+      "2. Könige",
+      "2. Kön."
+    ],
+    [
+      "1. Chronik",
+      "1. Chr."
+    ],
+    [
+      "2. Chronik",
+      "2. Chr."
+    ],
+    [
+      "Esra",
+      "Esra"
+    ],
+    [
+      "Nehemia",
+      "Neh."
+    ],
+    [
+      "Ester",
+      "Est."
+    ],
+    [
+      "Hiob",
+      "Hiob"
+    ],
+    [
+      "Psalmen",
+      "Ps."
+    ],
+    [
+      "Sprüche",
+      "Spr."
+    ],
+    [
+      "Prediger",
+      "Pred."
+    ],
+    [
+      "Hohelied",
+      "Hld."
+    ],
+    [
+      "Jesaja",
+      "Jes."
+    ],
+    [
+      "Jeremia",
+      "Jer."
+    ],
+    [
+      "Klagelieder",
+      "Klgl."
+    ],
+    [
+      "Hesekiel",
+      "Hes."
+    ],
+    [
+      "Daniel",
+      "Dan."
+    ],
+    [
+      "Hosea",
+      "Hos."
+    ],
+    [
+      "Joel",
+      "Joel"
+    ],
+    [
+      "Amos",
+      "Am."
+    ],
+    [
+      "Obadja",
+      "Obd."
+    ],
+    [
+      "Jona",
+      "Jona"
+    ],
+    [
+      "Micha",
+      "Mi."
+    ],
+    [
+      "Nahum",
+      "Nah."
+    ],
+    [
+      "Habakuk",
+      "Hab."
+    ],
+    [
+      "Zefanja",
+      "Zef."
+    ],
+    [
+      "Haggai",
+      "Hag."
+    ],
+    [
+      "Sacharja",
+      "Sach."
+    ],
+    [
+      "Maleachi",
+      "Mal."
+    ],
+    [
+      "Matthäus",
+      "Mt."
+    ],
+    [
+      "Markus",
+      "Mk."
+    ],
+    [
+      "Lukas",
+      "Lk."
+    ],
+    [
+      "Johannes",
+      "Joh."
+    ],
+    [
+      "Apostelgeschichte",
+      "Apg."
+    ],
+    [
+      "Römer",
+      "Röm."
+    ],
+    [
+      "1. Korinther",
+      "1. Kor."
+    ],
+    [
+      "2. Korinther",
+      "2. Kor."
+    ],
+    [
+      "Galater",
+      "Gal."
+    ],
+    [
+      "Epheser",
+      "Eph."
+    ],
+    [
+      "Philipper",
+      "Phil."
+    ],
+    [
+      "Kolosser",
+      "Kol."
+    ],
+    [
+      "1. Thessalonicher",
+      "1. Thess."
+    ],
+    [
+      "2. Thessalonicher",
+      "2. Thess."
+    ],
+    [
+      "1. Timotheus",
+      "1. Tim."
+    ],
+    [
+      "2. Timotheus",
+      "2. Tim."
+    ],
+    [
+      "Titus",
+      "Tit."
+    ],
+    [
+      "Philemon",
+      "Phlm."
+    ],
+    [
+      "Hebräer",
+      "Hebr."
+    ],
+    [
+      "Jakobus",
+      "Jak."
+    ],
+    [
+      "1. Petrus",
+      "1. Petr."
+    ],
+    [
+      "2. Petrus",
+      "2. Petr."
+    ],
+    [
+      "1. Johannes",
+      "1. Joh."
+    ],
+    [
+      "2. Johannes",
+      "2. Joh."
+    ],
+    [
+      "3. Johannes",
+      "3. Joh."
+    ],
+    [
+      "Judas",
+      "Jud."
+    ],
+    [
+      "Offenbarung",
+      "Offb."
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Kapitel {1} von {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Aktion",
     "tbl_alt": "Alternative (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Nächstes / vorheriges Kapitel (auch über Buchgrenzen)", "—"],
-      ["`Left Shift + →` / `←`", "Nächstes / vorheriges Buch", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Kapiteltext scrollen", "`j` / `k`, `Space`, Mausrad"],
-      ["`Ctrl + Shift + C`", "Kapitelnummer des aktuellen Buches eingeben", "`c`"],
-      ["`Ctrl + Shift + B`", "Buchnummer (`1..66`) oder Buchnamen mit Live-Filter wählen", "`b`"],
-      ["`Ctrl + Shift + F`", "Volltextsuche in der gesamten Bibel öffnen", "`f` oder `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Schriftgröße vergrößern / verkleinern / zurücksetzen", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (in Suchergebnissen)", "Zum ausgewählten Vers mit Markierung springen", "—"],
-      ["`n` / `N`", "Nächster / vorheriger Suchtreffer", "`r` (zur Trefferliste)"],
-      ["`Esc`", "Eingabezeile schließen / Markierung entfernen", "—"],
-      ["`q` / `Ctrl + Q`", "Beenden und Leseposition speichern", "—"]
+      [
+        "`→` / `←`",
+        "Nächstes / vorheriges Kapitel (auch über Buchgrenzen)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Nächstes / vorheriges Buch",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Kapiteltext scrollen",
+        "`j` / `k`, `Space`, Mausrad"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Kapitelnummer des aktuellen Buches eingeben",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Buchnummer (`1..66`) oder Buchnamen mit Live-Filter wählen",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Volltextsuche in der gesamten Bibel öffnen",
+        "`f` oder `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Schriftgröße vergrößern / verkleinern / zurücksetzen",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (in Suchergebnissen)",
+        "Zum ausgewählten Vers mit Markierung springen",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Nächster / vorheriger Suchtreffer",
+        "`r` (zur Trefferliste)"
+      ],
+      [
+        "`Esc`",
+        "Eingabezeile schließen / Markierung entfernen",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Beenden und Leseposition speichern",
+        "—"
+      ]
     ],
     "zoom_note": "**Schriftgrößen-Skalierung & Terminals**:\n- **Lokal auf macOS (`Terminal.app`)**: stufenlose native Punktgröße (`8..48 pt`, Schritt `2 pt`) mit Erhalt der Fenstergröße.\n- **Über SSH auf Linux mit `Ghostty`**: stufenloses Zoomen per `Cmd++` / `Cmd+-` / `Cmd+0` mit sofortigem `SIGWINCH`-Umbruch.\n- **Über SSH auf Linux mit `Kitty 0.40+`**: 6 flüssige Stufen (`1.25x` .. `3x`) über automatisch erkanntes `OSC 66` ohne Bridge.\n- **Lokal auf Ubuntu Desktop**: native `pt`-Anpassung in `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) und `XTerm` (`OSC 50`).\n- **Einfaches TTY / SSH**: Hardware-VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Fertige Releases herunterladen (ohne Kompilieren)",
