@@ -1,0 +1,384 @@
+{
+  "code": "eo",
+  "native_name": "Esperanto",
+  "english_name": "Esperanto",
+  "translation_name": "Londona Biblio (1926)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-eo-v1.0.0",
+  "branch": "lang/eo",
+  "books": [
+    [
+      "Genezo",
+      "Gen"
+    ],
+    [
+      "Eliro",
+      "Eliro"
+    ],
+    [
+      "Levidoj",
+      "Lev"
+    ],
+    [
+      "Nombroj",
+      "Nom"
+    ],
+    [
+      "Readmono",
+      "Read"
+    ],
+    [
+      "Josuo",
+      "Jos"
+    ],
+    [
+      "Juĝistoj",
+      "Jug"
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1 Samuel",
+      "1 Sam"
+    ],
+    [
+      "2 Samuel",
+      "2 Sam"
+    ],
+    [
+      "1 Reĝoj",
+      "1 Reg"
+    ],
+    [
+      "2 Reĝoj",
+      "2 Reg"
+    ],
+    [
+      "1 Kroniko",
+      "1 Kron"
+    ],
+    [
+      "2 Kroniko",
+      "2 Kron"
+    ],
+    [
+      "Ezra",
+      "Ezra"
+    ],
+    [
+      "Neĥemja",
+      "Neh"
+    ],
+    [
+      "Ester",
+      "Est"
+    ],
+    [
+      "Ijob",
+      "Ijob"
+    ],
+    [
+      "Psalmaro",
+      "Psalmoj"
+    ],
+    [
+      "Sentencoj",
+      "Sent"
+    ],
+    [
+      "Predikanto",
+      "Pred"
+    ],
+    [
+      "Alt Kanto",
+      "Kanto"
+    ],
+    [
+      "Jesaja",
+      "Jes"
+    ],
+    [
+      "Jeremia",
+      "Jer"
+    ],
+    [
+      "Plorkanto",
+      "Plor"
+    ],
+    [
+      "Jeĥezkel",
+      "Jeĥ"
+    ],
+    [
+      "Daniel",
+      "Dan"
+    ],
+    [
+      "Hoŝea",
+      "Hoŝ"
+    ],
+    [
+      "Joel",
+      "Joel"
+    ],
+    [
+      "Amos",
+      "Amos"
+    ],
+    [
+      "Obadja",
+      "Obas"
+    ],
+    [
+      "Jona",
+      "Jona"
+    ],
+    [
+      "Miĥa",
+      "Miĥa"
+    ],
+    [
+      "Naĥum",
+      "Naĥ"
+    ],
+    [
+      "Ĥabakuk",
+      "Ĥab"
+    ],
+    [
+      "Cefanja",
+      "Cef"
+    ],
+    [
+      "Ĥagaj",
+      "Ĥag"
+    ],
+    [
+      "Zeĥarja",
+      "Zeĥ"
+    ],
+    [
+      "Malaĥi",
+      "Malaĥi"
+    ],
+    [
+      "Mateo",
+      "Mat"
+    ],
+    [
+      "Marko",
+      "Marko"
+    ],
+    [
+      "Luko",
+      "Luko"
+    ],
+    [
+      "Johano",
+      "Johano"
+    ],
+    [
+      "Agoj",
+      "Agoj"
+    ],
+    [
+      "Romanoj",
+      "Rom"
+    ],
+    [
+      "1 Korintanoj",
+      "1 Kor"
+    ],
+    [
+      "2 Korintanoj",
+      "2 Kor"
+    ],
+    [
+      "Galatoj",
+      "Gal"
+    ],
+    [
+      "Efesanoj",
+      "Efes"
+    ],
+    [
+      "Filipianoj",
+      "Filip"
+    ],
+    [
+      "Koloseanoj",
+      "Kol"
+    ],
+    [
+      "1 Tesalonikanoj",
+      "1 Tes"
+    ],
+    [
+      "2 Tesalonikanoj",
+      "2 Tes"
+    ],
+    [
+      "1 Timoteo",
+      "1 Tim"
+    ],
+    [
+      "2 Timoteo",
+      "2 Tim"
+    ],
+    [
+      "Tito",
+      "Tito"
+    ],
+    [
+      "Filemon",
+      "Filemon"
+    ],
+    [
+      "Hebreoj",
+      "Hebreoj"
+    ],
+    [
+      "Jakobo",
+      "Jakobo"
+    ],
+    [
+      "1 Petro",
+      "1 Petro"
+    ],
+    [
+      "2 Petro",
+      "2 Petro"
+    ],
+    [
+      "1 Johano",
+      "1 Johano"
+    ],
+    [
+      "2 Johano",
+      "2 Johano"
+    ],
+    [
+      "3 Johano",
+      "3 Joh"
+    ],
+    [
+      "Judas",
+      "Judas"
+    ],
+    [
+      "Apokalipso",
+      "Apok"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Ĉapitro {1} el {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Ĉapitro {3}/{4} ({5} {6})",
+    "verse_word": "v.",
+    "status_hints": "←/→ ĉap.  ⇧←/→ lib.  ^⇧B/^⇧C  ^⇧F serĉi  +/- tiparo  q eliri ",
+    "book_picker_hdr_tpl": " Libroj de la Biblio (↑/↓, Enter, Esc) — trovoj: {0}",
+    "book_row_tpl": " {0}. {1} ({2} ĉap.)",
+    "search_hdr_tpl": " serĉi: \"{0}\" — trovoj: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (parta)",
+    "search_no_results": "  Neniuj trovoj.",
+    "prompt_chapter_tpl": " Ĉapitronumero ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Libronumero aŭ nomo (1..{0}): ",
+    "prompt_search": " Plenteksta serĉo (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Ĉapitro: 1..{0}",
+    "err_book_range_tpl": "libroj: 1..{0}",
+    "err_book_not_found": "Neniuj trovoj. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-eo --search \"CXar Dio\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "serĉi: \"{0}\" — trovoj: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (parta)",
+    "help_text": "BibleFullSearch — Biblio (Esperanto — Londona Biblio (1926))\n\n  bible_search-eo                     TUI\n  bible_search-eo --search \"...\"      serĉi\n  bible_search-eo --state <file>      state\n  bible_search-eo --lang-info         info\n  bible_search-eo --help              help\n",
+    "sample_search_query": "CXar Dio",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Kaj Dio\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Biblio (Esperanto — Londona Biblio (1926))",
+    "intro": "**C++20** TUI Biblio (`eo` — **Esperanto**, Londona Biblio (1926)) — serĉi.",
+    "embedded_desc": "**{books} libroj, {chapters} ĉapitroj, {verses} versoj** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/eo`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Funkcioj",
+    "features": [
+      "**Biblio**: {books} libroj, {chapters} ĉapitroj, {verses} versoj (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**serĉi (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_eo.conf**."
+    ],
+    "sec_hotkeys": "Klavkombinoj",
+    "tbl_key": "Klavo",
+    "tbl_action": "Ago",
+    "tbl_alt": "Alternativo",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Ĉapitro +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "libroj +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Ĉapitronumero",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Libronumero aŭ nomo",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Plenteksta serĉo",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "tiparo",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "serĉi",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "eliri",
+        "—"
+      ]
+    ],
+    "zoom_note": "**tiparo**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Instali pretan version",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Kompili el fontkodo",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "CLI-serĉo",
+    "sec_test": "Ruli testojn",
+    "sec_langs": "Aliaj lingvoj (110 lingvoj)",
+    "langs_desc": "`lang/eo` (Esperanto) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "code": "sn",
+  "native_name": "chiShona",
+  "english_name": "Shona",
+  "translation_name": "Bhaibheri Dzvene (1949)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-sn-v1.0.0",
+  "branch": "lang/sn",
+  "books": [
+    [
+      "Genesi",
+      "Mav"
+    ],
+    [
+      "Ekisodho",
+      "Kub"
+    ],
+    [
+      "Mupiro",
+      "Mup"
+    ],
+    [
+      "Numeri",
+      "Kuve"
+    ],
+    [
+      "Dhuteronomi",
+      "Kut"
+    ],
+    [
+      "Joshua",
+      "Josh"
+    ],
+    [
+      "Vatongi",
+      "Vat"
+    ],
+    [
+      "Rute",
+      "Rute"
+    ],
+    [
+      "1 Samueri",
+      "1 Sam"
+    ],
+    [
+      "2 Samueri",
+      "2 Sam"
+    ],
+    [
+      "1 Madzimambo",
+      "1 Madzi"
+    ],
+    [
+      "2 Madzimambo",
+      "2 Madzi"
+    ],
+    [
+      "1 Makoronike",
+      "1 Nhor"
+    ],
+    [
+      "2 Makoronike",
+      "2 Nhor"
+    ],
+    [
+      "Ezira",
+      "Ezira"
+    ],
+    [
+      "Nehemiya",
+      "Neh"
+    ],
+    [
+      "Esita",
+      "Esit"
+    ],
+    [
+      "Jobho",
+      "Jobhu"
+    ],
+    [
+      "Mapisarema",
+      "Nzi"
+    ],
+    [
+      "Tsumo",
+      "Tsu"
+    ],
+    [
+      "Muparidzi",
+      "Mupa"
+    ],
+    [
+      "Rwiyo",
+      "Rwi"
+    ],
+    [
+      "Isaya",
+      "Isa"
+    ],
+    [
+      "Jeremiya",
+      "Jer"
+    ],
+    [
+      "Kuungudza",
+      "Kuung"
+    ],
+    [
+      "Ezekieri",
+      "Ezek"
+    ],
+    [
+      "Dhanieri",
+      "Dhan"
+    ],
+    [
+      "Hosea",
+      "Hos"
+    ],
+    [
+      "Joere",
+      "Joe"
+    ],
+    [
+      "Amosi",
+      "Amo"
+    ],
+    [
+      "Obhadhiya",
+      "Obha"
+    ],
+    [
+      "Jona",
+      "Jona"
+    ],
+    [
+      "Mika",
+      "Mika"
+    ],
+    [
+      "Nahumi",
+      "Nah"
+    ],
+    [
+      "Habhakuku",
+      "Habh"
+    ],
+    [
+      "Zefaniya",
+      "Zef"
+    ],
+    [
+      "Hagai",
+      "Hag"
+    ],
+    [
+      "Zekariya",
+      "Zek"
+    ],
+    [
+      "Maraki",
+      "Mar"
+    ],
+    [
+      "Mateu",
+      "Mat"
+    ],
+    [
+      "Mako",
+      "Mak"
+    ],
+    [
+      "Ruka",
+      "Ruka"
+    ],
+    [
+      "Johani",
+      "Joh"
+    ],
+    [
+      "Mabasa",
+      "Mab"
+    ],
+    [
+      "VaRoma",
+      "Var"
+    ],
+    [
+      "1 Vakorinde",
+      "1 Vak"
+    ],
+    [
+      "2 Vakorinde",
+      "2 Vak"
+    ],
+    [
+      "VaGaratia",
+      "Vag"
+    ],
+    [
+      "VaEfeso",
+      "Vaef"
+    ],
+    [
+      "VaFiripi",
+      "VaFi"
+    ],
+    [
+      "VaKorose",
+      "Vako"
+    ],
+    [
+      "1 Vatesaronika",
+      "1 Vates"
+    ],
+    [
+      "2 Vatesaronika",
+      "2 Vates"
+    ],
+    [
+      "1 Timoti",
+      "1 Tim"
+    ],
+    [
+      "2 Timoti",
+      "2 Tim"
+    ],
+    [
+      "Tito",
+      "Tit"
+    ],
+    [
+      "Firimoni",
+      "Fir"
+    ],
+    [
+      "VaHebheru",
+      "VaHeb"
+    ],
+    [
+      "Jakobho",
+      "Jem"
+    ],
+    [
+      "1 Pita",
+      "1 Pita"
+    ],
+    [
+      "2 Pita",
+      "2 Pita"
+    ],
+    [
+      "1 Johani",
+      "1 Joh"
+    ],
+    [
+      "2 Johani",
+      "2 Joh"
+    ],
+    [
+      "3 Johani",
+      "3 Joh"
+    ],
+    [
+      "Judha",
+      "Judh"
+    ],
+    [
+      "Zvakaratidzwa",
+      "Zvak"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Chitsauko {1} pa {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Chitsauko {3}/{4} ({5} {6})",
+    "verse_word": "nd.",
+    "status_hints": "←/→ chit.  ⇧←/→ bh.  ^⇧B/^⇧C  ^⇧F tsvaga  +/- font  q buda ",
+    "book_picker_hdr_tpl": " Mabhuku eBhaibheri (↑/↓, Enter, Esc) — mhinduro: {0}",
+    "book_row_tpl": " {0}. {1} ({2} chit.)",
+    "search_hdr_tpl": " tsvaga: \"{0}\" — mhinduro: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (chikamu)",
+    "search_no_results": "  Hapana zvawanikwa.",
+    "prompt_chapter_tpl": " Nhamba yechitsauko ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Nhamba yebhuku kana zita (1..{0}): ",
+    "prompt_search": " Tsvaga mumagwaro ose (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Chitsauko: 1..{0}",
+    "err_book_range_tpl": "mabhuku: 1..{0}",
+    "err_book_not_found": "Hapana zvawanikwa. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-sn --search \"Nokuti Mŋari\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "tsvaga: \"{0}\" — mhinduro: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (chikamu)",
+    "help_text": "BibleFullSearch — Bhaibheri Dzvene (chiShona — Bhaibheri Dzvene (1949))\n\n  bible_search-sn                     TUI\n  bible_search-sn --search \"...\"      tsvaga\n  bible_search-sn --state <file>      state\n  bible_search-sn --lang-info         info\n  bible_search-sn --help              help\n",
+    "sample_search_query": "Nokuti Mŋari",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Mŋari akati\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Bhaibheri Dzvene (chiShona — Bhaibheri Dzvene (1949))",
+    "intro": "**C++20** TUI Bhaibheri Dzvene (`sn` — **chiShona**, Bhaibheri Dzvene (1949)) — tsvaga.",
+    "embedded_desc": "**{books} mabhuku, {chapters} zvitsauko, {verses} ndima** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/sn`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Zvimiro",
+    "features": [
+      "**Bhaibheri Dzvene**: {books} mabhuku, {chapters} zvitsauko, {verses} ndima (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**tsvaga (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_sn.conf**."
+    ],
+    "sec_hotkeys": "Mapfupi ekibhodhi",
+    "tbl_key": "Kiyi",
+    "tbl_action": "Chiito",
+    "tbl_alt": "Imwe nzira",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Chitsauko +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "mabhuku +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Nhamba yechitsauko",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Nhamba yebhuku kana zita",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Tsvaga mumagwaro ose",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "font",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "tsvaga",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "buda",
+        "—"
+      ]
+    ],
+    "zoom_note": "**font**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Isa shanduro yakagadzirwa",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Vaka kubva pakodhi",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Tsvaga paCLI",
+    "sec_test": "Mhanya bvunzo",
+    "sec_langs": "Mimwe mitauro (mitauro 110)",
+    "langs_desc": "`lang/sn` (chiShona) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

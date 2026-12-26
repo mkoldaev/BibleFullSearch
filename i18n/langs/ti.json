@@ -1,0 +1,384 @@
+{
+  "code": "ti",
+  "native_name": "ትግርኛ",
+  "english_name": "Tigrinya",
+  "translation_name": "መጽሓፍ ቅዱስ (Tigrinya)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-ti-v1.0.0",
+  "branch": "lang/ti",
+  "books": [
+    [
+      "ዘፍጥረት",
+      "ዘፍ."
+    ],
+    [
+      "ዘጸኣት",
+      "ዘፀ."
+    ],
+    [
+      "ዘሌዋውያን",
+      "ዘሌ."
+    ],
+    [
+      "ዘሑልቍ",
+      "ዘሑ."
+    ],
+    [
+      "ዘዳግም",
+      "ዘዳ."
+    ],
+    [
+      "ኢያሱ",
+      "ኢያሱ"
+    ],
+    [
+      "መሳፍንት",
+      "መሳ."
+    ],
+    [
+      "ሩት",
+      "ሩት"
+    ],
+    [
+      "1 ሳሙኤል",
+      "1 ሳሙ."
+    ],
+    [
+      "2 ሳሙኤል",
+      "2 ሳሙ."
+    ],
+    [
+      "1 ነገስታት",
+      "1 ነገ."
+    ],
+    [
+      "2 ነገስታት",
+      "2 ነገ."
+    ],
+    [
+      "1 ይ ዜና",
+      "1 ዜና."
+    ],
+    [
+      "2 ይ ዜና",
+      "2 ዜና."
+    ],
+    [
+      "እዝራ",
+      "እዝራ"
+    ],
+    [
+      "ነህምያ",
+      "ነህ."
+    ],
+    [
+      "ኣስቴር",
+      "ኣስ."
+    ],
+    [
+      "ኢዮብ",
+      "ኢዮብ"
+    ],
+    [
+      "ዳዊት",
+      "መዝ."
+    ],
+    [
+      "ምሳሌ",
+      "ምሳ."
+    ],
+    [
+      "መክብብ",
+      "መክ."
+    ],
+    [
+      "መሃልየ",
+      "መሃ."
+    ],
+    [
+      "ኢሳያስ",
+      "ኢሳ."
+    ],
+    [
+      "ኤርሚያስ",
+      "ኤር."
+    ],
+    [
+      "ሰቆቃወ",
+      "ሰቆ."
+    ],
+    [
+      "ህዝቅኤል",
+      "ሕዝ."
+    ],
+    [
+      "ዳኒኤል",
+      "ዳን."
+    ],
+    [
+      "ሆሴኣ",
+      "ሆሴዕ"
+    ],
+    [
+      "ኢዩኤል",
+      "ኢዩ."
+    ],
+    [
+      "ኣሞፅ",
+      "ኣሞፅ"
+    ],
+    [
+      "ኣብድዩ",
+      "ኣብ."
+    ],
+    [
+      "ዮናስ",
+      "ዮናስ"
+    ],
+    [
+      "ሚክያስ",
+      "ሚክ."
+    ],
+    [
+      "ናሁም",
+      "ናሆም"
+    ],
+    [
+      "ኣንባቆም",
+      "እንባ."
+    ],
+    [
+      "ሶፎንያስ",
+      "ሶፎ."
+    ],
+    [
+      "ሃጋ",
+      "ሓጌ"
+    ],
+    [
+      "ዘካርያስ",
+      "ዘካ."
+    ],
+    [
+      "ሚልክያስ",
+      "ሚል."
+    ],
+    [
+      "ማቴዎስ",
+      "ማቴ."
+    ],
+    [
+      "ማርቆስ",
+      "ማር."
+    ],
+    [
+      "ሉቃስ",
+      "ሉቃ."
+    ],
+    [
+      "ዮሃንስ",
+      "ዮሓ."
+    ],
+    [
+      "ግብሪ ሃዋርያት",
+      "ግ.ሓ."
+    ],
+    [
+      "ሮሜ",
+      "ሮሜ"
+    ],
+    [
+      "1 ይ ቆሮንቶስ",
+      "1 ቆሮ."
+    ],
+    [
+      "2 ቆሮንቶስ",
+      "2 ቆሮ."
+    ],
+    [
+      "ገላትያ",
+      "ገላ."
+    ],
+    [
+      "ኤፌሶን",
+      "ኤፌ."
+    ],
+    [
+      "ፊልጵስዩስ",
+      "ፊልጵ."
+    ],
+    [
+      "ቈላስይስ",
+      "ቈላ."
+    ],
+    [
+      "1 ይ ተሰሎንቄ",
+      "1 ተሰ."
+    ],
+    [
+      "2 ይ ተሰሎንቄ",
+      "2 ተሰ."
+    ],
+    [
+      "1 ይ ጢሞቴዎስ",
+      "1 ጢሞ."
+    ],
+    [
+      "2 ይ ጢሞቴዎስ",
+      "2 ጢሞ."
+    ],
+    [
+      "ቲቶ",
+      "ቲቶ"
+    ],
+    [
+      "ፊልሞና",
+      "ፊል."
+    ],
+    [
+      "እብራይስጢ",
+      "ዕብ."
+    ],
+    [
+      "ያእቆብ",
+      "ያቆ."
+    ],
+    [
+      "1 ይ ጴጥሮስ",
+      "1 ጴጥ."
+    ],
+    [
+      "2 ይ ጴጥሮስ",
+      "2 ጴጥ."
+    ],
+    [
+      "1 ይ ዮሃንስ",
+      "1 ዮሓ."
+    ],
+    [
+      "2 ይ ዮሃንስ",
+      "2 ዮሓ."
+    ],
+    [
+      "3 ዮሃንስ",
+      "3 ዮሓ."
+    ],
+    [
+      "ይሁዳ",
+      "ይሁዳ"
+    ],
+    [
+      "ራእይ",
+      "ራእይ"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — ምዕራፍ {1} ካብ {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — ምዕራፍ {3}/{4} ({5} {6})",
+    "verse_word": "ፍቕ.",
+    "status_hints": "←/→ ምዕ.  ⇧←/→ መጽ.  ^⇧B/^⇧C  ^⇧F ድለ  +/- ፊደል  q ውጻእ ",
+    "book_picker_hdr_tpl": " መጻሕፍቲ መጽሓፍ ቅዱስ (↑/↓, Enter, Esc) — ውጽኢታት: {0}",
+    "book_row_tpl": " {0}. {1} ({2} ምዕ.)",
+    "search_hdr_tpl": " ድለ: \"{0}\" — ውጽኢታት: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (ከፊል)",
+    "search_no_results": "  ዝኾነ ውጽኢት ኣይተረኽበን።",
+    "prompt_chapter_tpl": " ቁጽሪ ምዕራፍ ({0}, 1..{1}): ",
+    "prompt_book_tpl": " ቁጽሪ መጽሓፍ ወይ ስም (1..{0}): ",
+    "prompt_search": " ምሉእ ጽሑፍ ድለያ (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "ምዕራፍ: 1..{0}",
+    "err_book_range_tpl": "መጻሕፍቲ: 1..{0}",
+    "err_book_not_found": "ዝኾነ ውጽኢት ኣይተረኽበን። (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-ti --search \"ኵሉ ብእኡ\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "ድለ: \"{0}\" — ውጽኢታት: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (ከፊል)",
+    "help_text": "BibleFullSearch — መጽሓፍ ቅዱስ (ትግርኛ — መጽሓፍ ቅዱስ (Tigrinya))\n\n  bible_search-ti                     TUI\n  bible_search-ti --search \"...\"      ድለ\n  bible_search-ti --state <file>      state\n  bible_search-ti --lang-info         info\n  bible_search-ti --help              help\n",
+    "sample_search_query": "ኵሉ ብእኡ",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"ሽዑ እግዚኣብሄር\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — መጽሓፍ ቅዱስ (ትግርኛ — መጽሓፍ ቅዱስ (Tigrinya))",
+    "intro": "**C++20** TUI መጽሓፍ ቅዱስ (`ti` — **ትግርኛ**, መጽሓፍ ቅዱስ (Tigrinya)) — ድለ.",
+    "embedded_desc": "**{books} መጻሕፍቲ, {chapters} ምዕራፋት, {verses} ፍቕድታት** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/ti`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "ባህርያት",
+    "features": [
+      "**መጽሓፍ ቅዱስ**: {books} መጻሕፍቲ, {chapters} ምዕራፋት, {verses} ፍቕድታት (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**ድለ (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_ti.conf**."
+    ],
+    "sec_hotkeys": "ኣቋራጭ መፍትሕታት",
+    "tbl_key": "መፍትሕ",
+    "tbl_action": "ተግባር",
+    "tbl_alt": "ኣማራጺ",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "ምዕራፍ +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "መጻሕፍቲ +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "ቁጽሪ ምዕራፍ",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "ቁጽሪ መጽሓፍ ወይ ስም",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "ምሉእ ጽሑፍ ድለያ",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "ፊደል",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "ድለ",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "ውጻእ",
+        "—"
+      ]
+    ],
+    "zoom_note": "**ፊደል**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "ድሉው ሕታም ጽዓን",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "ካብ ምንጪ ኮድ ህነጽ",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "CLI ድለያ",
+    "sec_test": "ፈተነታት ኣካይድ",
+    "sec_langs": "ካልኦት ቋንቋታት (110 ቋንቋታት)",
+    "langs_desc": "`lang/ti` (ትግርኛ) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "code": "sd",
+  "native_name": "سنڌي",
+  "english_name": "Sindhi",
+  "translation_name": "پاڪ بائيبل (Sindhi)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": true,
+  "release_tag": "lang-sd-v1.0.0",
+  "branch": "lang/sd",
+  "books": [
+    [
+      "پيدائش",
+      "پيد"
+    ],
+    [
+      "خروج",
+      "خر"
+    ],
+    [
+      "لاوي سرشتو",
+      "لاو"
+    ],
+    [
+      "ڳاڻاٽو",
+      "ڳا"
+    ],
+    [
+      "شريعت جو دور",
+      "شر"
+    ],
+    [
+      "يشوع",
+      "يش"
+    ],
+    [
+      "رهبرَ",
+      "ره"
+    ],
+    [
+      "روٿ",
+      "روٿ"
+    ],
+    [
+      "1 - سموئيل",
+      "1 - سم"
+    ],
+    [
+      "2 - سموئيل",
+      "2 - سم"
+    ],
+    [
+      "1 - بادشاهہ",
+      "1 - با"
+    ],
+    [
+      "2 - بادشاهہ",
+      "2 - با"
+    ],
+    [
+      "1 - تواريخ",
+      "1 - توا"
+    ],
+    [
+      "2 - تواريخ",
+      "2 - توا"
+    ],
+    [
+      "عزرا",
+      "عز"
+    ],
+    [
+      "نحمياہ",
+      "نحم"
+    ],
+    [
+      "آستر",
+      "آس"
+    ],
+    [
+      "ايوب",
+      "ايو"
+    ],
+    [
+      "زبور",
+      "زب"
+    ],
+    [
+      "مثل",
+      "مثل"
+    ],
+    [
+      "واعظ",
+      "وا"
+    ],
+    [
+      "راڳ",
+      "را"
+    ],
+    [
+      "يسعياہ",
+      "يس"
+    ],
+    [
+      "يرمياہ",
+      "ير"
+    ],
+    [
+      "زاريون",
+      "زار"
+    ],
+    [
+      "حزقي ايل",
+      "حز"
+    ],
+    [
+      "داني ايل",
+      "دان"
+    ],
+    [
+      "هوسيع",
+      "هوس"
+    ],
+    [
+      "يوايل",
+      "يوا"
+    ],
+    [
+      "عاموس",
+      "عا"
+    ],
+    [
+      "عبدياہ",
+      "عبد"
+    ],
+    [
+      "يوناہ",
+      "يون"
+    ],
+    [
+      "ميڪاہ",
+      "ميڪ"
+    ],
+    [
+      "ناحوم",
+      "ناح"
+    ],
+    [
+      "حبقوق",
+      "حبق"
+    ],
+    [
+      "صفنياہ",
+      "صف"
+    ],
+    [
+      "حجي",
+      "حجي"
+    ],
+    [
+      "ذڪرياہ",
+      "ذڪ"
+    ],
+    [
+      "ملاڪي",
+      "ملا"
+    ],
+    [
+      "متي",
+      "مت"
+    ],
+    [
+      "مرقس",
+      "مر"
+    ],
+    [
+      "لوقا",
+      "لو"
+    ],
+    [
+      "يوحنا",
+      "يو"
+    ],
+    [
+      "رسولن جا ڪم",
+      "رس"
+    ],
+    [
+      "رومين",
+      "رو"
+    ],
+    [
+      "1.ڪرنٿين",
+      "1.ڪر"
+    ],
+    [
+      "2.ڪرنٿين",
+      "2.ڪر"
+    ],
+    [
+      "گلتين",
+      "گل"
+    ],
+    [
+      "اِفسين",
+      "اف"
+    ],
+    [
+      "فلپين",
+      "فلپ"
+    ],
+    [
+      "ڪلسين",
+      "ڪل"
+    ],
+    [
+      "1.ٿسلونيڪين",
+      "1.ٿس"
+    ],
+    [
+      "2.ٿسلونيڪين",
+      "2.ٿس"
+    ],
+    [
+      "1.تيمٿيس",
+      "1.تيم"
+    ],
+    [
+      "2.تيمٿيس",
+      "2.تيم"
+    ],
+    [
+      "طيطس",
+      "طيط"
+    ],
+    [
+      "فليمون",
+      "فل"
+    ],
+    [
+      "عبرانين",
+      "عبر"
+    ],
+    [
+      "يعقوب",
+      "يع"
+    ],
+    [
+      "1.پطرس",
+      "1.پط"
+    ],
+    [
+      "2.پطرس",
+      "2.پط"
+    ],
+    [
+      "1.يوحنا",
+      "1.يو"
+    ],
+    [
+      "2.يوحنا",
+      "2.يو"
+    ],
+    [
+      "3.يوحنا",
+      "3.يو"
+    ],
+    [
+      "يهوداہ",
+      "يهو"
+    ],
+    [
+      "مڪاشفو",
+      "مڪا"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — باب {1} مان {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — باب {3}/{4} ({5} {6})",
+    "verse_word": "آيت",
+    "status_hints": "←/→ باب  ⇧←/→ کت.  ^⇧B/^⇧C  ^⇧F ڳولا  +/- فونٽ  q نڪرو ",
+    "book_picker_hdr_tpl": " بائيبل جا ڪتاب (↑/↓, Enter, Esc) — نتيجا: {0}",
+    "book_row_tpl": " {0}. {1} ({2} باب)",
+    "search_hdr_tpl": " ڳولا: \"{0}\" — نتيجا: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (جزوي)",
+    "search_no_results": "  ڪو به نتيجو نه مليو.",
+    "prompt_chapter_tpl": " باب جو نمبر ({0}, 1..{1}): ",
+    "prompt_book_tpl": " ڪتاب جو نمبر يا نالو (1..{0}): ",
+    "prompt_search": " مڪمل متن جي ڳولا (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "باب: 1..{0}",
+    "err_book_range_tpl": "ڪتاب: 1..{0}",
+    "err_book_not_found": "ڪو به نتيجو نه مليو. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-sd --search \"ڇالاءِ جو\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "ڳولا: \"{0}\" — نتيجا: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (جزوي)",
+    "help_text": "BibleFullSearch — مقدس ڪتاب (سنڌي — پاڪ بائيبل (Sindhi))\n\n  bible_search-sd                     TUI\n  bible_search-sd --search \"...\"      ڳولا\n  bible_search-sd --state <file>      state\n  bible_search-sd --lang-info         info\n  bible_search-sd --help              help\n",
+    "sample_search_query": "ڇالاءِ جو",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"۽ خدا\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — مقدس ڪتاب (سنڌي — پاڪ بائيبل (Sindhi))",
+    "intro": "**C++20** TUI مقدس ڪتاب (`sd` — **سنڌي**, پاڪ بائيبل (Sindhi)) — ڳولا.",
+    "embedded_desc": "**{books} ڪتاب, {chapters} باب, {verses} آيتون** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/sd`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "خاصيتون",
+    "features": [
+      "**مقدس ڪتاب**: {books} ڪتاب, {chapters} باب, {verses} آيتون (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**ڳولا (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_sd.conf**."
+    ],
+    "sec_hotkeys": "ڪيبورڊ شارٽ ڪٽس",
+    "tbl_key": "ڪي",
+    "tbl_action": "عمل",
+    "tbl_alt": "متبادل",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "باب +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "ڪتاب +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "باب جو نمبر",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "ڪتاب جو نمبر يا نالو",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "مڪمل متن جي ڳولا",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "فونٽ",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "ڳولا",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "نڪرو",
+        "—"
+      ]
+    ],
+    "zoom_note": "**فونٽ**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "تيار ورزن انسٽال ڪريو",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "سورس ڪوڊ مان ٺاهيو",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "CLI ڳولا",
+    "sec_test": "ٽيسٽ هلايو",
+    "sec_langs": "ٻيون ٻوليون (110 ٻوليون)",
+    "langs_desc": "`lang/sd` (سنڌي) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "code": "gd",
+  "native_name": "Gàidhlig",
+  "english_name": "Scottish Gaelic",
+  "translation_name": "Am Bìoball Gàidhlig",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-gd-v1.0.0",
+  "branch": "lang/gd",
+  "books": [
+    [
+      "Genesis",
+      "Gen"
+    ],
+    [
+      "Ecsodus",
+      "Ecs"
+    ],
+    [
+      "Lebhiticus",
+      "Lebh"
+    ],
+    [
+      "Àireamh",
+      "Àir"
+    ],
+    [
+      "Deuteronomi",
+      "Deut"
+    ],
+    [
+      "Iosua",
+      "Ios"
+    ],
+    [
+      "Britheamhan",
+      "Bri"
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1 Samuel",
+      "1 Sam"
+    ],
+    [
+      "2 Samuel",
+      "2 Sam"
+    ],
+    [
+      "1 Rìgh",
+      "1 Rìgh"
+    ],
+    [
+      "2 Rìgh",
+      "2 Rìgh"
+    ],
+    [
+      "1 Eachdraidh",
+      "1 Each"
+    ],
+    [
+      "2 Eachdraidh",
+      "2 Each"
+    ],
+    [
+      "Esra",
+      "Esra"
+    ],
+    [
+      "Nehemiah",
+      "Neh"
+    ],
+    [
+      "Esteir",
+      "Est"
+    ],
+    [
+      "Iob",
+      "Iob"
+    ],
+    [
+      "Sailm",
+      "Salm"
+    ],
+    [
+      "Gnath-fhocal",
+      "Gnath-fhoc"
+    ],
+    [
+      "Eclesiastes",
+      "Ecl"
+    ],
+    [
+      "Dàn Sholaimh",
+      "DànShol"
+    ],
+    [
+      "Isaiah",
+      "Isa"
+    ],
+    [
+      "Ieremiah",
+      "Ier"
+    ],
+    [
+      "Tuireadh Ieremiah",
+      "Tuir"
+    ],
+    [
+      "Eseciel",
+      "Esec"
+    ],
+    [
+      "Daniel",
+      "Daniel"
+    ],
+    [
+      "Hosèa",
+      "Hos"
+    ],
+    [
+      "Ioel",
+      "Ioel"
+    ],
+    [
+      "Amos",
+      "Amos"
+    ],
+    [
+      "Obadiah",
+      "Obad"
+    ],
+    [
+      "Ionah",
+      "Ion"
+    ],
+    [
+      "Micah",
+      "Mic"
+    ],
+    [
+      "Nahum",
+      "Nah"
+    ],
+    [
+      "Habacuc",
+      "Hab"
+    ],
+    [
+      "Sephaniah",
+      "Seph"
+    ],
+    [
+      "Hagai",
+      "Hag"
+    ],
+    [
+      "Sechariah",
+      "Sech"
+    ],
+    [
+      "Malachi",
+      "Mal"
+    ],
+    [
+      "Mata",
+      "Mat"
+    ],
+    [
+      "Marcus",
+      "Marc"
+    ],
+    [
+      "Lùcas",
+      "Luc"
+    ],
+    [
+      "Eòin",
+      "Eòin"
+    ],
+    [
+      "Gnìomharan",
+      "Gniomh."
+    ],
+    [
+      "Romanaich",
+      "Rom."
+    ],
+    [
+      "1 Corintianach",
+      "1 Cor."
+    ],
+    [
+      "2 Corintianach",
+      "2 Cor."
+    ],
+    [
+      "Galàtianach",
+      "Gal."
+    ],
+    [
+      "Ephèsianach",
+      "Eph"
+    ],
+    [
+      "Philipianach",
+      "Philip."
+    ],
+    [
+      "Colosianach",
+      "Col"
+    ],
+    [
+      "1 Tesalònianaich",
+      "1 Tes"
+    ],
+    [
+      "2 Tesalònianaich",
+      "2 Tes"
+    ],
+    [
+      "1 Timòteus",
+      "1 Tim."
+    ],
+    [
+      "2 Timòteus",
+      "2 Tim."
+    ],
+    [
+      "Tìtus",
+      "Titus"
+    ],
+    [
+      "Philemoin",
+      "Philem"
+    ],
+    [
+      "Eabhraidhich",
+      "Eabh."
+    ],
+    [
+      "Seumas",
+      "Seum."
+    ],
+    [
+      "1 Peadar",
+      "1 Pead."
+    ],
+    [
+      "2 Peadar",
+      "2 Pead."
+    ],
+    [
+      "1 Eòin",
+      "1 Eòin"
+    ],
+    [
+      "2 Eòin",
+      "2 Eòin"
+    ],
+    [
+      "3 Eòin",
+      "3 Eòin"
+    ],
+    [
+      "Iùdas",
+      "Iuda"
+    ],
+    [
+      "Taisbeanadh",
+      "Taisb."
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Caibideil {1} à {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Caibideil {3}/{4} ({5} {6})",
+    "verse_word": "r.",
+    "status_hints": "←/→ caib.  ⇧←/→ leab.  ^⇧B/^⇧C  ^⇧F lorg  +/- cruth-clò  q fàg ",
+    "book_picker_hdr_tpl": " Leabhraichean a' Bhìobaill (↑/↓, Enter, Esc) — toraidhean: {0}",
+    "book_row_tpl": " {0}. {1} ({2} caib.)",
+    "search_hdr_tpl": " lorg: \"{0}\" — toraidhean: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (pàirteach)",
+    "search_no_results": "  Cha deach toradh a lorg.",
+    "prompt_chapter_tpl": " Àireamh caibideil ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Àireamh leabhair no ainm (1..{0}): ",
+    "prompt_search": " Lorg teacsa slàn (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Caibideil: 1..{0}",
+    "err_book_range_tpl": "leabhar: 1..{0}",
+    "err_book_not_found": "Cha deach toradh a lorg. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-gd --search \"Oir is\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "lorg: \"{0}\" — toraidhean: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (pàirteach)",
+    "help_text": "BibleFullSearch — Am Bìoball (Gàidhlig — Am Bìoball Gàidhlig)\n\n  bible_search-gd                     TUI\n  bible_search-gd --search \"...\"      lorg\n  bible_search-gd --state <file>      state\n  bible_search-gd --lang-info         info\n  bible_search-gd --help              help\n",
+    "sample_search_query": "Oir is",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Agus thubhairt\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Am Bìoball (Gàidhlig — Am Bìoball Gàidhlig)",
+    "intro": "**C++20** TUI Am Bìoball (`gd` — **Gàidhlig**, Am Bìoball Gàidhlig) — lorg.",
+    "embedded_desc": "**{books} leabhar, {chapters} caibideil, {verses} rann** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/gd`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Feartan",
+    "features": [
+      "**Am Bìoball**: {books} leabhar, {chapters} caibideil, {verses} rann (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**lorg (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_gd.conf**."
+    ],
+    "sec_hotkeys": "Ath-ghoiridean meur-chlàir",
+    "tbl_key": "Iuchair",
+    "tbl_action": "Gnìomh",
+    "tbl_alt": "Roghainn eile",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Caibideil +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "leabhar +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Àireamh caibideil",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Àireamh leabhair no ainm",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Lorg teacsa slàn",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "cruth-clò",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "lorg",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "fàg",
+        "—"
+      ]
+    ],
+    "zoom_note": "**cruth-clò**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Stàlaich dreach deiseil",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Tog bhon chòd thùsail",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Lorg CLI",
+    "sec_test": "Ruith deuchainnean",
+    "sec_langs": "Cànanan eile (110 cànan)",
+    "langs_desc": "`lang/gd` (Gàidhlig) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

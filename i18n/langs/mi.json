@@ -1,0 +1,384 @@
+{
+  "code": "mi",
+  "native_name": "Te Reo Māori",
+  "english_name": "Māori",
+  "translation_name": "Te Paipera Tapu",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-mi-v1.0.0",
+  "branch": "lang/mi",
+  "books": [
+    [
+      "Kenehi",
+      "Kene"
+    ],
+    [
+      "Ekoruhe",
+      "Ekor"
+    ],
+    [
+      "Rewitikuha",
+      "Rewi"
+    ],
+    [
+      "Tauanga",
+      "Taua"
+    ],
+    [
+      "Tiuteronomi",
+      "Tiut"
+    ],
+    [
+      "Hohua",
+      "Hohu"
+    ],
+    [
+      "Kaiwhakariterite",
+      "Kwhk"
+    ],
+    [
+      "Rutu",
+      "Rutu"
+    ],
+    [
+      "1 Hamuera",
+      "1Ham"
+    ],
+    [
+      "2 Hamuera",
+      "2Ham"
+    ],
+    [
+      "1 Kingi",
+      "1Kng"
+    ],
+    [
+      "2 Kingi",
+      "2Kng"
+    ],
+    [
+      "1 Whakapapa",
+      "1Wkp"
+    ],
+    [
+      "2 Whakapapa",
+      "2Wkp"
+    ],
+    [
+      "Etera",
+      "Eter"
+    ],
+    [
+      "Nehemia",
+      "Nehe"
+    ],
+    [
+      "Ehetere",
+      "Ehet"
+    ],
+    [
+      "Hopa",
+      "Hopa"
+    ],
+    [
+      "Waiata",
+      "Waia"
+    ],
+    [
+      "Whakatauki",
+      "Wtki"
+    ],
+    [
+      "Kaikauwhau",
+      "Kkwh"
+    ],
+    [
+      "Waiata a Horomona",
+      "Waih"
+    ],
+    [
+      "Ihaia",
+      "Ihai"
+    ],
+    [
+      "Heremaia",
+      "Here"
+    ],
+    [
+      "Ngā Tangi",
+      "Tang"
+    ],
+    [
+      "Ehekiera",
+      "Ehek"
+    ],
+    [
+      "Raniera",
+      "Rani"
+    ],
+    [
+      "Hohea",
+      "Hohe"
+    ],
+    [
+      "Hoera",
+      "Hoer"
+    ],
+    [
+      "Amoho",
+      "Amoh"
+    ],
+    [
+      "Oparia",
+      "Opar"
+    ],
+    [
+      "Hona",
+      "Hona"
+    ],
+    [
+      "Mika",
+      "Mika"
+    ],
+    [
+      "Nahumu",
+      "Nahu"
+    ],
+    [
+      "Hapakuku",
+      "Hapa"
+    ],
+    [
+      "Tepania",
+      "Tepa"
+    ],
+    [
+      "Hakai",
+      "Haka"
+    ],
+    [
+      "Hakaraia",
+      "Hakr"
+    ],
+    [
+      "Maraki",
+      "Mara"
+    ],
+    [
+      "Matiu",
+      "Mati"
+    ],
+    [
+      "Maka",
+      "Maka"
+    ],
+    [
+      "Ruka",
+      "Ruka"
+    ],
+    [
+      "Hoani",
+      "Hoan"
+    ],
+    [
+      "Mahi",
+      "Mahi"
+    ],
+    [
+      "Roma",
+      "Roma"
+    ],
+    [
+      "1 Koriniti",
+      "1Kor"
+    ],
+    [
+      "2 Koriniti",
+      "2Kor"
+    ],
+    [
+      "Karatia",
+      "Kara"
+    ],
+    [
+      "Epeha",
+      "Epeh"
+    ],
+    [
+      "Piripai",
+      "Pirp"
+    ],
+    [
+      "Korohe",
+      "Koro"
+    ],
+    [
+      "1 Teharonika",
+      "1Teh"
+    ],
+    [
+      "2 Teharonika",
+      "2Teh"
+    ],
+    [
+      "1 Timoti",
+      "1Tim"
+    ],
+    [
+      "2 Timoti",
+      "2Tim"
+    ],
+    [
+      "Taituha",
+      "Tait"
+    ],
+    [
+      "Pirimona",
+      "Prmn"
+    ],
+    [
+      "Hiperu",
+      "Hepe"
+    ],
+    [
+      "Hemi",
+      "Hemi"
+    ],
+    [
+      "1 Pita",
+      "1Pit"
+    ],
+    [
+      "2 Pita",
+      "2Pit"
+    ],
+    [
+      "1 Hoani",
+      "1Hoa"
+    ],
+    [
+      "2 Hoani",
+      "2Hoa"
+    ],
+    [
+      "3 Hoani",
+      "3Hoa"
+    ],
+    [
+      "Hura",
+      "Hura"
+    ],
+    [
+      "Whakakitenga",
+      "Kite"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Upoko {1} o {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Upoko {3}/{4} ({5} {6})",
+    "verse_word": "rār.",
+    "status_hints": "←/→ up.  ⇧←/→ puk.  ^⇧B/^⇧C  ^⇧F rapu  +/- momotuhi  q puta ",
+    "book_picker_hdr_tpl": " Ngā Pukapuka o Te Paipera (↑/↓, Enter, Esc) — hua: {0}",
+    "book_row_tpl": " {0}. {1} ({2} up.)",
+    "search_hdr_tpl": " rapu: \"{0}\" — hua: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (wāhanga)",
+    "search_no_results": "  Kāore he hua i kitea.",
+    "prompt_chapter_tpl": " Tau upoko ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Tau pukapuka, ingoa rānei (1..{0}): ",
+    "prompt_search": " Rapu kupu katoa (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Upoko: 1..{0}",
+    "err_book_range_tpl": "pukapuka: 1..{0}",
+    "err_book_not_found": "Kāore he hua i kitea. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-mi --search \"Koia ano\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "rapu: \"{0}\" — hua: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (wāhanga)",
+    "help_text": "BibleFullSearch — Te Paipera Tapu (Te Reo Māori — Te Paipera Tapu)\n\n  bible_search-mi                     TUI\n  bible_search-mi --search \"...\"      rapu\n  bible_search-mi --state <file>      state\n  bible_search-mi --lang-info         info\n  bible_search-mi --help              help\n",
+    "sample_search_query": "Koia ano",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"A ka\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Te Paipera Tapu (Te Reo Māori — Te Paipera Tapu)",
+    "intro": "**C++20** TUI Te Paipera Tapu (`mi` — **Te Reo Māori**, Te Paipera Tapu) — rapu.",
+    "embedded_desc": "**{books} pukapuka, {chapters} upoko, {verses} rārangi** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/mi`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Ngā Āhuatanga",
+    "features": [
+      "**Te Paipera Tapu**: {books} pukapuka, {chapters} upoko, {verses} rārangi (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**rapu (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_mi.conf**."
+    ],
+    "sec_hotkeys": "Ngā Pokatata Papapātuhi",
+    "tbl_key": "Pātuhi",
+    "tbl_action": "Mahi",
+    "tbl_alt": "Kōwhiringa kē",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Upoko +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "pukapuka +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Tau upoko",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Tau pukapuka, ingoa rānei",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Rapu kupu katoa",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "momotuhi",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "rapu",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "puta",
+        "—"
+      ]
+    ],
+    "zoom_note": "**momotuhi**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Tāuta Putanga Kua Hangaia",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Hanga mai i te Waehere Pūtake",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Rapu CLI",
+    "sec_test": "Whakahaere Whakamātautau",
+    "sec_langs": "Ētahi atu reo (110 ngā reo)",
+    "langs_desc": "`lang/mi` (Te Reo Māori) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

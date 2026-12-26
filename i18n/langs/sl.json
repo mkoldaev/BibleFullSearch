@@ -1,0 +1,384 @@
+{
+  "code": "sl",
+  "native_name": "Slovenščina",
+  "english_name": "Slovenian",
+  "translation_name": "Slovenski standardni prevod",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-sl-v1.0.0",
+  "branch": "lang/sl",
+  "books": [
+    [
+      "1 Mojzes",
+      "1 Mz"
+    ],
+    [
+      "2 Mojzes",
+      "2 Mz"
+    ],
+    [
+      "3 Mojzes",
+      "3 Mz"
+    ],
+    [
+      "4 Mojzes",
+      "4 Mz"
+    ],
+    [
+      "5 Mojzes",
+      "5 Mz"
+    ],
+    [
+      "Jozue",
+      "Joz"
+    ],
+    [
+      "Sodniki",
+      "Sod"
+    ],
+    [
+      "Ruta",
+      "Rut"
+    ],
+    [
+      "1 Samuel",
+      "1 Sam"
+    ],
+    [
+      "2 Samuel",
+      "2 Sam"
+    ],
+    [
+      "1 Kralji",
+      "1 Kr"
+    ],
+    [
+      "2 Kralji",
+      "2 Kr"
+    ],
+    [
+      "1 Kroniška",
+      "1 Krn"
+    ],
+    [
+      "2 Kroniška",
+      "2 Krn"
+    ],
+    [
+      "Ezra",
+      "Ezr"
+    ],
+    [
+      "Nehemija",
+      "Neh"
+    ],
+    [
+      "Estera",
+      "Est"
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Psalmi",
+      "Ps"
+    ],
+    [
+      "Pregovori",
+      "Prg"
+    ],
+    [
+      "Pridigar",
+      "Prd"
+    ],
+    [
+      "Visoka pesem",
+      "Vp"
+    ],
+    [
+      "Izaija",
+      "Iz"
+    ],
+    [
+      "Jeremija",
+      "Jer"
+    ],
+    [
+      "Žalostinke",
+      "Žal"
+    ],
+    [
+      "Ezekiel",
+      "Ezk"
+    ],
+    [
+      "Daniel",
+      "Dan"
+    ],
+    [
+      "Ozej",
+      "Oz"
+    ],
+    [
+      "Joel",
+      "Jl"
+    ],
+    [
+      "Amos",
+      "Am"
+    ],
+    [
+      "Abdija",
+      "Abd"
+    ],
+    [
+      "Jona",
+      "Jon"
+    ],
+    [
+      "Mihej",
+      "Mih"
+    ],
+    [
+      "Nahum",
+      "Nah"
+    ],
+    [
+      "Habakuk",
+      "Hab"
+    ],
+    [
+      "Sofonija",
+      "Sof"
+    ],
+    [
+      "Agej",
+      "Ag"
+    ],
+    [
+      "Zaharija",
+      "Zah"
+    ],
+    [
+      "Malahija",
+      "Mal"
+    ],
+    [
+      "Matej",
+      "Mt"
+    ],
+    [
+      "Marko",
+      "Mr"
+    ],
+    [
+      "Luka",
+      "Lk"
+    ],
+    [
+      "Janez",
+      "Jn"
+    ],
+    [
+      "Apostolska dela",
+      "Apd"
+    ],
+    [
+      "Rimljanom",
+      "Rim"
+    ],
+    [
+      "1 Korinčanom",
+      "1 Kor"
+    ],
+    [
+      "2 Korinčanom",
+      "2 Kor"
+    ],
+    [
+      "Galačanom",
+      "Gal"
+    ],
+    [
+      "Efežanom",
+      "Ef"
+    ],
+    [
+      "Filipljanom",
+      "Flp"
+    ],
+    [
+      "Kološanom",
+      "Kol"
+    ],
+    [
+      "1 Tesaloničanom",
+      "1 Tes"
+    ],
+    [
+      "2 Tesaloničanom",
+      "2 Tes"
+    ],
+    [
+      "1 Timoteju",
+      "1 Tim"
+    ],
+    [
+      "2 Timoteju",
+      "2 Tim"
+    ],
+    [
+      "Titu",
+      "Tit"
+    ],
+    [
+      "Filemonu",
+      "Flm"
+    ],
+    [
+      "Hebrejcem",
+      "Heb"
+    ],
+    [
+      "Jakob",
+      "Jak"
+    ],
+    [
+      "1 Peter",
+      "1 Pt"
+    ],
+    [
+      "2 Peter",
+      "2 Pt"
+    ],
+    [
+      "1 Janez",
+      "1 Jn"
+    ],
+    [
+      "2 Janez",
+      "2 Jn"
+    ],
+    [
+      "3 Janez",
+      "3 Jn"
+    ],
+    [
+      "Juda",
+      "Jud"
+    ],
+    [
+      "Razodetje",
+      "Raz"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Poglavje {1} od {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Poglavje {3}/{4} ({5} {6})",
+    "verse_word": "v.",
+    "status_hints": "←/→ pogl.  ⇧←/→ knj.  ^⇧B/^⇧C  ^⇧F iskanje  +/- pisava  q izhod ",
+    "book_picker_hdr_tpl": " Knjige Svetega pisma (↑/↓, Enter, Esc) — zadetkov: {0}",
+    "book_row_tpl": " {0}. {1} ({2} pogl.)",
+    "search_hdr_tpl": " iskanje: \"{0}\" — zadetkov: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (delno)",
+    "search_no_results": "  Ni najdenih zadetkov.",
+    "prompt_chapter_tpl": " Številka poglavja ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Številka knjige ali ime (1..{0}): ",
+    "prompt_search": " Iskanje po celotnem besedilu (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Poglavje: 1..{0}",
+    "err_book_range_tpl": "knjig: 1..{0}",
+    "err_book_not_found": "Ni najdenih zadetkov. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-sl --search \"Kajti tako\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "iskanje: \"{0}\" — zadetkov: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (delno)",
+    "help_text": "BibleFullSearch — Sveto pismo (Slovenščina — Slovenski standardni prevod)\n\n  bible_search-sl                     TUI\n  bible_search-sl --search \"...\"      iskanje\n  bible_search-sl --state <file>      state\n  bible_search-sl --lang-info         info\n  bible_search-sl --help              help\n",
+    "sample_search_query": "Kajti tako",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"In reče\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Sveto pismo (Slovenščina — Slovenski standardni prevod)",
+    "intro": "**C++20** TUI Sveto pismo (`sl` — **Slovenščina**, Slovenski standardni prevod) — iskanje.",
+    "embedded_desc": "**{books} knjig, {chapters} poglavij, {verses} vrstic** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/sl`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Funkcije",
+    "features": [
+      "**Sveto pismo**: {books} knjig, {chapters} poglavij, {verses} vrstic (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**iskanje (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_sl.conf**."
+    ],
+    "sec_hotkeys": "Bližnjice na tipkovnici",
+    "tbl_key": "Tipka",
+    "tbl_action": "Dejanje",
+    "tbl_alt": "Alternativa",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Poglavje +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "knjig +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Številka poglavja",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Številka knjige ali ime",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Iskanje po celotnem besedilu",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "pisava",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "iskanje",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "izhod",
+        "—"
+      ]
+    ],
+    "zoom_note": "**pisava**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Namestitev pripravljene različice",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Gradnja iz izvorne kode",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Iskanje v CLI",
+    "sec_test": "Zagon testov",
+    "sec_langs": "Drugi jeziki (110 jezikov)",
+    "langs_desc": "`lang/sl` (Slovenščina) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

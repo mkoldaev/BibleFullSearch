@@ -1,0 +1,384 @@
+{
+  "code": "rw",
+  "native_name": "Ikinyarwanda",
+  "english_name": "Kinyarwanda",
+  "translation_name": "Bibiliya Yera (2001)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-rw-v1.0.0",
+  "branch": "lang/rw",
+  "books": [
+    [
+      "Intangiriro",
+      "Intang"
+    ],
+    [
+      "Ukuvanwa mu Misri",
+      "Kuv"
+    ],
+    [
+      "Abalevi",
+      "Lev"
+    ],
+    [
+      "Ibarura",
+      "Ibar"
+    ],
+    [
+      "Ivugururamategeko",
+      "Ivug"
+    ],
+    [
+      "Yozuwe",
+      "Yoz"
+    ],
+    [
+      "Abacamanza",
+      "Abac"
+    ],
+    [
+      "Ruti",
+      "Ruti"
+    ],
+    [
+      "1 Samweli",
+      "1 Sam"
+    ],
+    [
+      "2 Samweli",
+      "2 Sam"
+    ],
+    [
+      "1 Abami",
+      "1 Bami"
+    ],
+    [
+      "2 Abami",
+      "2 Bami"
+    ],
+    [
+      "1 Amateka",
+      "1 Amateka"
+    ],
+    [
+      "2 Amateka",
+      "2 Amateka"
+    ],
+    [
+      "Ezira",
+      "Ezira"
+    ],
+    [
+      "Nehemiya",
+      "Neh"
+    ],
+    [
+      "Esiteri",
+      "Est"
+    ],
+    [
+      "Yobu",
+      "Yobu"
+    ],
+    [
+      "Zaburi",
+      "Zab"
+    ],
+    [
+      "Imigani",
+      "Imig"
+    ],
+    [
+      "Umubwiriza",
+      "Mubw"
+    ],
+    [
+      "Indirimbo ihebuje",
+      "Ind"
+    ],
+    [
+      "Ezayi",
+      "Ezayi"
+    ],
+    [
+      "Yeremiya",
+      "Yer"
+    ],
+    [
+      "Amaganya",
+      "Amag"
+    ],
+    [
+      "Ezekiyeli",
+      "Ezek"
+    ],
+    [
+      "Daniyeli",
+      "Dan"
+    ],
+    [
+      "Hozeya",
+      "Hoz"
+    ],
+    [
+      "Yoweli",
+      "Yow"
+    ],
+    [
+      "Amosi",
+      "Amosi"
+    ],
+    [
+      "Obadiya",
+      "Obad"
+    ],
+    [
+      "Yonasi",
+      "Yonasi"
+    ],
+    [
+      "Mika",
+      "Mika"
+    ],
+    [
+      "Nahumu",
+      "Nah"
+    ],
+    [
+      "Habakuki",
+      "Hab"
+    ],
+    [
+      "Sofoniya",
+      "Sof"
+    ],
+    [
+      "Hagayi",
+      "Hag"
+    ],
+    [
+      "Zakariya",
+      "Zak"
+    ],
+    [
+      "Malaki",
+      "Mal"
+    ],
+    [
+      "Matayo",
+      "Mt"
+    ],
+    [
+      "Mariko",
+      "Mk"
+    ],
+    [
+      "Luka",
+      "Lk"
+    ],
+    [
+      "Yohani",
+      "Yh"
+    ],
+    [
+      "Ibyakozwe n'Intumwa",
+      "Intu"
+    ],
+    [
+      "AbanyaRoma",
+      "Rom"
+    ],
+    [
+      "1 Abanyakorinti",
+      "1 Kor"
+    ],
+    [
+      "2 Abanyakorinti",
+      "2 Kor"
+    ],
+    [
+      "Abanyagalati",
+      "Gal"
+    ],
+    [
+      "Abanyefezi",
+      "Ef"
+    ],
+    [
+      "AbanyaFilipi",
+      "Fil"
+    ],
+    [
+      "Abanyakolosi",
+      "Kol"
+    ],
+    [
+      "1 Abanyatesaloniki",
+      "1 Tes"
+    ],
+    [
+      "2 Abanyatesaloniki",
+      "2 Tes"
+    ],
+    [
+      "1 Timoteyo",
+      "1 Tim"
+    ],
+    [
+      "2 Timoteyo",
+      "2 Tim"
+    ],
+    [
+      "Tito",
+      "Tito"
+    ],
+    [
+      "Filemoni",
+      "Filem"
+    ],
+    [
+      "Abeheburayi",
+      "Heb"
+    ],
+    [
+      "Yakobo",
+      "Yak"
+    ],
+    [
+      "1 Petero",
+      "1 Pet"
+    ],
+    [
+      "2 Petero",
+      "2 Pet"
+    ],
+    [
+      "1 Yohani",
+      "1 Yh"
+    ],
+    [
+      "2 Yohani",
+      "2 Yh"
+    ],
+    [
+      "3 Yohani",
+      "3 Yh"
+    ],
+    [
+      "Yuda",
+      "Yuda"
+    ],
+    [
+      "Ibyahishuwe",
+      "Ibyah"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Igice {1} muri {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Igice {3}/{4} ({5} {6})",
+    "verse_word": "um.",
+    "status_hints": "←/→ ig.  ⇧←/→ ig.  ^⇧B/^⇧C  ^⇧F shakisha  +/- inyuguti  q sohoka ",
+    "book_picker_hdr_tpl": " Ibitabo bya Bibiliya (↑/↓, Enter, Esc) — ibisubizo: {0}",
+    "book_row_tpl": " {0}. {1} ({2} ig.)",
+    "search_hdr_tpl": " shakisha: \"{0}\" — ibisubizo: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (igice)",
+    "search_no_results": "  Nta bisubizo byabonetse.",
+    "prompt_chapter_tpl": " Nimero y'igice ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Nimero y'igitabo cyangwa izina (1..{0}): ",
+    "prompt_search": " Gushakisha mu nyandiko yose (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Igice: 1..{0}",
+    "err_book_range_tpl": "ibitabo: 1..{0}",
+    "err_book_not_found": "Nta bisubizo byabonetse. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-rw --search \"Kuko Imana\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "shakisha: \"{0}\" — ibisubizo: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (igice)",
+    "help_text": "BibleFullSearch — Bibiliya Yera (Ikinyarwanda — Bibiliya Yera (2001))\n\n  bible_search-rw                     TUI\n  bible_search-rw --search \"...\"      shakisha\n  bible_search-rw --state <file>      state\n  bible_search-rw --lang-info         info\n  bible_search-rw --help              help\n",
+    "sample_search_query": "Kuko Imana",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Imana iravuga\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Bibiliya Yera (Ikinyarwanda — Bibiliya Yera (2001))",
+    "intro": "**C++20** TUI Bibiliya Yera (`rw` — **Ikinyarwanda**, Bibiliya Yera (2001)) — shakisha.",
+    "embedded_desc": "**{books} ibitabo, {chapters} ibice, {verses} imirongo** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/rw`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Ibikubiyemo",
+    "features": [
+      "**Bibiliya Yera**: {books} ibitabo, {chapters} ibice, {verses} imirongo (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**shakisha (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_rw.conf**."
+    ],
+    "sec_hotkeys": "Inzira ngufi za mwandikisho",
+    "tbl_key": "Urufunguzo",
+    "tbl_action": "Igikorwa",
+    "tbl_alt": "Ubundi buryo",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Igice +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "ibitabo +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Nimero y'igice",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Nimero y'igitabo cyangwa izina",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Gushakisha mu nyandiko yose",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "inyuguti",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "shakisha",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "sohoka",
+        "—"
+      ]
+    ],
+    "zoom_note": "**inyuguti**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Shyiramo porogaramu yiteguye",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Kubaka uvuye kuri kode",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Gushakisha na CLI",
+    "sec_test": "Gukora isuzuma",
+    "sec_langs": "Izindi ndimi (indimi 110)",
+    "langs_desc": "`lang/rw` (Ikinyarwanda) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

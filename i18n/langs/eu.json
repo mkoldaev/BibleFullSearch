@@ -1,0 +1,384 @@
+{
+  "code": "eu",
+  "native_name": "Euskara",
+  "english_name": "Basque",
+  "translation_name": "Elizen Arteko Biblia (2008)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-eu-v1.0.0",
+  "branch": "lang/eu",
+  "books": [
+    [
+      "Hasiera",
+      "Jenesa"
+    ],
+    [
+      "Irteera",
+      "Ecsodoa"
+    ],
+    [
+      "Lebitarrena",
+      "Lebiticoa"
+    ],
+    [
+      "Zenbakiak",
+      "Nombreac"
+    ],
+    [
+      "Deuteronomioa",
+      "Duteronoma"
+    ],
+    [
+      "Josue",
+      "Josue"
+    ],
+    [
+      "Epaileak",
+      "Juieac"
+    ],
+    [
+      "Rut",
+      "Erruth"
+    ],
+    [
+      "1 Samuel",
+      "1 Erregueac"
+    ],
+    [
+      "2 Samuel",
+      "2 Erregueac"
+    ],
+    [
+      "1 Erregeak",
+      "1 Erregueac"
+    ],
+    [
+      "2 Erregeak",
+      "2 Erregueac"
+    ],
+    [
+      "1 Kronikak",
+      "1 Paralipomenac"
+    ],
+    [
+      "2 Kronikak",
+      "2 Paralipomenac"
+    ],
+    [
+      "Esdras",
+      "Esdras"
+    ],
+    [
+      "Nehemias",
+      "Nehemias"
+    ],
+    [
+      "Ester",
+      "Esther"
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Salmoak",
+      "Psalmoac"
+    ],
+    [
+      "Esaera Zaharrak",
+      "Erran-çaharrac"
+    ],
+    [
+      "Kohelet",
+      "Eclesiastesa"
+    ],
+    [
+      "Kantarik Ederrena",
+      "Salomonen Cantiquetaco Cantica"
+    ],
+    [
+      "Isaias",
+      "Isaiasen Profecia"
+    ],
+    [
+      "Jeremias",
+      "Jeremiasen Profecia"
+    ],
+    [
+      "Negar Kantak",
+      "Jeremias Profetaren Deithoreac"
+    ],
+    [
+      "Ezekiel",
+      "Ecequielen Profecia"
+    ],
+    [
+      "Daniel",
+      "Danielen Profecia"
+    ],
+    [
+      "Oseas",
+      "Oseeren Profecia"
+    ],
+    [
+      "Joel",
+      "Joelen Profecia"
+    ],
+    [
+      "Amos",
+      "Amosen Profecia"
+    ],
+    [
+      "Abdias",
+      "Abdiasen Profecia"
+    ],
+    [
+      "Jonas",
+      "Jonasen Profecia"
+    ],
+    [
+      "Mikeas",
+      "Miqueasen Profecia"
+    ],
+    [
+      "Nahum",
+      "Nahumen Profecia"
+    ],
+    [
+      "Habakuk",
+      "Habacuquen Profecia"
+    ],
+    [
+      "Sofonias",
+      "Sophoniasen Profecia"
+    ],
+    [
+      "Ageo",
+      "Agjeoren Profecia"
+    ],
+    [
+      "Zakarias",
+      "Çacariasen Profecia"
+    ],
+    [
+      "Malakias",
+      "Malaquiasen Profecia"
+    ],
+    [
+      "Mateo",
+      "Mateo"
+    ],
+    [
+      "Markos",
+      "Markos"
+    ],
+    [
+      "Lukas",
+      "Lukas"
+    ],
+    [
+      "Joan",
+      "Joan"
+    ],
+    [
+      "Eginak",
+      "Eginak"
+    ],
+    [
+      "Erromatarrei",
+      "Erromatarrei"
+    ],
+    [
+      "1 Korintoarrei",
+      "1 Korintoarrei"
+    ],
+    [
+      "2 Korintoarrei",
+      "2 Korintoarrei"
+    ],
+    [
+      "Galaziarrei",
+      "Galaziarrei"
+    ],
+    [
+      "Efesoarrei",
+      "Efesoarrei"
+    ],
+    [
+      "Filipoarrei",
+      "Filipoarrei"
+    ],
+    [
+      "Kolosarrei",
+      "Kolosarrei"
+    ],
+    [
+      "1 Tesalonikarrei",
+      "1 Tesalonikarrei"
+    ],
+    [
+      "2 Tesalonikarrei",
+      "2 Tesalonikarrei"
+    ],
+    [
+      "1 Timoteori",
+      "1 Timoteori"
+    ],
+    [
+      "2 Timoteori",
+      "2 Timoteori"
+    ],
+    [
+      "Titori",
+      "Titori"
+    ],
+    [
+      "Filemoni",
+      "Filemoni"
+    ],
+    [
+      "Hebrearrei",
+      "Hebrearrei"
+    ],
+    [
+      "Santiago",
+      "Santiago"
+    ],
+    [
+      "1 Pedro",
+      "1 Pedro"
+    ],
+    [
+      "2 Pedro",
+      "2 Pedro"
+    ],
+    [
+      "1 Joan",
+      "1 Joan"
+    ],
+    [
+      "2 Joan",
+      "2 Joan"
+    ],
+    [
+      "3 Joan",
+      "3 Joan"
+    ],
+    [
+      "Judas",
+      "Judas"
+    ],
+    [
+      "Apokalipsia",
+      "Apokalipsia"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Kapitulua {1} / {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Kapitulua {3}/{4} ({5} {6})",
+    "verse_word": "b.",
+    "status_hints": "←/→ kap.  ⇧←/→ lib.  ^⇧B/^⇧C  ^⇧F bilatu  +/- letra  q irten ",
+    "book_picker_hdr_tpl": " Bibliako liburuak (↑/↓, Enter, Esc) — emaitzak: {0}",
+    "book_row_tpl": " {0}. {1} ({2} kap.)",
+    "search_hdr_tpl": " bilatu: \"{0}\" — emaitzak: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (partziala)",
+    "search_no_results": "  Ez da emaitzarik aurkitu.",
+    "prompt_chapter_tpl": " Kapitulu zenbakia ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Liburu zenbakia edo izena (1..{0}): ",
+    "prompt_search": " Testu osoko bilaketa (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Kapitulua: 1..{0}",
+    "err_book_range_tpl": "liburu: 1..{0}",
+    "err_book_not_found": "Ez da emaitzarik aurkitu. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-eu --search \"Izan ere\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "bilatu: \"{0}\" — emaitzak: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (partziala)",
+    "help_text": "BibleFullSearch — Biblia (Euskara — Elizen Arteko Biblia (2008))\n\n  bible_search-eu                     TUI\n  bible_search-eu --search \"...\"      bilatu\n  bible_search-eu --state <file>      state\n  bible_search-eu --lang-info         info\n  bible_search-eu --help              help\n",
+    "sample_search_query": "Izan ere",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Eta Jainkoak\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Biblia (Euskara — Elizen Arteko Biblia (2008))",
+    "intro": "**C++20** TUI Biblia (`eu` — **Euskara**, Elizen Arteko Biblia (2008)) — bilatu.",
+    "embedded_desc": "**{books} liburu, {chapters} kapitulu, {verses} bertset** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/eu`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Ezaugarriak",
+    "features": [
+      "**Biblia**: {books} liburu, {chapters} kapitulu, {verses} bertset (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**bilatu (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_eu.conf**."
+    ],
+    "sec_hotkeys": "Teklatuko lasterbideak",
+    "tbl_key": "Tekla",
+    "tbl_action": "Ekintza",
+    "tbl_alt": "Alternatiba",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Kapitulua +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "liburu +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Kapitulu zenbakia",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Liburu zenbakia edo izena",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Testu osoko bilaketa",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "letra",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "bilatu",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "irten",
+        "—"
+      ]
+    ],
+    "zoom_note": "**letra**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Instalatu bertsio prestua",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Iturburu-kodetik eraiki",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "CLI bilaketa",
+    "sec_test": "Probak exekutatu",
+    "sec_langs": "Beste hizkuntzak (110 hizkuntza)",
+    "langs_desc": "`lang/eu` (Euskara) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

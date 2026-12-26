@@ -1,0 +1,384 @@
+{
+  "code": "ht",
+  "native_name": "Kreyòl",
+  "english_name": "Haitian Creole",
+  "translation_name": "Bib La (BSA)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-ht-v1.0.0",
+  "branch": "lang/ht",
+  "books": [
+    [
+      "Jenèz",
+      "Jen"
+    ],
+    [
+      "Egzòd",
+      "Egz"
+    ],
+    [
+      "Levitik",
+      "Lev"
+    ],
+    [
+      "Resansman",
+      "Res"
+    ],
+    [
+      "Deteronòm",
+      "Det"
+    ],
+    [
+      "Jozye",
+      "Joz"
+    ],
+    [
+      "Jij",
+      "Jij"
+    ],
+    [
+      "Rit",
+      "Rit"
+    ],
+    [
+      "1 Samyèl",
+      "1 Sam"
+    ],
+    [
+      "2 Samyèl",
+      "2 Sam"
+    ],
+    [
+      "1 Wa",
+      "1 Wa"
+    ],
+    [
+      "2 Wa",
+      "2 Wa"
+    ],
+    [
+      "1 Istwa",
+      "1 Ist"
+    ],
+    [
+      "2 Istwa",
+      "2 Ist"
+    ],
+    [
+      "Esdras",
+      "Esd"
+    ],
+    [
+      "Neemi",
+      "Ne"
+    ],
+    [
+      "Estè",
+      "Est"
+    ],
+    [
+      "Jòb",
+      "Jòb"
+    ],
+    [
+      "Sòm",
+      "Sòm"
+    ],
+    [
+      "Pwovèb",
+      "Pw"
+    ],
+    [
+      "Eklezyas",
+      "Ekl"
+    ],
+    [
+      "Chante Salomon",
+      "Chante"
+    ],
+    [
+      "Ezayi",
+      "Ez"
+    ],
+    [
+      "Jeremi",
+      "Jer"
+    ],
+    [
+      "Plenn",
+      "Pl"
+    ],
+    [
+      "Ezekyèl",
+      "Eze"
+    ],
+    [
+      "Danyèl",
+      "Dan"
+    ],
+    [
+      "Oze",
+      "Oze"
+    ],
+    [
+      "Jowèl",
+      "Jowèl"
+    ],
+    [
+      "Amòs",
+      "Amòs"
+    ],
+    [
+      "Abdias",
+      "Abd"
+    ],
+    [
+      "Jonas",
+      "Jonas"
+    ],
+    [
+      "Miche",
+      "Miche"
+    ],
+    [
+      "Nawoun",
+      "Naw"
+    ],
+    [
+      "Abakouk",
+      "Abak"
+    ],
+    [
+      "Sofoni",
+      "Sof"
+    ],
+    [
+      "Aje",
+      "Aje"
+    ],
+    [
+      "Zakari",
+      "Zak"
+    ],
+    [
+      "Malachi",
+      "Mal"
+    ],
+    [
+      "Matye",
+      "Mat"
+    ],
+    [
+      "Mak",
+      "Mk"
+    ],
+    [
+      "Lik",
+      "Lk"
+    ],
+    [
+      "Jan",
+      "Jn"
+    ],
+    [
+      "Travay",
+      "Tr"
+    ],
+    [
+      "Ròm",
+      "Ròm"
+    ],
+    [
+      "1 Korint",
+      "1 Kor"
+    ],
+    [
+      "2 Korint",
+      "2 Kor"
+    ],
+    [
+      "Galasi",
+      "Gal"
+    ],
+    [
+      "Efèz",
+      "Ef"
+    ],
+    [
+      "Filip",
+      "Fil"
+    ],
+    [
+      "Kolòs",
+      "Kol"
+    ],
+    [
+      "1 Tesalonik",
+      "1 Tes"
+    ],
+    [
+      "2 Tesalonik",
+      "2 Tes"
+    ],
+    [
+      "1 Timote",
+      "1 Tim"
+    ],
+    [
+      "2 Timote",
+      "2 Tim"
+    ],
+    [
+      "Tit",
+      "Tit"
+    ],
+    [
+      "Filemon",
+      "Filem"
+    ],
+    [
+      "Ebre",
+      "Eb"
+    ],
+    [
+      "Jak",
+      "Jak"
+    ],
+    [
+      "1 Piè",
+      "1 Piè"
+    ],
+    [
+      "2 Piè",
+      "2 Piè"
+    ],
+    [
+      "1 Jan",
+      "1 Jn"
+    ],
+    [
+      "2 Jan",
+      "2 Jn"
+    ],
+    [
+      "3 Jan",
+      "3 Jn"
+    ],
+    [
+      "Jid",
+      "Jid"
+    ],
+    [
+      "Revelasyon",
+      "Rev"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Chapit {1} sou {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Chapit {3}/{4} ({5} {6})",
+    "verse_word": "v.",
+    "status_hints": "←/→ chap.  ⇧←/→ liv  ^⇧B/^⇧C  ^⇧F chèche  +/- lèt  q soti ",
+    "book_picker_hdr_tpl": " Liv nan Bib la (↑/↓, Enter, Esc) — rezilta: {0}",
+    "book_row_tpl": " {0}. {1} ({2} chap.)",
+    "search_hdr_tpl": " chèche: \"{0}\" — rezilta: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (pasyèl)",
+    "search_no_results": "  Pa gen okenn rezilta.",
+    "prompt_chapter_tpl": " Nimewo chapit ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Nimewo liv oswa non (1..{0}): ",
+    "prompt_search": " Rechèch nan tout tèks la (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Chapit: 1..{0}",
+    "err_book_range_tpl": "liv: 1..{0}",
+    "err_book_not_found": "Pa gen okenn rezilta. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-ht --search \"Paske Bondye\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "chèche: \"{0}\" — rezilta: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (pasyèl)",
+    "help_text": "BibleFullSearch — Bib la (Kreyòl — Bib La (BSA))\n\n  bible_search-ht                     TUI\n  bible_search-ht --search \"...\"      chèche\n  bible_search-ht --state <file>      state\n  bible_search-ht --lang-info         info\n  bible_search-ht --help              help\n",
+    "sample_search_query": "Paske Bondye",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Alò Bondye\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Bib la (Kreyòl — Bib La (BSA))",
+    "intro": "**C++20** TUI Bib la (`ht` — **Kreyòl**, Bib La (BSA)) — chèche.",
+    "embedded_desc": "**{books} liv, {chapters} chapit, {verses} vèsè** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/ht`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Karakteristik",
+    "features": [
+      "**Bib la**: {books} liv, {chapters} chapit, {verses} vèsè (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**chèche (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_ht.conf**."
+    ],
+    "sec_hotkeys": "Rakousi klavye",
+    "tbl_key": "Touche",
+    "tbl_action": "Aksyon",
+    "tbl_alt": "Altènatif",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Chapit +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "liv +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Nimewo chapit",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Nimewo liv oswa non",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Rechèch nan tout tèks la",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "lèt",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "chèche",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "soti",
+        "—"
+      ]
+    ],
+    "zoom_note": "**lèt**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Enstale vèsyon pare",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Konpile soti nan kòd sous",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Rechèch CLI",
+    "sec_test": "Fè tès yo",
+    "sec_langs": "Lòt lang yo (110 lang)",
+    "langs_desc": "`lang/ht` (Kreyòl) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

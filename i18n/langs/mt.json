@@ -1,0 +1,384 @@
+{
+  "code": "mt",
+  "native_name": "Malti",
+  "english_name": "Maltese",
+  "translation_name": "Il-Bibbja (GBM)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-mt-v1.0.0",
+  "branch": "lang/mt",
+  "books": [
+    [
+      "Ġenesi",
+      "Ġen"
+    ],
+    [
+      "Eżodu",
+      "Eż"
+    ],
+    [
+      "Levitiku",
+      "Lev"
+    ],
+    [
+      "Numri",
+      "Num"
+    ],
+    [
+      "Dewteronomju",
+      "Dt"
+    ],
+    [
+      "Ġożwè",
+      "Ġoż"
+    ],
+    [
+      "Mħallfin",
+      "Mħ"
+    ],
+    [
+      "Rut",
+      "Rt"
+    ],
+    [
+      "1 Samwel",
+      "1 Sam"
+    ],
+    [
+      "2 Samwel",
+      "2 Sam"
+    ],
+    [
+      "1 Slaten",
+      "1 Slat"
+    ],
+    [
+      "2 Slaten",
+      "2 Slat"
+    ],
+    [
+      "1 Kronaki",
+      "1 Kron"
+    ],
+    [
+      "2 Kronaki",
+      "2 Kron"
+    ],
+    [
+      "Esdra",
+      "Esd"
+    ],
+    [
+      "Neħemija",
+      "Neħ"
+    ],
+    [
+      "Ester",
+      "Ester"
+    ],
+    [
+      "Ġob",
+      "Ġob"
+    ],
+    [
+      "Salmi",
+      "S"
+    ],
+    [
+      "Proverbji",
+      "Prov"
+    ],
+    [
+      "Koħèlet",
+      "Koħ"
+    ],
+    [
+      "L-għanja Tal-għanjiet",
+      "Għan"
+    ],
+    [
+      "Isaija",
+      "Is"
+    ],
+    [
+      "Ġeremija",
+      "Ġer"
+    ],
+    [
+      "Lamentazzjonijiet",
+      "Lam"
+    ],
+    [
+      "Eżekjel",
+      "Eżek"
+    ],
+    [
+      "Danjel",
+      "Danjel"
+    ],
+    [
+      "Hosegħa",
+      "Hos"
+    ],
+    [
+      "Ġoel",
+      "Ġoel"
+    ],
+    [
+      "Għamos",
+      "Għam"
+    ],
+    [
+      "Għabdija",
+      "Għabd"
+    ],
+    [
+      "Ġona",
+      "Ġona"
+    ],
+    [
+      "Mikea",
+      "MiK"
+    ],
+    [
+      "Naħum",
+      "Naħ"
+    ],
+    [
+      "Ħabakkuk",
+      "Ħab"
+    ],
+    [
+      "Sofonija",
+      "Sof"
+    ],
+    [
+      "Ħaggaj",
+      "Ħag"
+    ],
+    [
+      "Żakkarija",
+      "Żak"
+    ],
+    [
+      "Malakija",
+      "Mal"
+    ],
+    [
+      "Mattew",
+      "Mt"
+    ],
+    [
+      "Mark",
+      "Mk"
+    ],
+    [
+      "Luqa",
+      "Lq"
+    ],
+    [
+      "Ġwanni",
+      "Ġw"
+    ],
+    [
+      "Atti Tal-appostli",
+      "Atti"
+    ],
+    [
+      "Rumani",
+      "Rum"
+    ],
+    [
+      "1 Korintin",
+      "1 Kor"
+    ],
+    [
+      "2 Korintin",
+      "2 Kor"
+    ],
+    [
+      "Galatin",
+      "Gal"
+    ],
+    [
+      "Efesin",
+      "Ef"
+    ],
+    [
+      "Filippin",
+      "Fil"
+    ],
+    [
+      "Kolossin",
+      "Kol"
+    ],
+    [
+      "1 Tessalonikin",
+      "1 Tess"
+    ],
+    [
+      "2 Tessalonikin",
+      "2 Tess"
+    ],
+    [
+      "1 Timotju",
+      "1 Tim"
+    ],
+    [
+      "2 Timotju",
+      "2 Tim"
+    ],
+    [
+      "Titu",
+      "Tit"
+    ],
+    [
+      "Filemon",
+      "Film"
+    ],
+    [
+      "Lhud",
+      "Lhud"
+    ],
+    [
+      "Ġakbu",
+      "Ġak"
+    ],
+    [
+      "1 Pietru",
+      "1 Pt"
+    ],
+    [
+      "2 Pietru",
+      "2 Pt"
+    ],
+    [
+      "1 Ġwanni",
+      "1 Ġw"
+    ],
+    [
+      "2 Ġwanni",
+      "2 Ġw"
+    ],
+    [
+      "3 Ġwanni",
+      "3 Ġw"
+    ],
+    [
+      "Ġuda",
+      "Ġuda"
+    ],
+    [
+      "Apokalissi",
+      "Apk"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Kapitlu {1} minn {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Kapitlu {3}/{4} ({5} {6})",
+    "verse_word": "v.",
+    "status_hints": "←/→ kap.  ⇧←/→ kt.  ^⇧B/^⇧C  ^⇧F fittex  +/- tipa  q oħroġ ",
+    "book_picker_hdr_tpl": " Kotba tal-Bibbja (↑/↓, Enter, Esc) — riżultati: {0}",
+    "book_row_tpl": " {0}. {1} ({2} kap.)",
+    "search_hdr_tpl": " fittex: \"{0}\" — riżultati: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (parzjali)",
+    "search_no_results": "  Ma nstabu l-ebda riżultati.",
+    "prompt_chapter_tpl": " Numru tal-kapitlu ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Numru tal-ktieb jew isem (1..{0}): ",
+    "prompt_search": " Tiftix fit-test sħiħ (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Kapitlu: 1..{0}",
+    "err_book_range_tpl": "kotba: 1..{0}",
+    "err_book_not_found": "Ma nstabu l-ebda riżultati. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-mt --search \"Għax Alla\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "fittex: \"{0}\" — riżultati: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (parzjali)",
+    "help_text": "BibleFullSearch — Il-Bibbja (Malti — Il-Bibbja (GBM))\n\n  bible_search-mt                     TUI\n  bible_search-mt --search \"...\"      fittex\n  bible_search-mt --state <file>      state\n  bible_search-mt --lang-info         info\n  bible_search-mt --help              help\n",
+    "sample_search_query": "Għax Alla",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"U qal\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Il-Bibbja (Malti — Il-Bibbja (GBM))",
+    "intro": "**C++20** TUI Il-Bibbja (`mt` — **Malti**, Il-Bibbja (GBM)) — fittex.",
+    "embedded_desc": "**{books} kotba, {chapters} kapitli, {verses} versi** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/mt`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Karatteristiċi",
+    "features": [
+      "**Il-Bibbja**: {books} kotba, {chapters} kapitli, {verses} versi (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**fittex (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_mt.conf**."
+    ],
+    "sec_hotkeys": "Shortcuts tat-tastiera",
+    "tbl_key": "Tast",
+    "tbl_action": "Azzjoni",
+    "tbl_alt": "Alternattiva",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Kapitlu +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "kotba +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Numru tal-kapitlu",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Numru tal-ktieb jew isem",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Tiftix fit-test sħiħ",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "tipa",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "fittex",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "oħroġ",
+        "—"
+      ]
+    ],
+    "zoom_note": "**tipa**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Installa verżjoni lesta",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Ibni mill-kodiċi sors",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Tiftix CLI",
+    "sec_test": "Ħaddem it-testijiet",
+    "sec_langs": "Lingwi oħra (110 lingwa)",
+    "langs_desc": "`lang/mt` (Malti) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

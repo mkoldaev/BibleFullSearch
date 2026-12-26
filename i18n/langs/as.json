@@ -1,0 +1,384 @@
+{
+  "code": "as",
+  "native_name": "অসমীয়া",
+  "english_name": "Assamese",
+  "translation_name": "অসমীয়া বাইবেল (OV BSI)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-as-v1.0.0",
+  "branch": "lang/as",
+  "books": [
+    [
+      "আদি",
+      "আদি"
+    ],
+    [
+      "যাত্ৰা",
+      "যাত্ৰা"
+    ],
+    [
+      "লেবীয়া",
+      "লেবী"
+    ],
+    [
+      "গননা",
+      "গন"
+    ],
+    [
+      "দ্বি.বি.",
+      "দ্বি.বি."
+    ],
+    [
+      "যিহো",
+      "যিহো"
+    ],
+    [
+      "বিচাৰ",
+      "বিচাৰ"
+    ],
+    [
+      "ৰূথ",
+      "ৰূথ"
+    ],
+    [
+      "1 চমূ",
+      "1চমূ"
+    ],
+    [
+      "2 চমূ",
+      "2চমূ"
+    ],
+    [
+      "1 ৰাজা",
+      "1ৰাজা"
+    ],
+    [
+      "2 ৰাজা",
+      "2ৰাজা"
+    ],
+    [
+      "1 বংশা",
+      "1 বংশা"
+    ],
+    [
+      "2 বংশা",
+      "2বংশা"
+    ],
+    [
+      "ইজ্ৰা",
+      "ইজ্ৰা"
+    ],
+    [
+      "নহি",
+      "নহি"
+    ],
+    [
+      "ইষ্ট",
+      "ইষ্ট"
+    ],
+    [
+      "ইয়ো",
+      "ইয়ো"
+    ],
+    [
+      "গীত",
+      "গীত"
+    ],
+    [
+      "হিতো",
+      "হিতো"
+    ],
+    [
+      "উপ",
+      "উপ"
+    ],
+    [
+      "পৰম",
+      "পৰম"
+    ],
+    [
+      "যিচ",
+      "যিচ"
+    ],
+    [
+      "যিৰি",
+      "যিৰি"
+    ],
+    [
+      "বিলা",
+      "বিলা"
+    ],
+    [
+      "যিহি",
+      "যিহি"
+    ],
+    [
+      "দানি",
+      "দানি"
+    ],
+    [
+      "হোচ",
+      "হোচ"
+    ],
+    [
+      "যোৱে",
+      "যোৱে"
+    ],
+    [
+      "আমো",
+      "আমো"
+    ],
+    [
+      "ওবদি",
+      "ওব"
+    ],
+    [
+      "যোন",
+      "যোনা"
+    ],
+    [
+      "মীখ",
+      "মীখা"
+    ],
+    [
+      "নহূ",
+      "নহূ"
+    ],
+    [
+      "হব",
+      "হব"
+    ],
+    [
+      "চফ",
+      "চফ"
+    ],
+    [
+      "হ্গ্গ",
+      "হ্গ্গ"
+    ],
+    [
+      "জখ",
+      "জখ"
+    ],
+    [
+      "মলা",
+      "মলা"
+    ],
+    [
+      "মথি",
+      "মথি"
+    ],
+    [
+      "মাৰ্ক",
+      "মাৰ্ক"
+    ],
+    [
+      "লূক",
+      "লূক"
+    ],
+    [
+      "যোহন",
+      "যোহন"
+    ],
+    [
+      "পাঁচনি",
+      "পাঁচনি"
+    ],
+    [
+      "ৰোমীয়া",
+      "ৰোমীয়া"
+    ],
+    [
+      "1 কৰি",
+      "1কৰি"
+    ],
+    [
+      "2 কৰি",
+      "2কৰি"
+    ],
+    [
+      "গালাতীয়া",
+      "গালা"
+    ],
+    [
+      "ইফিচীয়া",
+      "ইফি"
+    ],
+    [
+      "ফিলিপীয়া",
+      "ফিল"
+    ],
+    [
+      "কলচীয়া",
+      "কল"
+    ],
+    [
+      "1 থিচলনীকীয়া",
+      "1থিচ"
+    ],
+    [
+      "2 থিচলনীকীয়া",
+      "2থিচ"
+    ],
+    [
+      "1 তীমথিয়",
+      "1তীম"
+    ],
+    [
+      "2 তীমথিয়",
+      "2তীম"
+    ],
+    [
+      "তীত",
+      "তীত"
+    ],
+    [
+      "ফিলীমন",
+      "ফিলী"
+    ],
+    [
+      "ইব্ৰী",
+      "ইব্ৰী"
+    ],
+    [
+      "যাকোব",
+      "যাকো"
+    ],
+    [
+      "1 পিতৰ",
+      "1পিত"
+    ],
+    [
+      "2 পিতৰ",
+      "2পিত"
+    ],
+    [
+      "1 যোহন",
+      "1যো"
+    ],
+    [
+      "2 যোহন",
+      "2যো"
+    ],
+    [
+      "3 যোহন",
+      "3যো"
+    ],
+    [
+      "যিহূদা",
+      "যিহূদা"
+    ],
+    [
+      "প্ৰকাশিত বাক্য",
+      "প্ৰকা"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — অধ্যায় {1} ৰ ভিতৰত {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — অধ্যায় {3}/{4} ({5} {6})",
+    "verse_word": "পদ",
+    "status_hints": "←/→ অধ্যা.  ⇧←/→ পুথি  ^⇧B/^⇧C  ^⇧F সন্ধান  +/- আখৰ  q প্ৰস্থান ",
+    "book_picker_hdr_tpl": " বাইবেলৰ পুথিসমূহ (↑/↓, Enter, Esc) — ফলাফল: {0}",
+    "book_row_tpl": " {0}. {1} ({2} অধ্যা.)",
+    "search_hdr_tpl": " সন্ধান: \"{0}\" — ফলাফল: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (আংশিক)",
+    "search_no_results": "  কোনো ফলাফল পোৱা নগ'ল।",
+    "prompt_chapter_tpl": " অধ্যায় নম্বৰ ({0}, 1..{1}): ",
+    "prompt_book_tpl": " পুথি নম্বৰ বা নাম (1..{0}): ",
+    "prompt_search": " সম্পূৰ্ণ পাঠ্য সন্ধান (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "অধ্যায়: 1..{0}",
+    "err_book_range_tpl": "খন কিতাপ: 1..{0}",
+    "err_book_not_found": "কোনো ফলাফল পোৱা নগ'ল। (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-as --search \"কাৰণ ঈশ্বৰে\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "সন্ধান: \"{0}\" — ফলাফল: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (আংশিক)",
+    "help_text": "BibleFullSearch — বাইবেল (অসমীয়া — অসমীয়া বাইবেল (OV BSI))\n\n  bible_search-as                     TUI\n  bible_search-as --search \"...\"      সন্ধান\n  bible_search-as --state <file>      state\n  bible_search-as --lang-info         info\n  bible_search-as --help              help\n",
+    "sample_search_query": "কাৰণ ঈশ্বৰে",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"ঈশ্বৰে ক\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — বাইবেল (অসমীয়া — অসমীয়া বাইবেল (OV BSI))",
+    "intro": "**C++20** TUI বাইবেল (`as` — **অসমীয়া**, অসমীয়া বাইবেল (OV BSI)) — সন্ধান.",
+    "embedded_desc": "**{books} খন কিতাপ, {chapters} অধ্যায়, {verses} পদ** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/as`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "বৈশিষ্ট্যসমূহ",
+    "features": [
+      "**বাইবেল**: {books} খন কিতাপ, {chapters} অধ্যায়, {verses} পদ (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**সন্ধান (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_as.conf**."
+    ],
+    "sec_hotkeys": "কীব'ৰ্ড শ্বৰ্টকাট",
+    "tbl_key": "কী",
+    "tbl_action": "কাৰ্য্য",
+    "tbl_alt": "বিকল্প",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "অধ্যায় +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "খন কিতাপ +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "অধ্যায় নম্বৰ",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "পুথি নম্বৰ বা নাম",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "সম্পূৰ্ণ পাঠ্য সন্ধান",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "আখৰ",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "সন্ধান",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "প্ৰস্থান",
+        "—"
+      ]
+    ],
+    "zoom_note": "**আখৰ**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "প্ৰি-বিল্ট সংস্কৰণ ইনষ্টল কৰক",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "উৎস ক'ডৰ পৰা নিৰ্মাণ কৰক",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "CLI সন্ধান",
+    "sec_test": "পৰীক্ষা চলোৱা",
+    "sec_langs": "আন ভাষাৰ শাখাসমূহ (110 ভাষা)",
+    "langs_desc": "`lang/as` (অসমীয়া) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "code": "tk",
+  "native_name": "Türkmençe",
+  "english_name": "Turkmen",
+  "translation_name": "Мукаддес Китап (2016)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-tk-v1.0.0",
+  "branch": "lang/tk",
+  "books": [
+    [
+      "Гелип чыкыш",
+      "Гчк"
+    ],
+    [
+      "Мүсүрден чыкыш",
+      "Мср"
+    ],
+    [
+      "Левилер",
+      "Лев"
+    ],
+    [
+      "Чөлде",
+      "Чөл"
+    ],
+    [
+      "Канун таглыматы",
+      "Кан"
+    ],
+    [
+      "Ешува",
+      "Ешу"
+    ],
+    [
+      "Ысрайыл сердарлары",
+      "Сер"
+    ],
+    [
+      "Рут",
+      "Рут"
+    ],
+    [
+      "1 Шамувел",
+      "1Шам"
+    ],
+    [
+      "2 Шамувел",
+      "2Шам"
+    ],
+    [
+      "1 Патышалар",
+      "1Пат"
+    ],
+    [
+      "2 Патышалар",
+      "2Пат"
+    ],
+    [
+      "1 Йыл язгылары",
+      "1 Йыл язгылары"
+    ],
+    [
+      "2 Йыл язгылары",
+      "2 Йыл язгылары"
+    ],
+    [
+      "Эзра",
+      "Эзр"
+    ],
+    [
+      "Нехемя",
+      "Нех"
+    ],
+    [
+      "Эстер",
+      "Эст"
+    ],
+    [
+      "Эйюп",
+      "Эйп"
+    ],
+    [
+      "Зебур",
+      "Зеб"
+    ],
+    [
+      "Сүлейманың пәхимлери",
+      "Сүл"
+    ],
+    [
+      "Вагыз",
+      "Ваг"
+    ],
+    [
+      "Нагмалар",
+      "Наг"
+    ],
+    [
+      "Ишая",
+      "Иша"
+    ],
+    [
+      "Ермея",
+      "Ерм"
+    ],
+    [
+      "Ермеяның агысы",
+      "Агы"
+    ],
+    [
+      "Эзекиел",
+      "Эзк"
+    ],
+    [
+      "Даныел",
+      "Дан"
+    ],
+    [
+      "Хошея",
+      "Хош"
+    ],
+    [
+      "Ёвел",
+      "Ёвл"
+    ],
+    [
+      "Амос",
+      "Амо"
+    ],
+    [
+      "Абадя",
+      "Абд"
+    ],
+    [
+      "Юнус",
+      "Юнс"
+    ],
+    [
+      "Мика",
+      "Мик"
+    ],
+    [
+      "Нахум",
+      "Нах"
+    ],
+    [
+      "Хабакук",
+      "Хаб"
+    ],
+    [
+      "Сепаня",
+      "Сеп"
+    ],
+    [
+      "Хагай",
+      "Хаг"
+    ],
+    [
+      "Закаря",
+      "Зак"
+    ],
+    [
+      "Малакы",
+      "Мал"
+    ],
+    [
+      "Матта",
+      "Мат"
+    ],
+    [
+      "Марк",
+      "Мар"
+    ],
+    [
+      "Лука",
+      "Лук"
+    ],
+    [
+      "Ёханна",
+      "Ёханна"
+    ],
+    [
+      "Ресул",
+      "Рес"
+    ],
+    [
+      "Римлилер",
+      "Рим"
+    ],
+    [
+      "1 Коринтослылар",
+      "1Кор"
+    ],
+    [
+      "2 Коринтослылар",
+      "2Кор"
+    ],
+    [
+      "Галатялылар",
+      "Гал"
+    ],
+    [
+      "Эфеслилер",
+      "Эфе"
+    ],
+    [
+      "Филипилилер",
+      "Фил"
+    ],
+    [
+      "Колосиялылар",
+      "Кол"
+    ],
+    [
+      "1 Салониклилер",
+      "1Сал"
+    ],
+    [
+      "2 Салониклилер",
+      "2Сал"
+    ],
+    [
+      "1 Тимотеос",
+      "1Тим"
+    ],
+    [
+      "2 Тимотеос",
+      "2Тим"
+    ],
+    [
+      "Титус",
+      "Тит"
+    ],
+    [
+      "Филимун",
+      "Флм"
+    ],
+    [
+      "Еврейлер",
+      "Евр"
+    ],
+    [
+      "Якуп",
+      "Якуп"
+    ],
+    [
+      "1 Петрус",
+      "1Пет"
+    ],
+    [
+      "2 Петрус",
+      "2Пет"
+    ],
+    [
+      "1 Ёханна",
+      "1 Ёханна"
+    ],
+    [
+      "2 Ёханна",
+      "2 Ёханна"
+    ],
+    [
+      "3 Ёханна",
+      "3 Ёханна"
+    ],
+    [
+      "Яхуда",
+      "Яхуда"
+    ],
+    [
+      "Аянлык",
+      "Аянлык"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Бап {1} / {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Бап {3}/{4} ({5} {6})",
+    "verse_word": "аят",
+    "status_hints": "←/→ бап  ⇧←/→ кит.  ^⇧B/^⇧C  ^⇧F гөзлег  +/- шрифт  q чыкыш ",
+    "book_picker_hdr_tpl": " Мукаддес Китабың китаплары (↑/↓, Enter, Esc) — тапылды: {0}",
+    "book_row_tpl": " {0}. {1} ({2} бап)",
+    "search_hdr_tpl": " гөзлег: \"{0}\" — тапылды: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (бөлеклейин)",
+    "search_no_results": "  Хич зат тапылмады.",
+    "prompt_chapter_tpl": " Бап белгиси ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Китап белгиси я-да ады (1..{0}): ",
+    "prompt_search": " Долы текст боюнча гөзлег (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Бап: 1..{0}",
+    "err_book_range_tpl": "kitap: 1..{0}",
+    "err_book_not_found": "Хич зат тапылмады. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-tk --search \"Худай дүнйәни\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "гөзлег: \"{0}\" — тапылды: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (бөлеклейин)",
+    "help_text": "BibleFullSearch — Mukaddes Kitap (Türkmençe — Мукаддес Китап (2016))\n\n  bible_search-tk                     TUI\n  bible_search-tk --search \"...\"      гөзлег\n  bible_search-tk --state <file>      state\n  bible_search-tk --lang-info         info\n  bible_search-tk --help              help\n",
+    "sample_search_query": "Худай дүнйәни",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Ягтылык болсун\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Mukaddes Kitap (Türkmençe — Мукаддес Китап (2016))",
+    "intro": "**C++20** TUI Mukaddes Kitap (`tk` — **Türkmençe**, Мукаддес Китап (2016)) — гөзлег.",
+    "embedded_desc": "**{books} kitap, {chapters} bap, {verses} aýat** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/tk`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Мүмкинчиликлер",
+    "features": [
+      "**Mukaddes Kitap**: {books} kitap, {chapters} bap, {verses} aýat (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**гөзлег (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_tk.conf**."
+    ],
+    "sec_hotkeys": "Клавишалар",
+    "tbl_key": "Клавиша",
+    "tbl_action": "Херекет",
+    "tbl_alt": "Альтернатива",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Бап +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "kitap +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Бап белгиси",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Китап белгиси я-да ады",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Долы текст боюнча гөзлег",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "шрифт",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "гөзлег",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "чыкыш",
+        "—"
+      ]
+    ],
+    "zoom_note": "**шрифт**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Тайяр версияны гурнамак",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Чешме коддан йыгнамак",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "CLI гөзлег",
+    "sec_test": "Тестлери ишлетмек",
+    "sec_langs": "Бейлеки диллер (110 дил)",
+    "langs_desc": "`lang/tk` (Türkmençe) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

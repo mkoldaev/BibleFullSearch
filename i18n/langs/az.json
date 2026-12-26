@@ -1,0 +1,384 @@
+{
+  "code": "az",
+  "native_name": "Azərbaycan",
+  "english_name": "Azerbaijani",
+  "translation_name": "Müqəddəs Kitab",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-az-v1.0.0",
+  "branch": "lang/az",
+  "books": [
+    [
+      "Yaradılış",
+      "Yar."
+    ],
+    [
+      "Çıxış",
+      "Çıx."
+    ],
+    [
+      "Levililər",
+      "Lev."
+    ],
+    [
+      "Saylar",
+      "Say."
+    ],
+    [
+      "Qanunun Təkrarı",
+      "Qanun."
+    ],
+    [
+      "Yeşua",
+      "Yeşua"
+    ],
+    [
+      "Hakimlər",
+      "Hak."
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "Birinci Şamuel",
+      "1Şam."
+    ],
+    [
+      "İkinci Şamuel",
+      "2Şam."
+    ],
+    [
+      "Birinci Padşahlar",
+      "1Pad."
+    ],
+    [
+      "İkinci Padşahlar",
+      "2Pad."
+    ],
+    [
+      "Birinci Salnamələr",
+      "1Saln."
+    ],
+    [
+      "İkinci Salnamələr",
+      "2Saln."
+    ],
+    [
+      "Ezra",
+      "Ezr."
+    ],
+    [
+      "Nehemya",
+      "Neh."
+    ],
+    [
+      "Ester",
+      "Est."
+    ],
+    [
+      "Əyyub",
+      "Əyy."
+    ],
+    [
+      "Zəbur",
+      "Zəb."
+    ],
+    [
+      "Süleymanın Məsəlləri",
+      "Sül."
+    ],
+    [
+      "Vaiz",
+      "Vaiz"
+    ],
+    [
+      "Nəğmələr Nəğməsi",
+      "Nəğ."
+    ],
+    [
+      "Yeşaya",
+      "Yeş."
+    ],
+    [
+      "Yeremya",
+      "Yer."
+    ],
+    [
+      "Mərsiyələr",
+      "Mərs."
+    ],
+    [
+      "Yezekel",
+      "Yez."
+    ],
+    [
+      "Daniel",
+      "Dan."
+    ],
+    [
+      "Huşə",
+      "Huşə"
+    ],
+    [
+      "Yoel",
+      "Yoel"
+    ],
+    [
+      "Amos",
+      "Amos"
+    ],
+    [
+      "Avdiya",
+      "Avd."
+    ],
+    [
+      "Yunus",
+      "Yun."
+    ],
+    [
+      "Mikeya",
+      "Mik."
+    ],
+    [
+      "Nahum",
+      "Nah."
+    ],
+    [
+      "Habaqquq",
+      "Hab."
+    ],
+    [
+      "Sefanya",
+      "Sef."
+    ],
+    [
+      "Haqqay",
+      "Haq."
+    ],
+    [
+      "Zəkəriyyə",
+      "Zək."
+    ],
+    [
+      "Malaki",
+      "Mal."
+    ],
+    [
+      "Matta",
+      "Mat."
+    ],
+    [
+      "Mark",
+      "Mark"
+    ],
+    [
+      "Luka",
+      "Luka"
+    ],
+    [
+      "Yəhya",
+      "Yəh."
+    ],
+    [
+      "Həvarilərin İşləri",
+      "Həv."
+    ],
+    [
+      "Romalılara",
+      "Rom."
+    ],
+    [
+      "1 Korinflilərə",
+      "1Kor."
+    ],
+    [
+      "2 Korinflilərə",
+      "2Kor."
+    ],
+    [
+      "Qalatiyalılara",
+      "Qal."
+    ],
+    [
+      "Efeslilərə",
+      "Ef."
+    ],
+    [
+      "Filipililərə",
+      "Flp."
+    ],
+    [
+      "Kolosselilərə",
+      "Kol."
+    ],
+    [
+      "1 Saloniklilərə",
+      "1Sal."
+    ],
+    [
+      "2 Saloniklilərə",
+      "2Sal."
+    ],
+    [
+      "1 Timoteyə",
+      "1Tim."
+    ],
+    [
+      "2 Timoteyə",
+      "2Tim."
+    ],
+    [
+      "Titə",
+      "Titə"
+    ],
+    [
+      "Filimona",
+      "Flm."
+    ],
+    [
+      "İbranilərə",
+      "İbr."
+    ],
+    [
+      "Yaqub",
+      "Yaq."
+    ],
+    [
+      "1 Peter",
+      "1Pet."
+    ],
+    [
+      "2 Peter",
+      "2Pet."
+    ],
+    [
+      "1 Yəhya",
+      "1Yəh."
+    ],
+    [
+      "2 Yəhya",
+      "2Yəh."
+    ],
+    [
+      "3 Yəhya",
+      "3Yəh."
+    ],
+    [
+      "Yəhuda",
+      "Yəhd."
+    ],
+    [
+      "Vəhy",
+      "Vəhy"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Fəsil {1} / {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Fəsil {3}/{4} ({5} {6})",
+    "verse_word": "ayə",
+    "status_hints": "←/→ fəs.  ⇧←/→ kit.  ^⇧B/^⇧C  ^⇧F axtarış  +/- şrift  q çıxış ",
+    "book_picker_hdr_tpl": " Müqəddəs Kitabın kitabları (↑/↓, Enter, Esc) — tapıldı: {0}",
+    "book_row_tpl": " {0}. {1} ({2} fəs.)",
+    "search_hdr_tpl": " axtarış: \"{0}\" — tapıldı: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (qismən)",
+    "search_no_results": "  Heç nə tapılmadı.",
+    "prompt_chapter_tpl": " Fəsil nömrəsi ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Kitab nömrəsi və ya adı (1..{0}): ",
+    "prompt_search": " Tam mətn axtarışı (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Fəsil: 1..{0}",
+    "err_book_range_tpl": "kitab: 1..{0}",
+    "err_book_not_found": "Heç nə tapılmadı. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-az --search \"Çünki Allah\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "axtarış: \"{0}\" — tapıldı: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (qismən)",
+    "help_text": "BibleFullSearch — Müqəddəs Kitab (Azərbaycan — Müqəddəs Kitab)\n\n  bible_search-az                     TUI\n  bible_search-az --search \"...\"      axtarış\n  bible_search-az --state <file>      state\n  bible_search-az --lang-info         info\n  bible_search-az --help              help\n",
+    "sample_search_query": "Çünki Allah",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Allah dedi\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Müqəddəs Kitab (Azərbaycan — Müqəddəs Kitab)",
+    "intro": "**C++20** TUI Müqəddəs Kitab (`az` — **Azərbaycan**, Müqəddəs Kitab) — axtarış.",
+    "embedded_desc": "**{books} kitab, {chapters} fəsil, {verses} ayə** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/az`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "İmkanlar",
+    "features": [
+      "**Müqəddəs Kitab**: {books} kitab, {chapters} fəsil, {verses} ayə (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**axtarış (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_az.conf**."
+    ],
+    "sec_hotkeys": "Klaviatura qısa yolları",
+    "tbl_key": "Düymə",
+    "tbl_action": "Əməliyyat",
+    "tbl_alt": "Alternativ",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Fəsil +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "kitab +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Fəsil nömrəsi",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Kitab nömrəsi və ya adı",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Tam mətn axtarışı",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "şrift",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "axtarış",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "çıxış",
+        "—"
+      ]
+    ],
+    "zoom_note": "**şrift**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Hazır versiyanı quraşdırma",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Mənbə kodundan yığma",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "CLI axtarışı",
+    "sec_test": "Testləri işə salma",
+    "sec_langs": "Digər dil budaqları (110 dil)",
+    "langs_desc": "`lang/az` (Azərbaycan) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

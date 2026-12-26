@@ -1,0 +1,384 @@
+{
+  "code": "xh",
+  "native_name": "isiXhosa",
+  "english_name": "Xhosa",
+  "translation_name": "IBhayibhile (1996)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-xh-v1.0.0",
+  "branch": "lang/xh",
+  "books": [
+    [
+      "iGenesis",
+      "Genesise"
+    ],
+    [
+      "iEksodus",
+      "Kesodusi"
+    ],
+    [
+      "iLevitikus",
+      "Levitikusi"
+    ],
+    [
+      "iNumeri",
+      "Imibalo"
+    ],
+    [
+      "iDuteronomi",
+      "Duteronomi"
+    ],
+    [
+      "uYoshuwa",
+      "Yosh"
+    ],
+    [
+      "Abagwebi",
+      "Abagwebi"
+    ],
+    [
+      "uRute",
+      "Rute"
+    ],
+    [
+      "1 Kasamweli",
+      "1 Sam"
+    ],
+    [
+      "2 Kasamweli",
+      "2 Sam"
+    ],
+    [
+      "1 Yookumkani",
+      "1 Kum"
+    ],
+    [
+      "2 Yookumkani",
+      "2 Kum"
+    ],
+    [
+      "1 Yeziganeko",
+      "1 Gan"
+    ],
+    [
+      "2 Yeziganeko",
+      "2 Gan"
+    ],
+    [
+      "uEzra",
+      "Ezera"
+    ],
+    [
+      "uNehemiya",
+      "Neh"
+    ],
+    [
+      "uEstere",
+      "Esetere"
+    ],
+    [
+      "uYobhi",
+      "Jobi"
+    ],
+    [
+      "Iindumiso",
+      "Amaculo"
+    ],
+    [
+      "iMizekeliso",
+      "ImiZek."
+    ],
+    [
+      "iNtshumayeli",
+      "Mava"
+    ],
+    [
+      "iNgoma yazo iiNgoma",
+      "Ingoma"
+    ],
+    [
+      "uIsaya",
+      "Isaya"
+    ],
+    [
+      "uYeremiya",
+      "Jer"
+    ],
+    [
+      "iZililo",
+      "iZililo"
+    ],
+    [
+      "uHezekile",
+      "Hez"
+    ],
+    [
+      "uDaniyeli",
+      "Dan"
+    ],
+    [
+      "uHoseya",
+      "Hos"
+    ],
+    [
+      "uYoweli",
+      "Jow"
+    ],
+    [
+      "uAmosi",
+      "Amos"
+    ],
+    [
+      "uObhadiya",
+      "Hobadiya"
+    ],
+    [
+      "uYona",
+      "Jona"
+    ],
+    [
+      "uMika",
+      "Mika"
+    ],
+    [
+      "uNahum",
+      "Nah"
+    ],
+    [
+      "uHabhakuki",
+      "Habakuke"
+    ],
+    [
+      "uZefaniya",
+      "Tsefaniya"
+    ],
+    [
+      "uHagayi",
+      "Hag"
+    ],
+    [
+      "uZekariya",
+      "Uzek."
+    ],
+    [
+      "uMalaki",
+      "Mal"
+    ],
+    [
+      "uMateyu",
+      "Mat"
+    ],
+    [
+      "uMarko",
+      "Maraki"
+    ],
+    [
+      "uLuka",
+      "Luka"
+    ],
+    [
+      "uYohane",
+      "Johane"
+    ],
+    [
+      "IzEnzo",
+      "IzEnzo"
+    ],
+    [
+      "KwabaseRoma",
+      "Roma"
+    ],
+    [
+      "1 Kwabasekorinte",
+      "1 Kor"
+    ],
+    [
+      "2 Kwabasekorinte",
+      "2 Kor"
+    ],
+    [
+      "KumaGalati",
+      "Gal"
+    ],
+    [
+      "Kwabase-Efese",
+      "Efese"
+    ],
+    [
+      "KwabaseFilipi",
+      "Filipi"
+    ],
+    [
+      "KwabaseKolose",
+      "Kol"
+    ],
+    [
+      "1 Kwabasetesalonika",
+      "1 Tes"
+    ],
+    [
+      "2 Kwabasetesalonika",
+      "2 Tes"
+    ],
+    [
+      "1 Kutimoti",
+      "1 Tim"
+    ],
+    [
+      "2 Kutimoti",
+      "2 Tim"
+    ],
+    [
+      "KuTito",
+      "Tito"
+    ],
+    [
+      "KuFilemon",
+      "Filemone"
+    ],
+    [
+      "KumaHebhere",
+      "Hebere"
+    ],
+    [
+      "Ekayakobi",
+      "Yak"
+    ],
+    [
+      "1 Kapetros",
+      "1 Pet"
+    ],
+    [
+      "2 Kapetros",
+      "2 Pet"
+    ],
+    [
+      "1 Kayohane",
+      "1 Yoh"
+    ],
+    [
+      "2 Kayohane",
+      "2 Yoh"
+    ],
+    [
+      "3 Kayohane",
+      "3 Yoh"
+    ],
+    [
+      "EkaYuda",
+      "Juda"
+    ],
+    [
+      "Isityhilelo",
+      "Isityilo"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Isahluko {1} kwi {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Isahluko {3}/{4} ({5} {6})",
+    "verse_word": "iv.",
+    "status_hints": "←/→ is.  ⇧←/→ inc.  ^⇧B/^⇧C  ^⇧F khangela  +/- ifonti  q phuma ",
+    "book_picker_hdr_tpl": " Iincwadi zeBhayibhile (↑/↓, Enter, Esc) — iziphumo: {0}",
+    "book_row_tpl": " {0}. {1} ({2} is.)",
+    "search_hdr_tpl": " khangela: \"{0}\" — iziphumo: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (inxenye)",
+    "search_no_results": "  Akukho ziphumo zifunyenweyo.",
+    "prompt_chapter_tpl": " Inombolo yesahluko ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Inombolo yencwadi okanye igama (1..{0}): ",
+    "prompt_search": " Ukukhangela umbhalo uphela (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Isahluko: 1..{0}",
+    "err_book_range_tpl": "iincwadi: 1..{0}",
+    "err_book_not_found": "Akukho ziphumo zifunyenweyo. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-xh --search \"Kaloku uThixo\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "khangela: \"{0}\" — iziphumo: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (inxenye)",
+    "help_text": "BibleFullSearch — IBhayibhile (isiXhosa — IBhayibhile (1996))\n\n  bible_search-xh                     TUI\n  bible_search-xh --search \"...\"      khangela\n  bible_search-xh --state <file>      state\n  bible_search-xh --lang-info         info\n  bible_search-xh --help              help\n",
+    "sample_search_query": "Kaloku uThixo",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Wathi uThixo\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — IBhayibhile (isiXhosa — IBhayibhile (1996))",
+    "intro": "**C++20** TUI IBhayibhile (`xh` — **isiXhosa**, IBhayibhile (1996)) — khangela.",
+    "embedded_desc": "**{books} iincwadi, {chapters} izahluko, {verses} iivesi** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/xh`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Iimpawu",
+    "features": [
+      "**IBhayibhile**: {books} iincwadi, {chapters} izahluko, {verses} iivesi (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**khangela (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_xh.conf**."
+    ],
+    "sec_hotkeys": "Iindlela ezimfutshane zekhibhodi",
+    "tbl_key": "Iqhosha",
+    "tbl_action": "Isenzo",
+    "tbl_alt": "Enye indlela",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Isahluko +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "iincwadi +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Inombolo yesahluko",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Inombolo yencwadi okanye igama",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Ukukhangela umbhalo uphela",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "ifonti",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "khangela",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "phuma",
+        "—"
+      ]
+    ],
+    "zoom_note": "**ifonti**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Faka inguqulelo esele ilungile",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Yakha kwikhowudi yemvelaphi",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Ukukhangela nge-CLI",
+    "sec_test": "Qhuba uvavanyo",
+    "sec_langs": "Ezinye iilwimi (iilwimi ezi-110)",
+    "langs_desc": "`lang/xh` (isiXhosa) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

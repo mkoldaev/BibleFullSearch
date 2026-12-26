@@ -1,0 +1,384 @@
+{
+  "code": "uz",
+  "native_name": "Oʻzbekcha",
+  "english_name": "Uzbek",
+  "translation_name": "Муқаддас Китоб (UZB)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-uz-v1.0.0",
+  "branch": "lang/uz",
+  "books": [
+    [
+      "Ибтидо",
+      "Ибт"
+    ],
+    [
+      "Чиқиш",
+      "Чқш"
+    ],
+    [
+      "Левилар",
+      "Лев"
+    ],
+    [
+      "Саҳрода",
+      "Саҳ"
+    ],
+    [
+      "Қонунлар",
+      "Қнлр"
+    ],
+    [
+      "Ёшуа",
+      "Ёшуа"
+    ],
+    [
+      "Ҳакамлар",
+      "Ҳак"
+    ],
+    [
+      "Рут",
+      "Рут"
+    ],
+    [
+      "1 Шоҳлар",
+      "1Шҳ"
+    ],
+    [
+      "2 Шоҳлар",
+      "2Шҳ"
+    ],
+    [
+      "3 Шоҳлар",
+      "3Шҳ"
+    ],
+    [
+      "4 Шоҳлар",
+      "4Шҳ"
+    ],
+    [
+      "1 Солномалар",
+      "1Сол"
+    ],
+    [
+      "2 Солномалар",
+      "2Сол"
+    ],
+    [
+      "Эзра",
+      "Эзра"
+    ],
+    [
+      "Нахимиё",
+      "Нах"
+    ],
+    [
+      "Эстер",
+      "Эст"
+    ],
+    [
+      "Аюб",
+      "Аюб"
+    ],
+    [
+      "Забур",
+      "Заб"
+    ],
+    [
+      "Ҳикматлар",
+      "Ҳик"
+    ],
+    [
+      "Воиз",
+      "Воиз"
+    ],
+    [
+      "Қўшиқ",
+      "Қшқ"
+    ],
+    [
+      "Ишаё",
+      "Иша"
+    ],
+    [
+      "Еремиё",
+      "Ерм"
+    ],
+    [
+      "Марсия",
+      "Мрс"
+    ],
+    [
+      "Ҳизқиёл",
+      "Ҳиз"
+    ],
+    [
+      "Дониёр",
+      "Днр"
+    ],
+    [
+      "Хўшея",
+      "Хшя"
+    ],
+    [
+      "Йўэл",
+      "Йўэл"
+    ],
+    [
+      "Амос",
+      "Амос"
+    ],
+    [
+      "Ободиё",
+      "Обд"
+    ],
+    [
+      "Юнус",
+      "Юнс"
+    ],
+    [
+      "Михо",
+      "Михо"
+    ],
+    [
+      "Нохум",
+      "Нох"
+    ],
+    [
+      "Хабаққуқ",
+      "Хбқ"
+    ],
+    [
+      "Зафаниё",
+      "Зфн"
+    ],
+    [
+      "Хаггей",
+      "Хаг"
+    ],
+    [
+      "Закариё",
+      "Зкр"
+    ],
+    [
+      "Малаки",
+      "Мал"
+    ],
+    [
+      "Матто",
+      "Мат"
+    ],
+    [
+      "Марк",
+      "Марк"
+    ],
+    [
+      "Луқо",
+      "Луқо"
+    ],
+    [
+      "Юҳанно",
+      "Юҳн"
+    ],
+    [
+      "Ҳаворийлар",
+      "Ҳав"
+    ],
+    [
+      "Римликлар",
+      "Рим"
+    ],
+    [
+      "1 Коринфликлар",
+      "1Кор"
+    ],
+    [
+      "2 Коринфликлар",
+      "2Кор"
+    ],
+    [
+      "Галатияликлар",
+      "Гал"
+    ],
+    [
+      "Эфесликлар",
+      "Эфс"
+    ],
+    [
+      "Филиппиликлар",
+      "Флп"
+    ],
+    [
+      "Колосаликлар",
+      "Кол"
+    ],
+    [
+      "1 Салоникаликлар",
+      "1Сал"
+    ],
+    [
+      "2 Салоникаликлар",
+      "2Сал"
+    ],
+    [
+      "1 Тимўтий",
+      "1Тим"
+    ],
+    [
+      "2 Тимўтий",
+      "2Тим"
+    ],
+    [
+      "Титус",
+      "Тит"
+    ],
+    [
+      "Филимўн",
+      "Флм"
+    ],
+    [
+      "Ибронийлар",
+      "Ибр"
+    ],
+    [
+      "Ёқуб",
+      "Ёқуб"
+    ],
+    [
+      "1 Бутрус",
+      "1Бтр"
+    ],
+    [
+      "2 Бутрус",
+      "2Бтр"
+    ],
+    [
+      "1 Юҳанно",
+      "1Юҳ"
+    ],
+    [
+      "2 Юҳанно",
+      "2Юҳ"
+    ],
+    [
+      "3 Юҳанно",
+      "3Юҳ"
+    ],
+    [
+      "Яҳудо",
+      "Яҳд"
+    ],
+    [
+      "Ваҳий",
+      "Ваҳ"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Боб {1} / {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Боб {3}/{4} ({5} {6})",
+    "verse_word": "оят",
+    "status_hints": "←/→ боб  ⇧←/→ кит.  ^⇧B/^⇧C  ^⇧F қидирув  +/- шрифт  q чиқиш ",
+    "book_picker_hdr_tpl": " Муқаддас Китоб китоблари (↑/↓, Enter, Esc) — топилди: {0}",
+    "book_row_tpl": " {0}. {1} ({2} боб)",
+    "search_hdr_tpl": " қидирув: \"{0}\" — топилди: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (қисман)",
+    "search_no_results": "  Ҳеч нарса топилмади.",
+    "prompt_chapter_tpl": " Боб рақами ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Китоб рақами ёки номи (1..{0}): ",
+    "prompt_search": " Тўлиқ матн бўйича қидирув (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Боб: 1..{0}",
+    "err_book_range_tpl": "kitob: 1..{0}",
+    "err_book_not_found": "Ҳеч нарса топилмади. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-uz --search \"Зеро Худо\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "қидирув: \"{0}\" — топилди: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (қисман)",
+    "help_text": "BibleFullSearch — Muqaddas Kitob (Oʻzbekcha — Муқаддас Китоб (UZB))\n\n  bible_search-uz                     TUI\n  bible_search-uz --search \"...\"      қидирув\n  bible_search-uz --state <file>      state\n  bible_search-uz --lang-info         info\n  bible_search-uz --help              help\n",
+    "sample_search_query": "Зеро Худо",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Ёруғлик бўлсин\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Muqaddas Kitob (Oʻzbekcha — Муқаддас Китоб (UZB))",
+    "intro": "**C++20** TUI Muqaddas Kitob (`uz` — **Oʻzbekcha**, Муқаддас Китоб (UZB)) — қидирув.",
+    "embedded_desc": "**{books} kitob, {chapters} bob, {verses} oyat** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/uz`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Имкониятлар",
+    "features": [
+      "**Muqaddas Kitob**: {books} kitob, {chapters} bob, {verses} oyat (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**қидирув (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_uz.conf**."
+    ],
+    "sec_hotkeys": "Тугмалар",
+    "tbl_key": "Тугма",
+    "tbl_action": "Амал",
+    "tbl_alt": "Муқобил",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Боб +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "kitob +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Боб рақами",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Китоб рақами ёки номи",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Тўлиқ матн бўйича қидирув",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "шрифт",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "қидирув",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "чиқиш",
+        "—"
+      ]
+    ],
+    "zoom_note": "**шрифт**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Тайёр версияни ўрнатиш",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Манба коддан йиғиш",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "CLI қидирув",
+    "sec_test": "Тестларни ишга тушириш",
+    "sec_langs": "Бошқа тиллар (110 тил)",
+    "langs_desc": "`lang/uz` (Oʻzbekcha) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "code": "so",
+  "native_name": "Soomaali",
+  "english_name": "Somali",
+  "translation_name": "Kitaabka Quduuska ah (2018)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-so-v1.0.0",
+  "branch": "lang/so",
+  "books": [
+    [
+      "Bilowgii",
+      "Bil"
+    ],
+    [
+      "Baxniintii",
+      "Bax"
+    ],
+    [
+      "Laawiyiintii",
+      "Laaw"
+    ],
+    [
+      "Tirintii",
+      "Tir"
+    ],
+    [
+      "Sharciga Kunoqoshadiisa",
+      "Sharci"
+    ],
+    [
+      "Yashuuca",
+      "Yash"
+    ],
+    [
+      "Xaakinnada",
+      "Xaak"
+    ],
+    [
+      "Ruud",
+      "Ruud"
+    ],
+    [
+      "1 Samuu'eel",
+      "1 Sam"
+    ],
+    [
+      "2 Samuu'eel",
+      "2 Sam"
+    ],
+    [
+      "1 Boqorradii",
+      "1 Boq"
+    ],
+    [
+      "2 Boqorradii",
+      "2 Boq"
+    ],
+    [
+      "1 Taariikhdii",
+      "1 Taar"
+    ],
+    [
+      "2 Taariikhdii",
+      "2 Taar"
+    ],
+    [
+      "Cesraa",
+      "Ces"
+    ],
+    [
+      "Nexemyaah",
+      "Nex"
+    ],
+    [
+      "Esteer",
+      "Est"
+    ],
+    [
+      "Ayuub",
+      "Ayu"
+    ],
+    [
+      "Sabuurradii",
+      "Sab"
+    ],
+    [
+      "Maahmaahyadii",
+      "Maah"
+    ],
+    [
+      "Wacdiyahii",
+      "Wac"
+    ],
+    [
+      "Gabaygii Sulaymaan",
+      "Gab"
+    ],
+    [
+      "Ishacyaah",
+      "Ish"
+    ],
+    [
+      "Yeremyaah",
+      "Yer"
+    ],
+    [
+      "Baroorashadii Yeremyaah",
+      "Baroor"
+    ],
+    [
+      "Yexesqeel",
+      "Yex"
+    ],
+    [
+      "Daanyeel",
+      "Daan"
+    ],
+    [
+      "Hoosheeca",
+      "Hoosh"
+    ],
+    [
+      "Yoo'eel",
+      "Yool"
+    ],
+    [
+      "Caamoos",
+      "Caam"
+    ],
+    [
+      "Cobadyaah",
+      "Cobad"
+    ],
+    [
+      "Yoonis",
+      "Yoon"
+    ],
+    [
+      "Miikaah",
+      "Miik"
+    ],
+    [
+      "Naxuum",
+      "Nax"
+    ],
+    [
+      "Xabaquuq",
+      "Xab"
+    ],
+    [
+      "Sefanyaah",
+      "Sef"
+    ],
+    [
+      "Xaggay",
+      "Xag"
+    ],
+    [
+      "Sekaryaah",
+      "Sek"
+    ],
+    [
+      "Malaakii",
+      "Mal"
+    ],
+    [
+      "Matayos",
+      "Mat"
+    ],
+    [
+      "Markos",
+      "Mar"
+    ],
+    [
+      "Luukos",
+      "Luuk"
+    ],
+    [
+      "Yooxanaa",
+      "Yoox"
+    ],
+    [
+      "Falimaha Rasuullada",
+      "Fal"
+    ],
+    [
+      "Rooma",
+      "Room"
+    ],
+    [
+      "1 Korintos",
+      "1 Kor"
+    ],
+    [
+      "2 Korintos",
+      "2 Kor"
+    ],
+    [
+      "Galatiya",
+      "Gal"
+    ],
+    [
+      "Efesos",
+      "Ef"
+    ],
+    [
+      "Filiboy",
+      "Fil"
+    ],
+    [
+      "Kolosay",
+      "Kol"
+    ],
+    [
+      "1 Tesaloniika",
+      "1 Tes"
+    ],
+    [
+      "2 Tesaloniika",
+      "2 Tes"
+    ],
+    [
+      "1 Timoteyos",
+      "1 Tim"
+    ],
+    [
+      "2 Timoteyos",
+      "2 Tim"
+    ],
+    [
+      "Tiitos",
+      "Tiit"
+    ],
+    [
+      "Filemon",
+      "Flm"
+    ],
+    [
+      "Cibraaniyada",
+      "Cib"
+    ],
+    [
+      "Yacquub",
+      "Yac"
+    ],
+    [
+      "1 Butros",
+      "1 But"
+    ],
+    [
+      "2 Butros",
+      "2 But"
+    ],
+    [
+      "1 Yooxanaa",
+      "1 Yoox"
+    ],
+    [
+      "2 Yooxanaa",
+      "2 Yoox"
+    ],
+    [
+      "3 Yooxanaa",
+      "3 Yoox"
+    ],
+    [
+      "Yuudas",
+      "Yuud"
+    ],
+    [
+      "Muujintii",
+      "Muuj"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Cutub {1} ka mid ah {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Cutub {3}/{4} ({5} {6})",
+    "verse_word": "aay.",
+    "status_hints": "←/→ cut.  ⇧←/→ kit.  ^⇧B/^⇧C  ^⇧F raadi  +/- far  q bax ",
+    "book_picker_hdr_tpl": " Kutubta Kitaabka Quduuska ah (↑/↓, Enter, Esc) — natiijooyin: {0}",
+    "book_row_tpl": " {0}. {1} ({2} cut.)",
+    "search_hdr_tpl": " raadi: \"{0}\" — natiijooyin: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (qayb)",
+    "search_no_results": "  Wax natiijo ah lama helin.",
+    "prompt_chapter_tpl": " Lambarka cutubka ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Lambarka kitaabka ama magaca (1..{0}): ",
+    "prompt_search": " Raadinta qoraalka oo dhan (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Cutub: 1..{0}",
+    "err_book_range_tpl": "buug: 1..{0}",
+    "err_book_not_found": "Wax natiijo ah lama helin. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-so --search \"Ilaah intuu\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "raadi: \"{0}\" — natiijooyin: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (qayb)",
+    "help_text": "BibleFullSearch — Kitaabka Quduuska ah (Soomaali — Kitaabka Quduuska ah (2018))\n\n  bible_search-so                     TUI\n  bible_search-so --search \"...\"      raadi\n  bible_search-so --state <file>      state\n  bible_search-so --lang-info         info\n  bible_search-so --help              help\n",
+    "sample_search_query": "Ilaah intuu",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Ilaahna wuxuu\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Kitaabka Quduuska ah (Soomaali — Kitaabka Quduuska ah (2018))",
+    "intro": "**C++20** TUI Kitaabka Quduuska ah (`so` — **Soomaali**, Kitaabka Quduuska ah (2018)) — raadi.",
+    "embedded_desc": "**{books} buug, {chapters} cutubyo, {verses} aayado** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/so`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Astaamaha",
+    "features": [
+      "**Kitaabka Quduuska ah**: {books} buug, {chapters} cutubyo, {verses} aayado (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**raadi (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_so.conf**."
+    ],
+    "sec_hotkeys": "Furayaasha gaaban",
+    "tbl_key": "Fure",
+    "tbl_action": "Fal",
+    "tbl_alt": "Beddel",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Cutub +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "buug +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Lambarka cutubka",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Lambarka kitaabka ama magaca",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Raadinta qoraalka oo dhan",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "far",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "raadi",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "bax",
+        "—"
+      ]
+    ],
+    "zoom_note": "**far**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Ku rakib nooca diyaarsan",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Ka dhis koodhka isha",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Raadinta CLI",
+    "sec_test": "Orod imtixaannada",
+    "sec_langs": "Luqadaha kale (110 luqadood)",
+    "langs_desc": "`lang/so` (Soomaali) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

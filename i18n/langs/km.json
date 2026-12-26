@@ -1,0 +1,384 @@
+{
+  "code": "km",
+  "native_name": "ភាសាខ្មែរ",
+  "english_name": "Khmer",
+  "translation_name": "ព្រះគម្ពីរ (Khmer Standard 2005)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-km-v1.0.0",
+  "branch": "lang/km",
+  "books": [
+    [
+      "លោកុប្បត្តិ",
+      "លប"
+    ],
+    [
+      "និក្ខមនំ",
+      "នក"
+    ],
+    [
+      "លេវីវិន័យ",
+      "លវ"
+    ],
+    [
+      "ជន‌គណនា",
+      "ជគ"
+    ],
+    [
+      "ចោទិយ‌កថា",
+      "ចក"
+    ],
+    [
+      "យ៉ូស្វេ",
+      "យស"
+    ],
+    [
+      "ចៅហ្វាយ",
+      "ចហ"
+    ],
+    [
+      "នាង​រស់",
+      "រស់"
+    ],
+    [
+      "ណាពី​សាំយូ‌អែល ទី ១",
+      "១សយ"
+    ],
+    [
+      "ណាពី​សាំយូ‌អែល ទី ២",
+      "២សយ"
+    ],
+    [
+      "១ ពង្សាវតារក្សត្រ",
+      "១ពង្ស"
+    ],
+    [
+      "២ ពង្សាវតារក្សត្រ",
+      "២ពង្ស"
+    ],
+    [
+      "១ របាក្សត្រ",
+      "១របា"
+    ],
+    [
+      "២ របាក្សត្រ",
+      "២របា"
+    ],
+    [
+      "អែសរ៉ា",
+      "អរ"
+    ],
+    [
+      "នេហេមា",
+      "នហ"
+    ],
+    [
+      "នាង​អេសធើរ",
+      "អធ"
+    ],
+    [
+      "យ៉ូប",
+      "យ៉ូប"
+    ],
+    [
+      "ទំនុកតម្កើង",
+      "ទំន"
+    ],
+    [
+      "សុភាសិត",
+      "សុភ"
+    ],
+    [
+      "សាស្ដា",
+      "សស"
+    ],
+    [
+      "បទ​ចំរៀង",
+      "បច"
+    ],
+    [
+      "អេសាយ",
+      "អស"
+    ],
+    [
+      "យេរេមា",
+      "យរ"
+    ],
+    [
+      "បរិទេវ",
+      "បរ"
+    ],
+    [
+      "ណាពី​អេសេ‌គាល",
+      "អគ"
+    ],
+    [
+      "ដានីយ៉ែល",
+      "ដន"
+    ],
+    [
+      "ហូសេ",
+      "ហស"
+    ],
+    [
+      "យ៉ូអែល",
+      "យអ"
+    ],
+    [
+      "អេម៉ុស",
+      "អម"
+    ],
+    [
+      "អូបាឌា",
+      "អឌ"
+    ],
+    [
+      "យ៉ូណាស",
+      "យណ"
+    ],
+    [
+      "មីកា",
+      "មីក"
+    ],
+    [
+      "ណាហ៊ុម",
+      "ណហ"
+    ],
+    [
+      "ហាបាគុក",
+      "ហគ"
+    ],
+    [
+      "សេផានា",
+      "សផ"
+    ],
+    [
+      "ហាកាយ",
+      "ហក"
+    ],
+    [
+      "សាការី",
+      "សក"
+    ],
+    [
+      "ម៉ាឡាគី",
+      "មគ"
+    ],
+    [
+      "ម៉ាថាយ",
+      "មថ"
+    ],
+    [
+      "ម៉ាកុស",
+      "មក"
+    ],
+    [
+      "លូកា",
+      "លក"
+    ],
+    [
+      "យ៉ូហាន",
+      "យហ"
+    ],
+    [
+      "កិច្ចការ",
+      "កក"
+    ],
+    [
+      "រ៉ូម",
+      "រ៉ូម"
+    ],
+    [
+      "១ កូរិន‌ថូស",
+      "១ករ"
+    ],
+    [
+      "២ កូរិនថូស",
+      "២ករ"
+    ],
+    [
+      "កាឡាទី",
+      "កាឡ"
+    ],
+    [
+      "អេភេសូរ",
+      "អភ"
+    ],
+    [
+      "ភីលីព",
+      "ភីល"
+    ],
+    [
+      "កូឡុស",
+      "កូឡ"
+    ],
+    [
+      "1 Thessalonians",
+      "១ថស"
+    ],
+    [
+      "2 Thessalonians",
+      "២ថស"
+    ],
+    [
+      "១ ធីម៉ូថេ",
+      "១ធម"
+    ],
+    [
+      "២ ធីម៉ូថេ",
+      "២ធម"
+    ],
+    [
+      "ទីតុស",
+      "ទត"
+    ],
+    [
+      "ភីលេម៉ូន",
+      "ភល"
+    ],
+    [
+      "ហេប្រឺ",
+      "ហប"
+    ],
+    [
+      "យ៉ាកុប",
+      "យក"
+    ],
+    [
+      "១ ពេត្រុស",
+      "១ពត្រ"
+    ],
+    [
+      "២ ពេត្រុស",
+      "២ពត្រ"
+    ],
+    [
+      "១ យ៉ូហាន",
+      "១យហ"
+    ],
+    [
+      "២ យ៉ូហាន",
+      "២យហ"
+    ],
+    [
+      "៣ យ៉ូហាន",
+      "៣យហ"
+    ],
+    [
+      "យូដាស",
+      "យដ"
+    ],
+    [
+      "វិវរណៈ",
+      "វវ"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — ជំពូក {1} នៃ {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — ជំពូក {3}/{4} ({5} {6})",
+    "verse_word": "ខ",
+    "status_hints": "←/→ ជំពូក  ⇧←/→ គម្ពីរ  ^⇧B/^⇧C  ^⇧F ស្វែងរក  +/- ពុម្ពអក្សរ  q ចាកចេញ ",
+    "book_picker_hdr_tpl": " គម្ពីរទាំងអស់ (↑/↓, Enter, Esc) — លទ្ធផល: {0}",
+    "book_row_tpl": " {0}. {1} ({2} ជំពូក)",
+    "search_hdr_tpl": " ស្វែងរក: \"{0}\" — លទ្ធផល: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (ខ្លះ)",
+    "search_no_results": "  រកមិនឃើញលទ្ធផលទេ។",
+    "prompt_chapter_tpl": " លេខជំពូក ({0}, 1..{1}): ",
+    "prompt_book_tpl": " លេខគម្ពីរ ឬ ឈ្មោះ (1..{0}): ",
+    "prompt_search": " ស្វែងរកអត្ថបទពេញ (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "ជំពូក: 1..{0}",
+    "err_book_range_tpl": "គម្ពីរ: 1..{0}",
+    "err_book_not_found": "រកមិនឃើញលទ្ធផលទេ។ (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-km --search \"ព្រះ ជាម្ចាស់\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "ស្វែងរក: \"{0}\" — លទ្ធផល: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (ខ្លះ)",
+    "help_text": "BibleFullSearch — ព្រះគម្ពីរ (ភាសាខ្មែរ — ព្រះគម្ពីរ (Khmer Standard 2005))\n\n  bible_search-km                     TUI\n  bible_search-km --search \"...\"      ស្វែងរក\n  bible_search-km --state <file>      state\n  bible_search-km --lang-info         info\n  bible_search-km --help              help\n",
+    "sample_search_query": "ព្រះ ជាម្ចាស់",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"បង្អស់ ព្រះ\"",
+    "sample_phrase_verse": 1
+  },
+  "readme": {
+    "title": "BibleFullSearch — ព្រះគម្ពីរ (ភាសាខ្មែរ — ព្រះគម្ពីរ (Khmer Standard 2005))",
+    "intro": "**C++20** TUI ព្រះគម្ពីរ (`km` — **ភាសាខ្មែរ**, ព្រះគម្ពីរ (Khmer Standard 2005)) — ស្វែងរក.",
+    "embedded_desc": "**{books} គម្ពីរ, {chapters} ជំពូក, {verses} ខ** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/km`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "លក្ខណៈពិសេស",
+    "features": [
+      "**ព្រះគម្ពីរ**: {books} គម្ពីរ, {chapters} ជំពូក, {verses} ខ (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**ស្វែងរក (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_km.conf**."
+    ],
+    "sec_hotkeys": "គ្រាប់ចុចផ្លូវកាត់",
+    "tbl_key": "គ្រាប់ចុច",
+    "tbl_action": "សកម្មភាព",
+    "tbl_alt": "ជម្រើសជំនួស",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "ជំពូក +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "គម្ពីរ +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "លេខជំពូក",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "លេខគម្ពីរ ឬ ឈ្មោះ",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "ស្វែងរកអត្ថបទពេញ",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "ពុម្ពអក្សរ",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "ស្វែងរក",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "ចាកចេញ",
+        "—"
+      ]
+    ],
+    "zoom_note": "**ពុម្ពអក្សរ**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "ដំឡើងកំណែដែលបានចងក្រងរួច",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "បង្កើតពីកូដប្រភព",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "ស្វែងរកតាម CLI",
+    "sec_test": "ដំណើរការតេស្ត",
+    "sec_langs": "ភាសាផ្សេងទៀត (110 ភាសា)",
+    "langs_desc": "`lang/km` (ភាសាខ្មែរ) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

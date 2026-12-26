@@ -1,0 +1,384 @@
+{
+  "code": "gl",
+  "native_name": "Galego",
+  "english_name": "Galician",
+  "translation_name": "A Biblia Galega (SEPT)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-gl-v1.0.0",
+  "branch": "lang/gl",
+  "books": [
+    [
+      "Xénese",
+      "Xén"
+    ],
+    [
+      "Éxodo",
+      "Éxo"
+    ],
+    [
+      "Levítico",
+      "Lev"
+    ],
+    [
+      "Números",
+      "Núm"
+    ],
+    [
+      "Deuteronomio",
+      "Dt"
+    ],
+    [
+      "Xosué",
+      "Xos"
+    ],
+    [
+      "Xuíces",
+      "Xuí"
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1 Samuel",
+      "1Sa"
+    ],
+    [
+      "2 Samuel",
+      "2Sa"
+    ],
+    [
+      "1 Reis",
+      "1Re"
+    ],
+    [
+      "2 Reis",
+      "2Re"
+    ],
+    [
+      "1 Crónicas",
+      "1Cr"
+    ],
+    [
+      "2 Crónicas",
+      "2Cr"
+    ],
+    [
+      "Esdras",
+      "Esd"
+    ],
+    [
+      "Nehemías",
+      "Neh"
+    ],
+    [
+      "Ester",
+      "Ester"
+    ],
+    [
+      "Xob",
+      "Xob"
+    ],
+    [
+      "Salmos",
+      "Sal"
+    ],
+    [
+      "Proverbios",
+      "Pro"
+    ],
+    [
+      "Qohélet",
+      "Ecl"
+    ],
+    [
+      "Cantares",
+      "Cnt"
+    ],
+    [
+      "Isaías",
+      "Isa"
+    ],
+    [
+      "Xeremías",
+      "Xer"
+    ],
+    [
+      "Lamentacións",
+      "Lam"
+    ],
+    [
+      "Ezequiel",
+      "Ezq"
+    ],
+    [
+      "Daniel",
+      "Daniel"
+    ],
+    [
+      "Oseas",
+      "Ose"
+    ],
+    [
+      "Xoel",
+      "Xoe"
+    ],
+    [
+      "Amós",
+      "Amó"
+    ],
+    [
+      "Abdías",
+      "Abd"
+    ],
+    [
+      "Xonás",
+      "Xon"
+    ],
+    [
+      "Miqueas",
+      "Miq"
+    ],
+    [
+      "Nahum",
+      "Nah"
+    ],
+    [
+      "Habacuc",
+      "Hab"
+    ],
+    [
+      "Sofonías",
+      "Sof"
+    ],
+    [
+      "Axeo",
+      "Axe"
+    ],
+    [
+      "Zacarías",
+      "Zac"
+    ],
+    [
+      "Malaquías",
+      "Mal"
+    ],
+    [
+      "Mateo",
+      "Mt"
+    ],
+    [
+      "Marcos",
+      "Mr"
+    ],
+    [
+      "Lucas",
+      "Lc"
+    ],
+    [
+      "Xoán",
+      "Xn"
+    ],
+    [
+      "Feitos",
+      "Fts"
+    ],
+    [
+      "Romanos",
+      "Rom"
+    ],
+    [
+      "1 Corintios",
+      "1Co"
+    ],
+    [
+      "2 Corintios",
+      "2Co"
+    ],
+    [
+      "Gálatas",
+      "Gál"
+    ],
+    [
+      "Efesios",
+      "Efe"
+    ],
+    [
+      "Filipenses",
+      "Flp"
+    ],
+    [
+      "Colosenses",
+      "Col"
+    ],
+    [
+      "1 Tesalonicenses",
+      "1Ts"
+    ],
+    [
+      "2 Tesalonicenses",
+      "2Ts"
+    ],
+    [
+      "1 Timoteo",
+      "1Tm"
+    ],
+    [
+      "2 Timoteo",
+      "2Tm"
+    ],
+    [
+      "Tito",
+      "Tit"
+    ],
+    [
+      "Filemón",
+      "Flm"
+    ],
+    [
+      "Hebreos",
+      "Heb"
+    ],
+    [
+      "Santiago",
+      "Stg"
+    ],
+    [
+      "1 Pedro",
+      "1Pe"
+    ],
+    [
+      "2 Pedro",
+      "2Pe"
+    ],
+    [
+      "1 Xoán",
+      "1Xn"
+    ],
+    [
+      "2 Xoán",
+      "2Xn"
+    ],
+    [
+      "3 Xoán",
+      "3Xn"
+    ],
+    [
+      "Xudas",
+      "Xdt"
+    ],
+    [
+      "Apocalipse",
+      "Apo"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Capítulo {1} de {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Capítulo {3}/{4} ({5} {6})",
+    "verse_word": "v.",
+    "status_hints": "←/→ cap.  ⇧←/→ lib.  ^⇧B/^⇧C  ^⇧F buscar  +/- fonte  q saír ",
+    "book_picker_hdr_tpl": " Libros da Biblia (↑/↓, Enter, Esc) — coincidencias: {0}",
+    "book_row_tpl": " {0}. {1} ({2} cap.)",
+    "search_hdr_tpl": " buscar: \"{0}\" — coincidencias: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (parcial)",
+    "search_no_results": "  Non se atoparon coincidencias.",
+    "prompt_chapter_tpl": " Número de capítulo ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Número de libro ou nome (1..{0}): ",
+    "prompt_search": " Busca de texto completo (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Capítulo: 1..{0}",
+    "err_book_range_tpl": "libros: 1..{0}",
+    "err_book_not_found": "Non se atoparon coincidencias. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-gl --search \"Pois de\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "buscar: \"{0}\" — coincidencias: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (parcial)",
+    "help_text": "BibleFullSearch — Biblia (Galego — A Biblia Galega (SEPT))\n\n  bible_search-gl                     TUI\n  bible_search-gl --search \"...\"      buscar\n  bible_search-gl --state <file>      state\n  bible_search-gl --lang-info         info\n  bible_search-gl --help              help\n",
+    "sample_search_query": "Pois de",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Mandou Deus\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Biblia (Galego — A Biblia Galega (SEPT))",
+    "intro": "**C++20** TUI Biblia (`gl` — **Galego**, A Biblia Galega (SEPT)) — buscar.",
+    "embedded_desc": "**{books} libros, {chapters} capítulos, {verses} versículos** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/gl`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Características",
+    "features": [
+      "**Biblia**: {books} libros, {chapters} capítulos, {verses} versículos (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**buscar (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_gl.conf**."
+    ],
+    "sec_hotkeys": "Atallos de teclado",
+    "tbl_key": "Tecla",
+    "tbl_action": "Acción",
+    "tbl_alt": "Alternativa",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Capítulo +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "libros +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Número de capítulo",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Número de libro ou nome",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Busca de texto completo",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "fonte",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "buscar",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "saír",
+        "—"
+      ]
+    ],
+    "zoom_note": "**fonte**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Instalar versión precompilada",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Compilar desde o código fonte",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Busca por CLI",
+    "sec_test": "Executar probas",
+    "sec_langs": "Outros idiomas (110 idiomas)",
+    "langs_desc": "`lang/gl` (Galego) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

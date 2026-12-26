@@ -1,0 +1,384 @@
+{
+  "code": "zu",
+  "native_name": "isiZulu",
+  "english_name": "Zulu",
+  "translation_name": "IBhayibheli Elingcwele (2020)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-zu-v1.0.0",
+  "branch": "lang/zu",
+  "books": [
+    [
+      "Ugenesise",
+      "Gen."
+    ],
+    [
+      "I-Eksodusi",
+      "Eks."
+    ],
+    [
+      "Ulevitikusi",
+      "Ilev."
+    ],
+    [
+      "Unumeri",
+      "Inum."
+    ],
+    [
+      "Uduteronomi",
+      "Dut."
+    ],
+    [
+      "Ujoshuwa",
+      "Josh."
+    ],
+    [
+      "AbAhluleli",
+      "AbAhl."
+    ],
+    [
+      "uRuthe",
+      "Ruthe"
+    ],
+    [
+      "1 Usamuweli",
+      "1 Sam."
+    ],
+    [
+      "2 Usamuweli",
+      "2 Sam."
+    ],
+    [
+      "1 Amakhosi",
+      "1 AmaKh."
+    ],
+    [
+      "2 Amakhosi",
+      "2 AmaKh."
+    ],
+    [
+      "1 IziKronike",
+      "1 IziKr."
+    ],
+    [
+      "2 IziKronike",
+      "2 IziKr."
+    ],
+    [
+      "U-Ezra",
+      "Ezra"
+    ],
+    [
+      "uNehemiya",
+      "Neh."
+    ],
+    [
+      "U-Esteri",
+      "Est."
+    ],
+    [
+      "Ujobe",
+      "Jobe"
+    ],
+    [
+      "AmaHubo",
+      "AmaH."
+    ],
+    [
+      "IzAga",
+      "IzA."
+    ],
+    [
+      "UmShumayeli",
+      "Shum."
+    ],
+    [
+      "IsiHlabelelo seziHlabelelo",
+      "IsiHlab."
+    ],
+    [
+      "U-Isaya",
+      "Isaya"
+    ],
+    [
+      "Ujeremiya",
+      "Jer."
+    ],
+    [
+      "IsiLilo",
+      "IsiLilo"
+    ],
+    [
+      "Uhezekeli",
+      "Hez."
+    ],
+    [
+      "uDaniyeli",
+      "Dan."
+    ],
+    [
+      "Hoseya",
+      "Hos."
+    ],
+    [
+      "Ujoweli",
+      "Joweli"
+    ],
+    [
+      "U-Amose",
+      "Am."
+    ],
+    [
+      "Obadiya",
+      "Ob."
+    ],
+    [
+      "uJona",
+      "Jona"
+    ],
+    [
+      "uMika",
+      "Mika"
+    ],
+    [
+      "uNahume",
+      "Nah."
+    ],
+    [
+      "Uhabakuki",
+      "Hab."
+    ],
+    [
+      "uZefaniya",
+      "Uzef."
+    ],
+    [
+      "uHagayi",
+      "Hag."
+    ],
+    [
+      "Uzakariya",
+      "Uzak."
+    ],
+    [
+      "uMalaki",
+      "Mal."
+    ],
+    [
+      "Mathewu",
+      "Mat."
+    ],
+    [
+      "Marku",
+      "Mak."
+    ],
+    [
+      "Luka",
+      "Luk."
+    ],
+    [
+      "Johane",
+      "Joh."
+    ],
+    [
+      "IzEnzo",
+      "IzE."
+    ],
+    [
+      "KwabaseRoma",
+      "Rom."
+    ],
+    [
+      "1 Kwabasekorinte",
+      "1 Kho."
+    ],
+    [
+      "2 Kwabasekorinte",
+      "2 Kho."
+    ],
+    [
+      "KwabaseGalathiya",
+      "Gal."
+    ],
+    [
+      "Kwabase-Efesu",
+      "Ef."
+    ],
+    [
+      "KwabaseFilipi",
+      "Fil."
+    ],
+    [
+      "KwabaseKolose",
+      "Khol."
+    ],
+    [
+      "1 kwabaseThesalonika",
+      "1 The."
+    ],
+    [
+      "2 kwabaseThesalonika",
+      "2 The."
+    ],
+    [
+      "1 KuThimothewu",
+      "1 Thi."
+    ],
+    [
+      "2 KuThimothewu",
+      "2 Thi."
+    ],
+    [
+      "KuThithu",
+      "Thit."
+    ],
+    [
+      "KuFilemoni",
+      "Filem."
+    ],
+    [
+      "KumaHeberu",
+      "Heb."
+    ],
+    [
+      "EkaJakobe",
+      "Jak."
+    ],
+    [
+      "1 kaPetru",
+      "1 Pet."
+    ],
+    [
+      "2 kaPetru",
+      "2 Pet."
+    ],
+    [
+      "1 KaJohane",
+      "1 Joh."
+    ],
+    [
+      "2 Kajohane",
+      "2 Joh."
+    ],
+    [
+      "3 Kajohane",
+      "3 Joh."
+    ],
+    [
+      "EkaJuda",
+      "Jud."
+    ],
+    [
+      "IsAmbulo",
+      "IsAmb."
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Isahluko {1} ku {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Isahluko {3}/{4} ({5} {6})",
+    "verse_word": "iv.",
+    "status_hints": "←/→ is.  ⇧←/→ inc.  ^⇧B/^⇧C  ^⇧F sesha  +/- ifonti  q phuma ",
+    "book_picker_hdr_tpl": " Izincwadi zeBhayibheli (↑/↓, Enter, Esc) — imiphumela: {0}",
+    "book_row_tpl": " {0}. {1} ({2} is.)",
+    "search_hdr_tpl": " sesha: \"{0}\" — imiphumela: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (ingxenye)",
+    "search_no_results": "  Ayikho imiphumela etholiwe.",
+    "prompt_chapter_tpl": " Inombolo yesahluko ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Inombolo yencwadi noma igama (1..{0}): ",
+    "prompt_search": " Ukusesha umbhalo wonke (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Isahluko: 1..{0}",
+    "err_book_range_tpl": "izincwadi: 1..{0}",
+    "err_book_not_found": "Ayikho imiphumela etholiwe. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-zu --search \"Ngokuba uNkulunkulu\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "sesha: \"{0}\" — imiphumela: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (ingxenye)",
+    "help_text": "BibleFullSearch — IBhayibheli Elingcwele (isiZulu — IBhayibheli Elingcwele (2020))\n\n  bible_search-zu                     TUI\n  bible_search-zu --search \"...\"      sesha\n  bible_search-zu --state <file>      state\n  bible_search-zu --lang-info         info\n  bible_search-zu --help              help\n",
+    "sample_search_query": "Ngokuba uNkulunkulu",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"UNkulunkulu wathi\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — IBhayibheli Elingcwele (isiZulu — IBhayibheli Elingcwele (2020))",
+    "intro": "**C++20** TUI IBhayibheli Elingcwele (`zu` — **isiZulu**, IBhayibheli Elingcwele (2020)) — sesha.",
+    "embedded_desc": "**{books} izincwadi, {chapters} izahluko, {verses} amavesi** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/zu`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Izici",
+    "features": [
+      "**IBhayibheli Elingcwele**: {books} izincwadi, {chapters} izahluko, {verses} amavesi (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**sesha (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_zu.conf**."
+    ],
+    "sec_hotkeys": "Izinqamuleli zekhibhodi",
+    "tbl_key": "Ukhiye",
+    "tbl_action": "Isenzo",
+    "tbl_alt": "Okunye",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Isahluko +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "izincwadi +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Inombolo yesahluko",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Inombolo yencwadi noma igama",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Ukusesha umbhalo wonke",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "ifonti",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "sesha",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "phuma",
+        "—"
+      ]
+    ],
+    "zoom_note": "**ifonti**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Faka inguqulo esilungele",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Yakha kusuka kukhodi yomthombo",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Ukusesha nge-CLI",
+    "sec_test": "Qalisa izivivinyo",
+    "sec_langs": "Ezinye izilimi (izilimi eziyi-110)",
+    "langs_desc": "`lang/zu` (isiZulu) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

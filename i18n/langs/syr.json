@@ -1,0 +1,384 @@
+{
+  "code": "syr",
+  "native_name": "ܣܘܪܝܝܐ",
+  "english_name": "Syriac Aramaic",
+  "translation_name": "ܟܬܒܐ ܩܕܝܫܐ (Peshitta)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": true,
+  "release_tag": "lang-syr-v1.0.0",
+  "branch": "lang/syr",
+  "books": [
+    [
+      "ܒܪܝܬܐ",
+      "ܒܪܝܬܐ"
+    ],
+    [
+      "ܡܦܩܢܐ",
+      "ܡܦܩܢܐ"
+    ],
+    [
+      "ܟܗܢ̈ܐ",
+      "ܟܗܢ̈ܐ"
+    ],
+    [
+      "ܡܢܝܢܐ",
+      "ܡܢܝܢܐ"
+    ],
+    [
+      "ܬܢܝܢ ܢܡܘܣܐ",
+      "ܬܢܝܢ ܢ."
+    ],
+    [
+      "ܝܫܘܥ ܒܪ ܢܘܢ",
+      "ܝܫܘܥ ܒ."
+    ],
+    [
+      "ܕܝܢ̈ܐ",
+      "ܕܝܢ̈ܐ"
+    ],
+    [
+      "ܪܥܘܬ",
+      "ܪܥܘܬ"
+    ],
+    [
+      "ܫܡܘܐܝܠ ܩܕܡܝܐ",
+      "ܫܡܘܐܝܠ."
+    ],
+    [
+      "ܫܡܘܐܝܠ ܕܬܪܝܢ",
+      "ܫܡܘܐܝܠ."
+    ],
+    [
+      "ܡܠܟ̈ܐ ܩܕܡܝܐ",
+      "ܡܠܟ̈ܐ ."
+    ],
+    [
+      "ܡܠܟ̈ܐ ܕܬܪܝܢ",
+      "ܡܠܟ̈ܐ ."
+    ],
+    [
+      "ܒܪܝܡܝܢ ܩܕܡܝܐ",
+      "ܒܪܝܡܝܢ."
+    ],
+    [
+      "ܒܪܝܡܝܢ ܕܬܪܝܢ",
+      "ܒܪܝܡܝܢ."
+    ],
+    [
+      "ܥܙܪܐ",
+      "ܥܙܪܐ"
+    ],
+    [
+      "ܢܚܡܝܐ",
+      "ܢܚܡܝܐ"
+    ],
+    [
+      "ܐܣܬܝܪ",
+      "ܐܣܬܝܪ"
+    ],
+    [
+      "ܐܝܘܒ",
+      "ܐܝܘܒ"
+    ],
+    [
+      "ܡܙܡܘܪ̈ܐ",
+      "ܡܙܡܘܪ̈ܐ"
+    ],
+    [
+      "ܡܬܠ̈ܐ",
+      "ܡܬܠ̈ܐ"
+    ],
+    [
+      "ܩܘܗܠܬ",
+      "ܩܘܗܠܬ"
+    ],
+    [
+      "ܬܫܒܚܬ ܬܫܒ̈ܚܬܐ",
+      "ܬܫܒܚܬ ."
+    ],
+    [
+      "ܐܫܥܝܐ",
+      "ܐܫܥܝܐ"
+    ],
+    [
+      "ܐܪܡܝܐ",
+      "ܐܪܡܝܐ"
+    ],
+    [
+      "ܐܘܠܝܬܐ",
+      "ܐܘܠܝܬܐ"
+    ],
+    [
+      "ܚܙܩܝܐܝܠ",
+      "ܚܙܩܝܐܝܠ"
+    ],
+    [
+      "ܕܢܝܐܝܠ",
+      "ܕܢܝܐܝܠ"
+    ],
+    [
+      "ܗܘܫܥ",
+      "ܗܘܫܥ"
+    ],
+    [
+      "ܝܘܐܝܠ",
+      "ܝܘܐܝܠ"
+    ],
+    [
+      "ܥܡܘܣ",
+      "ܥܡܘܣ"
+    ],
+    [
+      "ܥܘܒܕܝܐ",
+      "ܥܘܒܕܝܐ"
+    ],
+    [
+      "ܝܘܢܢ",
+      "ܝܘܢܢ"
+    ],
+    [
+      "ܡܝܟܐ",
+      "ܡܝܟܐ"
+    ],
+    [
+      "ܢܚܘܡ",
+      "ܢܚܘܡ"
+    ],
+    [
+      "ܚܒܩܘܩ",
+      "ܚܒܩܘܩ"
+    ],
+    [
+      "ܨܦܢܝܐ",
+      "ܨܦܢܝܐ"
+    ],
+    [
+      "ܚܓܝ",
+      "ܚܓܝ"
+    ],
+    [
+      "ܙܟܪܝܐ",
+      "ܙܟܪܝܐ"
+    ],
+    [
+      "ܡܠܐܟܝ",
+      "ܡܠܐܟܝ"
+    ],
+    [
+      "ܡܬܝ",
+      "ܡܬܝ"
+    ],
+    [
+      "ܡܪܩܘܣ",
+      "ܡܪܩܘܣ"
+    ],
+    [
+      "ܠܘܩܐ",
+      "ܠܘܩܐ"
+    ],
+    [
+      "ܝܘܚܢܢ",
+      "ܝܘܚܢܢ"
+    ],
+    [
+      "ܦܪܟܣܝܣ",
+      "ܦܪܟܣܝܣ"
+    ],
+    [
+      "ܪ̈ܗܘܡܝܐ",
+      "ܪ̈ܗܘܡܝܐ"
+    ],
+    [
+      "ܩܘܪ̈ܢܬܝܐ ܩܕܡܝܬܐ",
+      "ܩܘܪ̈ܢܬ."
+    ],
+    [
+      "ܩܘܪ̈ܢܬܝܐ ܕܬܪ̈ܬܝܢ",
+      "ܩܘܪ̈ܢܬ."
+    ],
+    [
+      "ܓܠܛܝ̈ܐ",
+      "ܓܠܛܝ̈ܐ"
+    ],
+    [
+      "ܐܦܣܝ̈ܐ",
+      "ܐܦܣܝ̈ܐ"
+    ],
+    [
+      "ܦܝܠܝܦܣܝ̈ܐ",
+      "ܦܝܠܝܦܣ."
+    ],
+    [
+      "ܩܘܠܣܝ̈ܐ",
+      "ܩܘܠܣܝ̈ܐ"
+    ],
+    [
+      "ܬܣܠܘܢܝܩܝ̈ܐ ܩܕܡܝܬܐ",
+      "ܬܣܠܘܢܝ."
+    ],
+    [
+      "ܬܣܠܘܢܝܩܝ̈ܐ ܕܬܪ̈ܬܝܢ",
+      "ܬܣܠܘܢܝ."
+    ],
+    [
+      "ܛܝܡܬܐܘܣ ܩܕܡܝܬܐ",
+      "ܛܝܡܬܐܘ."
+    ],
+    [
+      "ܛܝܡܬܐܘܣ ܕܬܪ̈ܬܝܢ",
+      "ܛܝܡܬܐܘ."
+    ],
+    [
+      "ܛܛܘܣ",
+      "ܛܛܘܣ"
+    ],
+    [
+      "ܦܝܠܡܘܢ",
+      "ܦܝܠܡܘܢ"
+    ],
+    [
+      "ܥܒܪ̈ܝܐ",
+      "ܥܒܪ̈ܝܐ"
+    ],
+    [
+      "ܝܥܩܘܒ",
+      "ܝܥܩܘܒ"
+    ],
+    [
+      "ܦܛܪܘܣ ܩܕܡܝܬܐ",
+      "ܦܛܪܘܣ ."
+    ],
+    [
+      "ܦܛܪܘܣ ܕܬܪ̈ܬܝܢ",
+      "ܦܛܪܘܣ ."
+    ],
+    [
+      "ܝܘܚܢܢ ܩܕܡܝܬܐ",
+      "ܝܘܚܢܢ ."
+    ],
+    [
+      "ܝܘܚܢܢ ܕܬܪ̈ܬܝܢ",
+      "ܝܘܚܢܢ ."
+    ],
+    [
+      "ܝܘܚܢܢ ܕܬܠܬ",
+      "ܝܘܚܢܢ ."
+    ],
+    [
+      "ܝܗܘܕܐ",
+      "ܝܗܘܕܐ"
+    ],
+    [
+      "ܓܠܝܢܐ",
+      "ܓܠܝܢܐ"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — ܩܦܠܐܘܢ {1} ܡܢ {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — ܩܦܠܐܘܢ {3}/{4} ({5} {6})",
+    "verse_word": "ܦܣ.",
+    "status_hints": "←/→ ܩܦ.  ⇧←/→ ܣܦ.  ^⇧B/^⇧C  ^⇧F ܒܨܝܐ  +/- ܟܬܝܒܬܐ  q ܦܘܩ ",
+    "book_picker_hdr_tpl": " ܣܦܪ̈ܐ ܕܟܬܒܐ ܩܕܝܫܐ (↑/↓, Enter, Esc) — ܡܫܟܚ̈ܐ: {0}",
+    "book_row_tpl": " {0}. {1} ({2} ܩܦ.)",
+    "search_hdr_tpl": " ܒܨܝܐ: \"{0}\" — ܡܫܟܚ̈ܐ: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (ܡܢܬܐ)",
+    "search_no_results": "  ܠܐ ܐܫܬܟܚ ܡܕܡ.",
+    "prompt_chapter_tpl": " ܡܢܝܢܐ ܕܩܦܠܐܘܢ ({0}, 1..{1}): ",
+    "prompt_book_tpl": " ܡܢܝܢܐ ܐܘ ܫܡܐ ܕܣܦܪܐ (1..{0}): ",
+    "prompt_search": " ܒܨܝܐ ܒܟܠܗ ܟܬܒܐ (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "ܩܦܠܐܘܢ: 1..{0}",
+    "err_book_range_tpl": "ܣܦܪ̈ܐ: 1..{0}",
+    "err_book_not_found": "ܠܐ ܐܫܬܟܚ ܡܕܡ. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-syr --search \"ܗܵܟܲܢܵܐ ܓܹܝܪ\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "ܒܨܝܐ: \"{0}\" — ܡܫܟܚ̈ܐ: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (ܡܢܬܐ)",
+    "help_text": "BibleFullSearch — ܟܬܒܐ ܩܕܝܫܐ (ܣܘܪܝܝܐ — ܟܬܒܐ ܩܕܝܫܐ (Peshitta))\n\n  bible_search-syr                     TUI\n  bible_search-syr --search \"...\"      ܒܨܝܐ\n  bible_search-syr --state <file>      state\n  bible_search-syr --lang-info         info\n  bible_search-syr --help              help\n",
+    "sample_search_query": "ܗܵܟܲܢܵܐ ܓܹܝܪ",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"ܘܐܸܡܲܪ݂ ܐܲܠܵܗܵܐ\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — ܟܬܒܐ ܩܕܝܫܐ (ܣܘܪܝܝܐ — ܟܬܒܐ ܩܕܝܫܐ (Peshitta))",
+    "intro": "**C++20** TUI ܟܬܒܐ ܩܕܝܫܐ (`syr` — **ܣܘܪܝܝܐ**, ܟܬܒܐ ܩܕܝܫܐ (Peshitta)) — ܒܨܝܐ.",
+    "embedded_desc": "**{books} ܣܦܪ̈ܐ, {chapters} ܩܦܠܐ̈ܐ, {verses} ܦܣܘܩ̈ܐ** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/syr`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "ܕܝܠܝ̈ܬܐ",
+    "features": [
+      "**ܟܬܒܐ ܩܕܝܫܐ**: {books} ܣܦܪ̈ܐ, {chapters} ܩܦܠܐ̈ܐ, {verses} ܦܣܘܩ̈ܐ (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**ܒܨܝܐ (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_syr.conf**."
+    ],
+    "sec_hotkeys": "ܩܠܝܕ̈ܐ",
+    "tbl_key": "ܩܠܝܕܐ",
+    "tbl_action": "ܥܒܕܐ",
+    "tbl_alt": "ܚܠܦܐ",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "ܩܦܠܐܘܢ +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "ܣܦܪ̈ܐ +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "ܡܢܝܢܐ ܕܩܦܠܐܘܢ",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "ܡܢܝܢܐ ܐܘ ܫܡܐ ܕܣܦܪܐ",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "ܒܨܝܐ ܒܟܠܗ ܟܬܒܐ",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "ܟܬܝܒܬܐ",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "ܒܨܝܐ",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "ܦܘܩ",
+        "—"
+      ]
+    ],
+    "zoom_note": "**ܟܬܝܒܬܐ**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "ܬܩܢ ܢܘܣܚܐ ܛܝܒܐ",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "ܒܢܝܢܐ ܡܢ ܩܘܕܐ",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "ܒܨܝܐ ܕCLI",
+    "sec_test": "ܒܘܚܢ̈ܐ",
+    "sec_langs": "ܠܫܢ̈ܐ ܐܚܪ̈ܢܐ (110 ܠܫܢ̈ܐ)",
+    "langs_desc": "`lang/syr` (ܣܘܪܝܝܐ) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}
