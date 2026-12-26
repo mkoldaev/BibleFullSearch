@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-tr-v1.0.0",
+  "release_tag": "lang-tr-v1.0.5",
   "branch": "lang/tr",
   "books": [
-    ["Yaratılış", "Yar."],
-    ["Mısır'dan Çıkış", "Çık."],
-    ["Levililer", "Lev."],
-    ["Çölde Sayım", "Say."],
-    ["Yasa'nın Tekrarı", "Yas."],
-    ["Yeşu", "Yşu."],
-    ["Hakimler", "Hak."],
-    ["Rut", "Rut"],
-    ["1. Samuel", "1. Sa."],
-    ["2. Samuel", "2. Sa."],
-    ["1. Krallar", "1. Kr."],
-    ["2. Krallar", "2. Kr."],
-    ["1. Tarihler", "1. Ta."],
-    ["2. Tarihler", "2. Ta."],
-    ["Ezra", "Ezr."],
-    ["Nehemya", "Neh."],
-    ["Ester", "Est."],
-    ["Eyüp", "Eyü."],
-    ["Mezmurlar", "Mez."],
-    ["Süleyman'ın Özdeyişleri", "Özd."],
-    ["Vaiz", "Vai."],
-    ["Ezgiler Ezgisi", "Ezg."],
-    ["Yeşaya", "Yşa."],
-    ["Yeremya", "Yer."],
-    ["Ağıtlar", "Ağı."],
-    ["Hezekiel", "Hez."],
-    ["Daniel", "Dan."],
-    ["Hoşea", "Hoş."],
-    ["Yoel", "Yoe."],
-    ["Amos", "Amo."],
-    ["Ovadya", "Ova."],
-    ["Yunus", "Yun."],
-    ["Mika", "Mik."],
-    ["Nahum", "Nah."],
-    ["Habakkuk", "Hab."],
-    ["Sefanya", "Sef."],
-    ["Hagay", "Hag."],
-    ["Zekeriya", "Zek."],
-    ["Malaki", "Mal."],
-    ["Matta", "Mat."],
-    ["Markos", "Mar."],
-    ["Luka", "Luk."],
-    ["Yuhanna", "Yuh."],
-    ["Elçilerin İşleri", "Elç."],
-    ["Romalılar", "Rom."],
-    ["1. Korintliler", "1. Ko."],
-    ["2. Korintliler", "2. Ko."],
-    ["Galatyalılar", "Gal."],
-    ["Efesliler", "Ef."],
-    ["Filipililer", "Flp."],
-    ["Koloseliler", "Kol."],
-    ["1. Selanikliler", "1. Se."],
-    ["2. Selanikliler", "2. Se."],
-    ["1. Timoteos", "1. Ti."],
-    ["2. Timoteos", "2. Ti."],
-    ["Titus", "Tit."],
-    ["Filimon", "Flm."],
-    ["İbraniler", "İbr."],
-    ["Yakup", "Yak."],
-    ["1. Petrus", "1. Pe."],
-    ["2. Petrus", "2. Pe."],
-    ["1. Yuhanna", "1. Yu."],
-    ["2. Yuhanna", "2. Yu."],
-    ["3. Yuhanna", "3. Yu."],
-    ["Yahuda", "Yah."],
-    ["Vahiy", "Va."]
+    [
+      "Yaratılış",
+      "Yar."
+    ],
+    [
+      "Mısır'dan Çıkış",
+      "Çık."
+    ],
+    [
+      "Levililer",
+      "Lev."
+    ],
+    [
+      "Çölde Sayım",
+      "Say."
+    ],
+    [
+      "Yasa'nın Tekrarı",
+      "Yas."
+    ],
+    [
+      "Yeşu",
+      "Yşu."
+    ],
+    [
+      "Hakimler",
+      "Hak."
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1. Samuel",
+      "1. Sa."
+    ],
+    [
+      "2. Samuel",
+      "2. Sa."
+    ],
+    [
+      "1. Krallar",
+      "1. Kr."
+    ],
+    [
+      "2. Krallar",
+      "2. Kr."
+    ],
+    [
+      "1. Tarihler",
+      "1. Ta."
+    ],
+    [
+      "2. Tarihler",
+      "2. Ta."
+    ],
+    [
+      "Ezra",
+      "Ezr."
+    ],
+    [
+      "Nehemya",
+      "Neh."
+    ],
+    [
+      "Ester",
+      "Est."
+    ],
+    [
+      "Eyüp",
+      "Eyü."
+    ],
+    [
+      "Mezmurlar",
+      "Mez."
+    ],
+    [
+      "Süleyman'ın Özdeyişleri",
+      "Özd."
+    ],
+    [
+      "Vaiz",
+      "Vai."
+    ],
+    [
+      "Ezgiler Ezgisi",
+      "Ezg."
+    ],
+    [
+      "Yeşaya",
+      "Yşa."
+    ],
+    [
+      "Yeremya",
+      "Yer."
+    ],
+    [
+      "Ağıtlar",
+      "Ağı."
+    ],
+    [
+      "Hezekiel",
+      "Hez."
+    ],
+    [
+      "Daniel",
+      "Dan."
+    ],
+    [
+      "Hoşea",
+      "Hoş."
+    ],
+    [
+      "Yoel",
+      "Yoe."
+    ],
+    [
+      "Amos",
+      "Amo."
+    ],
+    [
+      "Ovadya",
+      "Ova."
+    ],
+    [
+      "Yunus",
+      "Yun."
+    ],
+    [
+      "Mika",
+      "Mik."
+    ],
+    [
+      "Nahum",
+      "Nah."
+    ],
+    [
+      "Habakkuk",
+      "Hab."
+    ],
+    [
+      "Sefanya",
+      "Sef."
+    ],
+    [
+      "Hagay",
+      "Hag."
+    ],
+    [
+      "Zekeriya",
+      "Zek."
+    ],
+    [
+      "Malaki",
+      "Mal."
+    ],
+    [
+      "Matta",
+      "Mat."
+    ],
+    [
+      "Markos",
+      "Mar."
+    ],
+    [
+      "Luka",
+      "Luk."
+    ],
+    [
+      "Yuhanna",
+      "Yuh."
+    ],
+    [
+      "Elçilerin İşleri",
+      "Elç."
+    ],
+    [
+      "Romalılar",
+      "Rom."
+    ],
+    [
+      "1. Korintliler",
+      "1. Ko."
+    ],
+    [
+      "2. Korintliler",
+      "2. Ko."
+    ],
+    [
+      "Galatyalılar",
+      "Gal."
+    ],
+    [
+      "Efesliler",
+      "Ef."
+    ],
+    [
+      "Filipililer",
+      "Flp."
+    ],
+    [
+      "Koloseliler",
+      "Kol."
+    ],
+    [
+      "1. Selanikliler",
+      "1. Se."
+    ],
+    [
+      "2. Selanikliler",
+      "2. Se."
+    ],
+    [
+      "1. Timoteos",
+      "1. Ti."
+    ],
+    [
+      "2. Timoteos",
+      "2. Ti."
+    ],
+    [
+      "Titus",
+      "Tit."
+    ],
+    [
+      "Filimon",
+      "Flm."
+    ],
+    [
+      "İbraniler",
+      "İbr."
+    ],
+    [
+      "Yakup",
+      "Yak."
+    ],
+    [
+      "1. Petrus",
+      "1. Pe."
+    ],
+    [
+      "2. Petrus",
+      "2. Pe."
+    ],
+    [
+      "1. Yuhanna",
+      "1. Yu."
+    ],
+    [
+      "2. Yuhanna",
+      "2. Yu."
+    ],
+    [
+      "3. Yuhanna",
+      "3. Yu."
+    ],
+    [
+      "Yahuda",
+      "Yah."
+    ],
+    [
+      "Vahiy",
+      "Va."
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Bölüm {1} / {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "İşlem",
     "tbl_alt": "Yedek Tuş (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Sonraki / önceki bölüm (kitap sınırlarını otomatik aşar)", "—"],
-      ["`Left Shift + →` / `←`", "Sonraki / önceki kitap", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Bölüm metnini kaydır", "`j` / `k`, `Space`, fare tekerleği"],
-      ["`Ctrl + Shift + C`", "Geçerli kitaptaki bölüm numarasına git", "`c`"],
-      ["`Ctrl + Shift + B`", "Numara (`1..66`) veya canlı ad filtresi ile kitaba git", "`b`"],
-      ["`Ctrl + Shift + F`", "Tüm Kutsal Kitap'ta tam metin aramasını aç", "`f` veya `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Yazı tipi boyutunu büyüt / küçült / sıfırla", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (arama sonuçlarında)", "Seçili ayete vurgulanmış olarak git", "—"],
-      ["`n` / `N`", "Sonraki / önceki arama eşleşmesi", "`r` (sonuçlara dön)"],
-      ["`Esc`", "Giriş satırını kapat / vurguları temizle", "—"],
-      ["`q` / `Ctrl + Q`", "Okuma konumunu kaydedip çık", "—"]
+      [
+        "`→` / `←`",
+        "Sonraki / önceki bölüm (kitap sınırlarını otomatik aşar)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Sonraki / önceki kitap",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Bölüm metnini kaydır",
+        "`j` / `k`, `Space`, fare tekerleği"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Geçerli kitaptaki bölüm numarasına git",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Numara (`1..66`) veya canlı ad filtresi ile kitaba git",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Tüm Kutsal Kitap'ta tam metin aramasını aç",
+        "`f` veya `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Yazı tipi boyutunu büyüt / küçült / sıfırla",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (arama sonuçlarında)",
+        "Seçili ayete vurgulanmış olarak git",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Sonraki / önceki arama eşleşmesi",
+        "`r` (sonuçlara dön)"
+      ],
+      [
+        "`Esc`",
+        "Giriş satırını kapat / vurguları temizle",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Okuma konumunu kaydedip çık",
+        "—"
+      ]
     ],
     "zoom_note": "**Yazı Tipi Ölçekleme ve Uçbirim Desteği**:\n- **Yerel macOS (`Terminal.app`)**: pencere boyutlarını koruyarak akıcı nokta boyutu ölçekleme (`8..48 pt`, `2 pt` adımlarla).\n- **`Ghostty` ile Linux'a SSH**: `Cmd++` / `Cmd+-` / `Cmd+0` ile akıcı yazı yakınlaştırma ve anında `SIGWINCH` yeniden satır kaydırma.\n- **`Kitty 0.40+` ile Linux'a SSH**: herhangi bir köprü gerektirmeden otomatik algılanan `OSC 66` ile 6 akıcı adım (`1.25x` .. `3x`).\n- **Yerel Ubuntu Desktop**: `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) ve `XTerm` (`OSC 50`) üzerinde yerel `pt` ölçekleme.\n- **Düz TTY / SSH**: donanımsal VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Hazır Sürümü Kur (Derleme Gerektirmez)",
