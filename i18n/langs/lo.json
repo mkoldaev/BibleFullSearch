@@ -292,18 +292,18 @@
     "err_chapter_range_tpl": "ບົດ: 1..{0}",
     "err_book_range_tpl": "ພຣະທຳ: 1..{0}",
     "err_book_not_found": "ບໍ່ພົບຜົນໄດ້ຮັບ. (1..66)",
-    "err_tty_required": "TTY required. CLI: bible_search-lo --search \"ເພາະວ່າ ພຣະເຈົ້າ\"\n",
+    "err_tty_required": "TTY required. CLI: bible_search-lo --search \"ວາງໃຈເຊື່ອ ພຣະເຈົ້າ ເພາະວ່າ\"\n",
     "err_unknown_arg": "Unknown argument: ",
     "err_use_help": "\n--help\n",
     "cli_query_tpl": "ຄົ້ນຫາ: \"{0}\" — ຜົນໄດ້ຮັບ: {1}{2} ({3} ms)\n",
     "cli_partial_tag": " (ບາງສ່ວນ)",
     "help_text": "BibleFullSearch — ພຣະຄຳພີ (ພາສາລາວ — ພຣະຄຳພີ (Lao Revised 2012))\n\n  bible_search-lo                     TUI\n  bible_search-lo --search \"...\"      ຄົ້ນຫາ\n  bible_search-lo --state <file>      state\n  bible_search-lo --lang-info         info\n  bible_search-lo --help              help\n",
-    "sample_search_query": "ເພາະວ່າ ພຣະເຈົ້າ",
+    "sample_search_query": "ວາງໃຈເຊື່ອ ພຣະເຈົ້າ ເພາະວ່າ",
     "sample_book": 43,
     "sample_chapter": 3,
     "sample_verse": 16,
-    "sample_phrase_query": "\"ໄພສານ ແລະ\"",
-    "sample_phrase_verse": 2
+    "sample_phrase_query": "\"ເປັນ ດັ່ງນັ້ນ\"",
+    "sample_phrase_verse": 3
   },
   "readme": {
     "title": "BibleFullSearch — ພຣະຄຳພີ (ພາສາລາວ — ພຣະຄຳພີ (Lao Revised 2012))",

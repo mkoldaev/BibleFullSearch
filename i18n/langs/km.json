@@ -292,18 +292,18 @@
     "err_chapter_range_tpl": "ជំពូក: 1..{0}",
     "err_book_range_tpl": "គម្ពីរ: 1..{0}",
     "err_book_not_found": "រកមិនឃើញលទ្ធផលទេ។ (1..66)",
-    "err_tty_required": "TTY required. CLI: bible_search-km --search \"ព្រះ ជាម្ចាស់\"\n",
+    "err_tty_required": "TTY required. CLI: bible_search-km --search \"ជាម្ចាស់ ព្រះអង្គ ស្រឡាញ់\"\n",
     "err_unknown_arg": "Unknown argument: ",
     "err_use_help": "\n--help\n",
     "cli_query_tpl": "ស្វែងរក: \"{0}\" — លទ្ធផល: {1}{2} ({3} ms)\n",
     "cli_partial_tag": " (ខ្លះ)",
     "help_text": "BibleFullSearch — ព្រះគម្ពីរ (ភាសាខ្មែរ — ព្រះគម្ពីរ (Khmer Standard 2005))\n\n  bible_search-km                     TUI\n  bible_search-km --search \"...\"      ស្វែងរក\n  bible_search-km --state <file>      state\n  bible_search-km --lang-info         info\n  bible_search-km --help              help\n",
-    "sample_search_query": "ព្រះ ជាម្ចាស់",
+    "sample_search_query": "ជាម្ចាស់ ព្រះអង្គ ស្រឡាញ់",
     "sample_book": 43,
     "sample_chapter": 3,
     "sample_verse": 16,
-    "sample_phrase_query": "\"បង្អស់ ព្រះ\"",
-    "sample_phrase_verse": 1
+    "sample_phrase_query": "\"ព្រះ ជាម្ចាស់\"",
+    "sample_phrase_verse": 3
   },
   "readme": {
     "title": "BibleFullSearch — ព្រះគម្ពីរ (ភាសាខ្មែរ — ព្រះគម្ពីរ (Khmer Standard 2005))",
