@@ -1,0 +1,384 @@
+{
+  "code": "ceb",
+  "native_name": "Cebuano",
+  "english_name": "Cebuano",
+  "translation_name": "Ang Biblia (PBS)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-ceb-v1.0.0",
+  "branch": "lang/ceb",
+  "books": [
+    [
+      "Genesis",
+      "Gen"
+    ],
+    [
+      "Exodo",
+      "Exo"
+    ],
+    [
+      "Lebitiko",
+      "Leb"
+    ],
+    [
+      "Numeros",
+      "Num"
+    ],
+    [
+      "Dyuteronomyo",
+      "Dyuteronomyo"
+    ],
+    [
+      "Josué",
+      "Jos"
+    ],
+    [
+      "Maghuhukom",
+      "Mag"
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1 Samuel",
+      "1 Sam"
+    ],
+    [
+      "2 Samuel",
+      "2 Sam"
+    ],
+    [
+      "1 Hari",
+      "1 Hari"
+    ],
+    [
+      "2 Hari",
+      "2 Hari"
+    ],
+    [
+      "1 Kronika",
+      "1 Kronika"
+    ],
+    [
+      "2 Kronika",
+      "2 Kronika"
+    ],
+    [
+      "Esdras",
+      "Esd"
+    ],
+    [
+      "Nehemías",
+      "Neh"
+    ],
+    [
+      "Ester",
+      "Est"
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Salmo",
+      "Sal"
+    ],
+    [
+      "Panultihon",
+      "Pan"
+    ],
+    [
+      "Kaalam",
+      "Kaalam"
+    ],
+    [
+      "Awit sa mga Awit",
+      "Awit"
+    ],
+    [
+      "Isaías",
+      "Is"
+    ],
+    [
+      "Jeremías",
+      "Jer"
+    ],
+    [
+      "Pagbangotan",
+      "Pag"
+    ],
+    [
+      "Ezequiel",
+      "Ezeq"
+    ],
+    [
+      "Daniel",
+      "Dan"
+    ],
+    [
+      "Oseas",
+      "Os"
+    ],
+    [
+      "Joel",
+      "Joel"
+    ],
+    [
+      "Amós",
+      "Amós"
+    ],
+    [
+      "Abdías",
+      "Abd"
+    ],
+    [
+      "Jonás",
+      "Jon"
+    ],
+    [
+      "Miqueas",
+      "Miq"
+    ],
+    [
+      "Nahum",
+      "Nah"
+    ],
+    [
+      "Habacuc",
+      "Hab"
+    ],
+    [
+      "Sofonías",
+      "Sof"
+    ],
+    [
+      "Ageo",
+      "Ag"
+    ],
+    [
+      "Zacarías",
+      "Zac"
+    ],
+    [
+      "Malaquías",
+      "Mal"
+    ],
+    [
+      "Mateo",
+      "Mat"
+    ],
+    [
+      "Marcos",
+      "Mar"
+    ],
+    [
+      "Lucas",
+      "Luc"
+    ],
+    [
+      "Juan",
+      "Juan"
+    ],
+    [
+      "Binuhatan",
+      "Binuhatan"
+    ],
+    [
+      "Roma",
+      "Rom"
+    ],
+    [
+      "1 Corinto",
+      "1 Cor"
+    ],
+    [
+      "2 Corinto",
+      "2 Cor"
+    ],
+    [
+      "Galacia",
+      "Gal"
+    ],
+    [
+      "Éfeso",
+      "Ef"
+    ],
+    [
+      "Filipos",
+      "Fil"
+    ],
+    [
+      "Colosas",
+      "Col"
+    ],
+    [
+      "1 Tesalónica",
+      "1 Tes"
+    ],
+    [
+      "2 Tesalónica",
+      "2 Tes"
+    ],
+    [
+      "1 Timoteo",
+      "1 Tim"
+    ],
+    [
+      "2 Timoteo",
+      "2 Tim"
+    ],
+    [
+      "Tito",
+      "Tit"
+    ],
+    [
+      "Filemón",
+      "Filem"
+    ],
+    [
+      "Hebreohanon",
+      "Heb"
+    ],
+    [
+      "Jacobo",
+      "Jacobo"
+    ],
+    [
+      "1 Pedro",
+      "1 Ped"
+    ],
+    [
+      "2 Pedro",
+      "2 Ped"
+    ],
+    [
+      "1 Juan",
+      "1 Juan"
+    ],
+    [
+      "2 Juan",
+      "2 Juan"
+    ],
+    [
+      "3 Juan",
+      "3 Juan"
+    ],
+    [
+      "Judas",
+      "Jud"
+    ],
+    [
+      "Gipadayag",
+      "Gipa"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Kapitulo {1} sa {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Kapitulo {3}/{4} ({5} {6})",
+    "verse_word": "b.",
+    "status_hints": "←/→ kap.  ⇧←/→ bas.  ^⇧B/^⇧C  ^⇧F pangita  +/- font  q gawas ",
+    "book_picker_hdr_tpl": " Mga Basahon sa Biblia (↑/↓, Enter, Esc) — nakaplagan: {0}",
+    "book_row_tpl": " {0}. {1} ({2} kap.)",
+    "search_hdr_tpl": " pangita: \"{0}\" — nakaplagan: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (bahin)",
+    "search_no_results": "  Walay nakaplagan.",
+    "prompt_chapter_tpl": " Numero sa kapitulo ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Numero sa basahon o ngalan (1..{0}): ",
+    "prompt_search": " Pangita sa tibuok teksto (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Kapitulo: 1..{0}",
+    "err_book_range_tpl": "ka libro: 1..{0}",
+    "err_book_not_found": "Walay nakaplagan. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-ceb --search \"Kay gihigugma\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "pangita: \"{0}\" — nakaplagan: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (bahin)",
+    "help_text": "BibleFullSearch — Bibliya (Cebuano — Ang Biblia (PBS))\n\n  bible_search-ceb                     TUI\n  bible_search-ceb --search \"...\"      pangita\n  bible_search-ceb --state <file>      state\n  bible_search-ceb --lang-info         info\n  bible_search-ceb --help              help\n",
+    "sample_search_query": "Kay gihigugma",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Ug miingon\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Bibliya (Cebuano — Ang Biblia (PBS))",
+    "intro": "**C++20** TUI Bibliya (`ceb` — **Cebuano**, Ang Biblia (PBS)) — pangita.",
+    "embedded_desc": "**{books} ka libro, {chapters} ka kapitulo, {verses} ka bersikulo** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/ceb`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Mga Kinaiya",
+    "features": [
+      "**Bibliya**: {books} ka libro, {chapters} ka kapitulo, {verses} ka bersikulo (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**pangita (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_ceb.conf**."
+    ],
+    "sec_hotkeys": "Mga Shortcut sa Keyboard",
+    "tbl_key": "Yawe",
+    "tbl_action": "Buluhaton",
+    "tbl_alt": "Alternatibo",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Kapitulo +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "ka libro +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Numero sa kapitulo",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Numero sa basahon o ngalan",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Pangita sa tibuok teksto",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "font",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "pangita",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "gawas",
+        "—"
+      ]
+    ],
+    "zoom_note": "**font**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Pag-install sa Andam nga Bersyon",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Pagtukod gikan sa Source Code",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Pagpangita sa CLI",
+    "sec_test": "Pagpadagan sa mga Pagsulay",
+    "sec_langs": "Ubang mga Pinulongan (110 ka pinulongan)",
+    "langs_desc": "`lang/ceb` (Cebuano) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

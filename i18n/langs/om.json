@@ -1,0 +1,384 @@
+{
+  "code": "om",
+  "native_name": "Afaan Oromoo",
+  "english_name": "Oromo",
+  "translation_name": "Macaafa Qulqulluu",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-om-v1.0.0",
+  "branch": "lang/om",
+  "books": [
+    [
+      "Seera Uumamaa",
+      "Uma"
+    ],
+    [
+      "Baʼuu",
+      "Bau"
+    ],
+    [
+      "Lewwota",
+      "Lew"
+    ],
+    [
+      "Lakkoobsa",
+      "Lak"
+    ],
+    [
+      "Keessa Deebii",
+      "KeD"
+    ],
+    [
+      "Iyyaasuu",
+      "Iya"
+    ],
+    [
+      "Abbootii Murtii",
+      "AbM"
+    ],
+    [
+      "Macaafa Ruut",
+      "Rut"
+    ],
+    [
+      "1 Saamuʼeel",
+      "1Sam"
+    ],
+    [
+      "2 Saamuʼeel",
+      "2Sam"
+    ],
+    [
+      "1 Mootota",
+      "1Mot"
+    ],
+    [
+      "2 Mootota",
+      "2Mot"
+    ],
+    [
+      "1 Seenaa",
+      "1Sen"
+    ],
+    [
+      "2 Seenaa",
+      "2Sen"
+    ],
+    [
+      "Izraa",
+      "Iz"
+    ],
+    [
+      "Macaafa Nahimiiyaa",
+      "Nah"
+    ],
+    [
+      "Asteer",
+      "As"
+    ],
+    [
+      "Iyyoob",
+      "Iyo"
+    ],
+    [
+      "Faarfannaa",
+      "Far"
+    ],
+    [
+      "Fakkeenya",
+      "Fak"
+    ],
+    [
+      "Lallaba",
+      "Lal"
+    ],
+    [
+      "Macaafa Weedduu Weedduu Caalu",
+      "Wed"
+    ],
+    [
+      "Isaayyaas",
+      "Isa"
+    ],
+    [
+      "Ermiyaas",
+      "Er"
+    ],
+    [
+      "Faaruu",
+      "Faru"
+    ],
+    [
+      "Hisqiʼeel",
+      "His"
+    ],
+    [
+      "Daaniʼel",
+      "Dan"
+    ],
+    [
+      "Hooseʼaa",
+      "Hos"
+    ],
+    [
+      "Macaafa Yo'el Raajichaa",
+      "Yoe"
+    ],
+    [
+      "Amoos",
+      "Amo"
+    ],
+    [
+      "Macaafa Obaadiiyaa Raajichaa",
+      "Abd"
+    ],
+    [
+      "Yoonaas",
+      "Yon"
+    ],
+    [
+      "Macaafa Miikiyaas Raajichaa",
+      "MiK"
+    ],
+    [
+      "Macaafa Naahom Raajichaa",
+      "Naho"
+    ],
+    [
+      "Anbaaqoom",
+      "An"
+    ],
+    [
+      "Macaafa Sefaaniyaa Raajichaa",
+      "Sef"
+    ],
+    [
+      "Haagee",
+      "Hag"
+    ],
+    [
+      "Macaafa Zakaariyaas Raajichaa",
+      "Zak"
+    ],
+    [
+      "Macaafa Miilkiyaas Raajichaa",
+      "Mil"
+    ],
+    [
+      "Maatewos",
+      "Mat"
+    ],
+    [
+      "Maarqos",
+      "Mar"
+    ],
+    [
+      "Luqaas",
+      "Luq"
+    ],
+    [
+      "Wangeela Yohannis",
+      "Yoh"
+    ],
+    [
+      "Hojii",
+      "HoE"
+    ],
+    [
+      "Gara Warra Roomaa",
+      "Rom"
+    ],
+    [
+      "1 Gara Warra Qorontos",
+      "1Qor"
+    ],
+    [
+      "2 Gara Warra Qorontos",
+      "2Qor"
+    ],
+    [
+      "Galaatiyaa",
+      "Gal"
+    ],
+    [
+      "Efesoon",
+      "Efe"
+    ],
+    [
+      "Fiiliphisiyuus",
+      "Filp"
+    ],
+    [
+      "Gara Warra Qolosaayis",
+      "Qol"
+    ],
+    [
+      "1 Gara Warra Tasaloniiqee",
+      "1Tas"
+    ],
+    [
+      "2 Gara Warra Tasaloniiqee",
+      "2Tas"
+    ],
+    [
+      "1 Gara Thimotewos",
+      "1Xim"
+    ],
+    [
+      "2 Gara Thimotewos",
+      "2Xim"
+    ],
+    [
+      "Gara Tiitoos",
+      "Tit"
+    ],
+    [
+      "Fiilmoonaa",
+      "Film"
+    ],
+    [
+      "Gara Ibrootaa",
+      "Ibr"
+    ],
+    [
+      "Ergaa Yaaqoob",
+      "Yaq"
+    ],
+    [
+      "1 Ergaa Phethros",
+      "1Ph"
+    ],
+    [
+      "2 Ergaa Phethros",
+      "2Ph"
+    ],
+    [
+      "1 Ergaa Yohannis",
+      "1Yh"
+    ],
+    [
+      "2 Ergaa Yohannis",
+      "2Yh"
+    ],
+    [
+      "3 Ergaa Yohannis",
+      "3Yh"
+    ],
+    [
+      "Ergaa Yihudaa",
+      "Yhd"
+    ],
+    [
+      "Mul'ata Yohannis",
+      "Mul"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Boqonnaa {1} keessaa {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Boqonnaa {3}/{4} ({5} {6})",
+    "verse_word": "lakk.",
+    "status_hints": "←/→ boq.  ⇧←/→ kit.  ^⇧B/^⇧C  ^⇧F barbaadi  +/- qubee  q bahi ",
+    "book_picker_hdr_tpl": " Kitaabota Macaafa Qulqulluu (↑/↓, Enter, Esc) — bu'aawwan: {0}",
+    "book_row_tpl": " {0}. {1} ({2} boq.)",
+    "search_hdr_tpl": " barbaadi: \"{0}\" — bu'aawwan: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (gar-tokkee)",
+    "search_no_results": "  Bu'aan hin argamne.",
+    "prompt_chapter_tpl": " Lakkoofsa boqonnaa ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Lakkoofsa kitaabaa ykn maqaa (1..{0}): ",
+    "prompt_search": " Barbaacha barreeffama guutuu (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Boqonnaa: 1..{0}",
+    "err_book_range_tpl": "macaafota: 1..{0}",
+    "err_book_not_found": "Bu'aan hin argamne. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-om --search \"Nami isatti\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "barbaadi: \"{0}\" — bu'aawwan: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (gar-tokkee)",
+    "help_text": "BibleFullSearch — Macaafa Qulqulluu (Afaan Oromoo — Macaafa Qulqulluu)\n\n  bible_search-om                     TUI\n  bible_search-om --search \"...\"      barbaadi\n  bible_search-om --state <file>      state\n  bible_search-om --lang-info         info\n  bible_search-om --help              help\n",
+    "sample_search_query": "Nami isatti",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Achiin duuba\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Macaafa Qulqulluu (Afaan Oromoo — Macaafa Qulqulluu)",
+    "intro": "**C++20** TUI Macaafa Qulqulluu (`om` — **Afaan Oromoo**, Macaafa Qulqulluu) — barbaadi.",
+    "embedded_desc": "**{books} macaafota, {chapters} boqonnaalee, {verses} lakkoofsota** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/om`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Amaloota",
+    "features": [
+      "**Macaafa Qulqulluu**: {books} macaafota, {chapters} boqonnaalee, {verses} lakkoofsota (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**barbaadi (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_om.conf**."
+    ],
+    "sec_hotkeys": "Furtuu gabaabaa",
+    "tbl_key": "Furtuu",
+    "tbl_action": "Gocha",
+    "tbl_alt": "Filannoo biraa",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Boqonnaa +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "macaafota +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Lakkoofsa boqonnaa",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Lakkoofsa kitaabaa ykn maqaa",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Barbaacha barreeffama guutuu",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "qubee",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "barbaadi",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "bahi",
+        "—"
+      ]
+    ],
+    "zoom_note": "**qubee**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Gosa qophaa'e fe'i",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Koodii madda irraa ijaari",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Barbaacha CLI",
+    "sec_test": "Qormaata hojjechiisi",
+    "sec_langs": "Afaanota biroo (afaanota 110)",
+    "langs_desc": "`lang/om` (Afaan Oromoo) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

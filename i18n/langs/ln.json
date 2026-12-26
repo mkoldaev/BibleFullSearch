@@ -1,0 +1,384 @@
+{
+  "code": "ln",
+  "native_name": "Lingála",
+  "english_name": "Lingala",
+  "translation_name": "Biblia Lingala (2020)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-ln-v1.0.0",
+  "branch": "lang/ln",
+  "books": [
+    [
+      "Ebandeli",
+      "Ebl"
+    ],
+    [
+      "Kobima",
+      "Kob"
+    ],
+    [
+      "Levitike",
+      "Lev"
+    ],
+    [
+      "Mitango",
+      "Mit"
+    ],
+    [
+      "Deteronomi",
+      "Det"
+    ],
+    [
+      "Jozue",
+      "Joz"
+    ],
+    [
+      "Bilombe",
+      "Bil"
+    ],
+    [
+      "Rite",
+      "Rit"
+    ],
+    [
+      "1 Samuele",
+      "1Sa"
+    ],
+    [
+      "2 Samuele",
+      "2Sa"
+    ],
+    [
+      "1 Bakonzi",
+      "1Ba"
+    ],
+    [
+      "2 Bakonzi",
+      "2Ba"
+    ],
+    [
+      "1 Masolo ya Kala",
+      "1Ma"
+    ],
+    [
+      "2 Masolo ya Kala",
+      "2Ma"
+    ],
+    [
+      "Esidrasi",
+      "Esd"
+    ],
+    [
+      "Neyemi",
+      "Ne"
+    ],
+    [
+      "Ester",
+      "Es"
+    ],
+    [
+      "Yobo",
+      "Yb"
+    ],
+    [
+      "Banzembo",
+      "Nz"
+    ],
+    [
+      "Masese",
+      "Mas"
+    ],
+    [
+      "Mosakoli",
+      "Mos"
+    ],
+    [
+      "Loyembo ya Salomo",
+      "Loy"
+    ],
+    [
+      "Ezayi",
+      "Ez"
+    ],
+    [
+      "Jeremi",
+      "Je"
+    ],
+    [
+      "Bileli",
+      "Bi"
+    ],
+    [
+      "Ezekieli",
+      "Ezk"
+    ],
+    [
+      "Daniele",
+      "Da"
+    ],
+    [
+      "Oze",
+      "Oz"
+    ],
+    [
+      "Joeli",
+      "Jo"
+    ],
+    [
+      "Amosi",
+      "Am"
+    ],
+    [
+      "Abidiasi",
+      "Abd"
+    ],
+    [
+      "Yona",
+      "Yo"
+    ],
+    [
+      "Mishe",
+      "Mi"
+    ],
+    [
+      "Naumi",
+      "Na"
+    ],
+    [
+      "Abakuki",
+      "Abk"
+    ],
+    [
+      "Sofoni",
+      "So"
+    ],
+    [
+      "Aje",
+      "Aj"
+    ],
+    [
+      "Zakari",
+      "Za"
+    ],
+    [
+      "Malashi",
+      "Mal"
+    ],
+    [
+      "Matayo",
+      "Mat"
+    ],
+    [
+      "Malako",
+      "Mlk"
+    ],
+    [
+      "Luka",
+      "Lk"
+    ],
+    [
+      "Yoane",
+      "Yn"
+    ],
+    [
+      "Misala ya Bantoma",
+      "Mis"
+    ],
+    [
+      "Barome",
+      "Rm"
+    ],
+    [
+      "1 Bakolinto",
+      "1Kl"
+    ],
+    [
+      "2 Bakolinto",
+      "2Kl"
+    ],
+    [
+      "BaGalatia",
+      "Gal"
+    ],
+    [
+      "Ba-Efeso",
+      "Ef"
+    ],
+    [
+      "BaFilipi",
+      "Fil"
+    ],
+    [
+      "BaKolose",
+      "Ko"
+    ],
+    [
+      "1 Batesalonika",
+      "1Te"
+    ],
+    [
+      "2 Batesalonika",
+      "2Te"
+    ],
+    [
+      "1 Timote",
+      "1Ti"
+    ],
+    [
+      "2 Timote",
+      "2Ti"
+    ],
+    [
+      "Tito",
+      "Tt"
+    ],
+    [
+      "Filemo",
+      "Fim"
+    ],
+    [
+      "Ba-Ebre",
+      "Eb"
+    ],
+    [
+      "Jake",
+      "Ja"
+    ],
+    [
+      "1 Petelo",
+      "1Pe"
+    ],
+    [
+      "2 Petelo",
+      "2Pe"
+    ],
+    [
+      "1 Yoane",
+      "1Yn"
+    ],
+    [
+      "2 Yoane",
+      "2Yn"
+    ],
+    [
+      "3 Yoane",
+      "3Yn"
+    ],
+    [
+      "Jide",
+      "Ji"
+    ],
+    [
+      "Emoniseli",
+      "Em"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Mokapo {1} na {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Mokapo {3}/{4} ({5} {6})",
+    "verse_word": "v.",
+    "status_hints": "←/→ mok.  ⇧←/→ buk.  ^⇧B/^⇧C  ^⇧F luka  +/- makomi  q bima ",
+    "book_picker_hdr_tpl": " Babuku ya Biblia (↑/↓, Enter, Esc) — biye bizwami: {0}",
+    "book_row_tpl": " {0}. {1} ({2} mok.)",
+    "search_hdr_tpl": " luka: \"{0}\" — biye bizwami: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (ndambo)",
+    "search_no_results": "  Eloko moko te ezwami.",
+    "prompt_chapter_tpl": " Nimero ya mokapo ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Nimero ya buku to nkombo (1..{0}): ",
+    "prompt_search": " Boluki na makomi nyonso (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Mokapo: 1..{0}",
+    "err_book_range_tpl": "mikanda: 1..{0}",
+    "err_book_not_found": "Eloko moko te ezwami. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-ln --search \"Pamba te\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "luka: \"{0}\" — biye bizwami: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (ndambo)",
+    "help_text": "BibleFullSearch — Biblia (Lingála — Biblia Lingala (2020))\n\n  bible_search-ln                     TUI\n  bible_search-ln --search \"...\"      luka\n  bible_search-ln --state <file>      state\n  bible_search-ln --lang-info         info\n  bible_search-ln --help              help\n",
+    "sample_search_query": "Pamba te",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Mpe Nzambe\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Biblia (Lingála — Biblia Lingala (2020))",
+    "intro": "**C++20** TUI Biblia (`ln` — **Lingála**, Biblia Lingala (2020)) — luka.",
+    "embedded_desc": "**{books} mikanda, {chapters} mikapo, {verses} bavɛrsɛ** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/ln`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Makoki",
+    "features": [
+      "**Biblia**: {books} mikanda, {chapters} mikapo, {verses} bavɛrsɛ (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**luka (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_ln.conf**."
+    ],
+    "sec_hotkeys": "Bakle ya klavye",
+    "tbl_key": "Kle",
+    "tbl_action": "Mosala",
+    "tbl_alt": "Lolenge mosusu",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Mokapo +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "mikanda +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Nimero ya mokapo",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Nimero ya buku to nkombo",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Boluki na makomi nyonso",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "makomi",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "luka",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "bima",
+        "—"
+      ]
+    ],
+    "zoom_note": "**makomi**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Tyá verisyo oyo ebongisami",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Tonga uta na kode ya ebandeli",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Boluki na CLI",
+    "sec_test": "Sala bameki",
+    "sec_langs": "Minoko misusu (minoko 110)",
+    "langs_desc": "`lang/ln` (Lingála) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

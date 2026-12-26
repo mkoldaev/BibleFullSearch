@@ -1,0 +1,384 @@
+{
+  "code": "lo",
+  "native_name": "ພາສາລາວ",
+  "english_name": "Lao",
+  "translation_name": "ພຣະຄຳພີ (Lao Revised 2012)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-lo-v1.0.0",
+  "branch": "lang/lo",
+  "books": [
+    [
+      "ປະຖົມມະການ",
+      "ປຖກ"
+    ],
+    [
+      "ອົບພະຍົບ",
+      "ອພຍ"
+    ],
+    [
+      "ລະບຽບ^ພວກເລວີ",
+      "ລລວ"
+    ],
+    [
+      "ຈົດບັນຊີ",
+      "ຈບຊ"
+    ],
+    [
+      "ພຣະບັນຍັດສອງ",
+      "ພບຍ"
+    ],
+    [
+      "ໂຢຊວຍ",
+      "ຢຊ"
+    ],
+    [
+      "ພວກ^ຜູ້ປົກຄອງ",
+      "ຜປ"
+    ],
+    [
+      "ນາງຣຸດ",
+      "ນຣ"
+    ],
+    [
+      "1 ຊາມູເອນ",
+      "1 ຊມອ"
+    ],
+    [
+      "2 ຊາມູເອນ",
+      "2 ຊມອ"
+    ],
+    [
+      "1 ກະສັດ",
+      "1 ກສ"
+    ],
+    [
+      "2 ກະສັດ",
+      "2 ກສ"
+    ],
+    [
+      "1 ຂ່າວຄາວ",
+      "1 ຂຄ"
+    ],
+    [
+      "2 ຂ່າວຄາວ",
+      "2 ຂຄ"
+    ],
+    [
+      "ເອຊະຣາ",
+      "ອຊຣ"
+    ],
+    [
+      "ເນເຫມີຢາ",
+      "ນມຢ"
+    ],
+    [
+      "ເອສະເທີ",
+      "ອສທ"
+    ],
+    [
+      "ໂຢບ",
+      "ໂຢບ"
+    ],
+    [
+      "ເພງ^ສັນລະເສີນ",
+      "ພສສ"
+    ],
+    [
+      "ສຸພາສິດ",
+      "ສພສ"
+    ],
+    [
+      "ປັນຍາຈານ",
+      "ປຍຈ"
+    ],
+    [
+      "ຍອດເພງ",
+      "ຍພ"
+    ],
+    [
+      "ເອຊາຢາ",
+      "ອຊຢ"
+    ],
+    [
+      "ເຢເຣມີຢາ",
+      "ຢມຢ"
+    ],
+    [
+      "ເພງ^ຄໍ່າຄວນ",
+      "ພຄຄ"
+    ],
+    [
+      "ເອເຊກຽນ",
+      "ອຊກ"
+    ],
+    [
+      "ດານີເອນ",
+      "ດນອ"
+    ],
+    [
+      "ໂຮເສອາ",
+      "ຮສອ"
+    ],
+    [
+      "ໂຢເອນ",
+      "ຢອ"
+    ],
+    [
+      "ອາໂມດ",
+      "ອມ"
+    ],
+    [
+      "ໂອບາດີຢາ",
+      "ອບຢ"
+    ],
+    [
+      "ໂຢນາ",
+      "ຢນ"
+    ],
+    [
+      "ມີກາ",
+      "ມກ"
+    ],
+    [
+      "ນາຮູມ",
+      "ນຮ"
+    ],
+    [
+      "ຮາບາກຸກ",
+      "ຮບກ"
+    ],
+    [
+      "ເຊຟານີຢາ",
+      "ຊຟຢ"
+    ],
+    [
+      "ຮັກກາຍ",
+      "ຮກ"
+    ],
+    [
+      "ເຊກາຣີຢາ",
+      "ຊກຢ"
+    ],
+    [
+      "ມາລາກີ",
+      "ມລກ"
+    ],
+    [
+      "ມັດທາຍ",
+      "ມທ"
+    ],
+    [
+      "ມາຣະໂກ",
+      "ມຣກ"
+    ],
+    [
+      "ລູກາ",
+      "ລກ"
+    ],
+    [
+      "ໂຢຮັນ",
+      "ຢຮ"
+    ],
+    [
+      "ກິດຈະການ",
+      "ກຈກ"
+    ],
+    [
+      "ໂຣມ",
+      "ຣມ"
+    ],
+    [
+      "1 ໂກຣິນໂທ",
+      "1 ກຣທ"
+    ],
+    [
+      "2 ໂກຣິນໂທ",
+      "2 ກຣທ"
+    ],
+    [
+      "ຄາລາເຕຍ",
+      "ຄລຕ"
+    ],
+    [
+      "ເອເຟໂຊ",
+      "ອຟຊ"
+    ],
+    [
+      "ຟີລິບປອຍ",
+      "ຟລປ"
+    ],
+    [
+      "ໂກໂລຊາຍ",
+      "ກລຊ"
+    ],
+    [
+      "1 ເທສະໂລນິກ",
+      "1 ທສນ"
+    ],
+    [
+      "2 ເທສະໂລນິກ",
+      "2 ທສນ"
+    ],
+    [
+      "1 ຕີໂມທຽວ",
+      "1 ຕມທ"
+    ],
+    [
+      "2 ຕີໂມທຽວ",
+      "2 ຕມທ"
+    ],
+    [
+      "ຕີໂຕ",
+      "ຕຕ"
+    ],
+    [
+      "ຟີເລໂມນ",
+      "ຟລມ"
+    ],
+    [
+      "ເຮັບເຣີ",
+      "ຮຣ"
+    ],
+    [
+      "ຢາໂກໂບ",
+      "ຢກບ"
+    ],
+    [
+      "1 ເປໂຕ",
+      "1 ປຕ"
+    ],
+    [
+      "2 ເປໂຕ",
+      "2 ປຕ"
+    ],
+    [
+      "1 ໂຢຮັນ",
+      "1 ຢຮ"
+    ],
+    [
+      "2 ໂຢຮັນ",
+      "2 ຢຮ"
+    ],
+    [
+      "3 ໂຢຮັນ",
+      "3 ຢຮ"
+    ],
+    [
+      "ຢູດາ",
+      "ຢດ"
+    ],
+    [
+      "ພຣະນິມິດ",
+      "ພນມ"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — ບົດ {1} ຂອງ {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — ບົດ {3}/{4} ({5} {6})",
+    "verse_word": "ຂໍ້",
+    "status_hints": "←/→ ບົດ  ⇧←/→ ພຣະທຳ  ^⇧B/^⇧C  ^⇧F ຄົ້ນຫາ  +/- ຕົວອັກສອນ  q ອອກ ",
+    "book_picker_hdr_tpl": " ພຣະທຳໃນພຣະຄຳພີ (↑/↓, Enter, Esc) — ຜົນໄດ້ຮັບ: {0}",
+    "book_row_tpl": " {0}. {1} ({2} ບົດ)",
+    "search_hdr_tpl": " ຄົ້ນຫາ: \"{0}\" — ຜົນໄດ້ຮັບ: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (ບາງສ່ວນ)",
+    "search_no_results": "  ບໍ່ພົບຜົນໄດ້ຮັບ.",
+    "prompt_chapter_tpl": " ເລກບົດ ({0}, 1..{1}): ",
+    "prompt_book_tpl": " ເລກພຣະທຳ ຫຼື ຊື່ (1..{0}): ",
+    "prompt_search": " ຄົ້ນຫາຂໍ້ຄວາມທັງໝົດ (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "ບົດ: 1..{0}",
+    "err_book_range_tpl": "ພຣະທຳ: 1..{0}",
+    "err_book_not_found": "ບໍ່ພົບຜົນໄດ້ຮັບ. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-lo --search \"ເພາະວ່າ ພຣະເຈົ້າ\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "ຄົ້ນຫາ: \"{0}\" — ຜົນໄດ້ຮັບ: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (ບາງສ່ວນ)",
+    "help_text": "BibleFullSearch — ພຣະຄຳພີ (ພາສາລາວ — ພຣະຄຳພີ (Lao Revised 2012))\n\n  bible_search-lo                     TUI\n  bible_search-lo --search \"...\"      ຄົ້ນຫາ\n  bible_search-lo --state <file>      state\n  bible_search-lo --lang-info         info\n  bible_search-lo --help              help\n",
+    "sample_search_query": "ເພາະວ່າ ພຣະເຈົ້າ",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"ໄພສານ ແລະ\"",
+    "sample_phrase_verse": 2
+  },
+  "readme": {
+    "title": "BibleFullSearch — ພຣະຄຳພີ (ພາສາລາວ — ພຣະຄຳພີ (Lao Revised 2012))",
+    "intro": "**C++20** TUI ພຣະຄຳພີ (`lo` — **ພາສາລາວ**, ພຣະຄຳພີ (Lao Revised 2012)) — ຄົ້ນຫາ.",
+    "embedded_desc": "**{books} ພຣະທຳ, {chapters} ບົດ, {verses} ຂໍ້** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/lo`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "ຄຸນສົມບັດ",
+    "features": [
+      "**ພຣະຄຳພີ**: {books} ພຣະທຳ, {chapters} ບົດ, {verses} ຂໍ້ (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**ຄົ້ນຫາ (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_lo.conf**."
+    ],
+    "sec_hotkeys": "ປຸ່ມລັດແປ້ນພິມ",
+    "tbl_key": "ປຸ່ມ",
+    "tbl_action": "ການກະທຳ",
+    "tbl_alt": "ທາງເລືອກ",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "ບົດ +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "ພຣະທຳ +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "ເລກບົດ",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "ເລກພຣະທຳ ຫຼື ຊື່",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "ຄົ້ນຫາຂໍ້ຄວາມທັງໝົດ",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "ຕົວອັກສອນ",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "ຄົ້ນຫາ",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "ອອກ",
+        "—"
+      ]
+    ],
+    "zoom_note": "**ຕົວອັກສອນ**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "ຕິດຕັ້ງເວີຊັນສຳເລັດຮູບ",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "ສ້າງຈາກຊອສໂຄດ",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "ຄົ້ນຫາ CLI",
+    "sec_test": "ທົດສອບ",
+    "sec_langs": "ພາສາອື່ນໆ (110 ພາສາ)",
+    "langs_desc": "`lang/lo` (ພາສາລາວ) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

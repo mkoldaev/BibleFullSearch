@@ -1,0 +1,384 @@
+{
+  "code": "cy",
+  "native_name": "Cymraeg",
+  "english_name": "Welsh",
+  "translation_name": "Beibl Cymraeg (2015)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-cy-v1.0.0",
+  "branch": "lang/cy",
+  "books": [
+    [
+      "Genesis",
+      "Gen"
+    ],
+    [
+      "Exodus",
+      "Ex"
+    ],
+    [
+      "Lefiticus",
+      "Lef"
+    ],
+    [
+      "Numeri",
+      "Num"
+    ],
+    [
+      "Deuteronomium",
+      "Deut"
+    ],
+    [
+      "Josua",
+      "Jos"
+    ],
+    [
+      "Barnwyr",
+      "Barn"
+    ],
+    [
+      "Ruth",
+      "Ruth"
+    ],
+    [
+      "1 Samuel",
+      "1 Sam"
+    ],
+    [
+      "2 Samuel",
+      "2 Sam"
+    ],
+    [
+      "1 Brenhinoedd",
+      "1 Bren"
+    ],
+    [
+      "2 Brenhinoedd",
+      "2 Bren"
+    ],
+    [
+      "1 Cronicl",
+      "1 Cron"
+    ],
+    [
+      "2 Cronicl",
+      "2 Cron"
+    ],
+    [
+      "Esra",
+      "Esra"
+    ],
+    [
+      "Nehemeia",
+      "Neh"
+    ],
+    [
+      "Esther",
+      "Est"
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Salmau",
+      "Salm"
+    ],
+    [
+      "Diarhebion",
+      "Diar"
+    ],
+    [
+      "Pregethwr",
+      "Preg"
+    ],
+    [
+      "Caniad Solomon",
+      "Can"
+    ],
+    [
+      "Eseia",
+      "Esa"
+    ],
+    [
+      "Jeremeia",
+      "Jer"
+    ],
+    [
+      "Galarnad",
+      "Galar"
+    ],
+    [
+      "Eseciel",
+      "Esec"
+    ],
+    [
+      "Daniel",
+      "Dan"
+    ],
+    [
+      "Hosea",
+      "Hos"
+    ],
+    [
+      "Joel",
+      "Joel"
+    ],
+    [
+      "Amos",
+      "Am"
+    ],
+    [
+      "Obadeia",
+      "Ob"
+    ],
+    [
+      "Jona",
+      "Jon"
+    ],
+    [
+      "Micha",
+      "Mic"
+    ],
+    [
+      "Nahum",
+      "Nah"
+    ],
+    [
+      "Habacuc",
+      "Hab"
+    ],
+    [
+      "Seffaneia",
+      "Seff"
+    ],
+    [
+      "Haggai",
+      "Hag"
+    ],
+    [
+      "Sechareia",
+      "Sech"
+    ],
+    [
+      "Malachi",
+      "Mal"
+    ],
+    [
+      "Mathew",
+      "Mathew"
+    ],
+    [
+      "Marc",
+      "Marc"
+    ],
+    [
+      "Luc",
+      "Luc"
+    ],
+    [
+      "Ioan",
+      "Ioan"
+    ],
+    [
+      "Actau",
+      "Act"
+    ],
+    [
+      "Rhufeiniaid",
+      "Rhuf"
+    ],
+    [
+      "1 Corinthiaid",
+      "1 Cor"
+    ],
+    [
+      "2 Corinthiaid",
+      "2 Cor"
+    ],
+    [
+      "Galatiaid",
+      "Gal"
+    ],
+    [
+      "Effesiaid",
+      "Eff"
+    ],
+    [
+      "Philipiaid",
+      "Phil"
+    ],
+    [
+      "Colosiaid",
+      "Col"
+    ],
+    [
+      "1 Thesaloniaid",
+      "1 Thes"
+    ],
+    [
+      "2 Thesaloniaid",
+      "2 Thes"
+    ],
+    [
+      "1 Timotheus",
+      "1 Tim"
+    ],
+    [
+      "2 Timotheus",
+      "2 Tim"
+    ],
+    [
+      "Titus",
+      "Titus"
+    ],
+    [
+      "Philemon",
+      "Philem"
+    ],
+    [
+      "Hebreaid",
+      "Heb"
+    ],
+    [
+      "Iago",
+      "Iag"
+    ],
+    [
+      "1 Pedr",
+      "1 Ped"
+    ],
+    [
+      "2 Pedr",
+      "2 Ped"
+    ],
+    [
+      "1 Ioan",
+      "1 Ioan"
+    ],
+    [
+      "2 Ioan",
+      "2 Ioan"
+    ],
+    [
+      "3 Ioan",
+      "3 Ioan"
+    ],
+    [
+      "Jwdas",
+      "Jwd"
+    ],
+    [
+      "Datguddiad",
+      "Dat"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Pennod {1} o {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Pennod {3}/{4} ({5} {6})",
+    "verse_word": "adn.",
+    "status_hints": "←/→ pen.  ⇧←/→ ll.  ^⇧B/^⇧C  ^⇧F chwilio  +/- ffont  q gadael ",
+    "book_picker_hdr_tpl": " Llyfrau'r Beibl (↑/↓, Enter, Esc) — canlyniadau: {0}",
+    "book_row_tpl": " {0}. {1} ({2} pen.)",
+    "search_hdr_tpl": " chwilio: \"{0}\" — canlyniadau: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (rhannol)",
+    "search_no_results": "  Dim canlyniadau.",
+    "prompt_chapter_tpl": " Rhif pennod ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Rhif llyfr neu enw (1..{0}): ",
+    "prompt_search": " Chwilio testun llawn (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Pennod: 1..{0}",
+    "err_book_range_tpl": "o lyfrau: 1..{0}",
+    "err_book_not_found": "Dim canlyniadau. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-cy --search \"Ydy mae\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "chwilio: \"{0}\" — canlyniadau: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (rhannol)",
+    "help_text": "BibleFullSearch — Y Beibl (Cymraeg — Beibl Cymraeg (2015))\n\n  bible_search-cy                     TUI\n  bible_search-cy --search \"...\"      chwilio\n  bible_search-cy --state <file>      state\n  bible_search-cy --lang-info         info\n  bible_search-cy --help              help\n",
+    "sample_search_query": "Ydy mae",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"A dwedodd\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Y Beibl (Cymraeg — Beibl Cymraeg (2015))",
+    "intro": "**C++20** TUI Y Beibl (`cy` — **Cymraeg**, Beibl Cymraeg (2015)) — chwilio.",
+    "embedded_desc": "**{books} o lyfrau, {chapters} o benodau, {verses} o adnodau** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/cy`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Nodweddion",
+    "features": [
+      "**Y Beibl**: {books} o lyfrau, {chapters} o benodau, {verses} o adnodau (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**chwilio (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_cy.conf**."
+    ],
+    "sec_hotkeys": "Llwybrau byr bysellfwrdd",
+    "tbl_key": "Bysell",
+    "tbl_action": "Gweithred",
+    "tbl_alt": "Dewis arall",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Pennod +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "o lyfrau +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Rhif pennod",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Rhif llyfr neu enw",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Chwilio testun llawn",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "ffont",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "chwilio",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "gadael",
+        "—"
+      ]
+    ],
+    "zoom_note": "**ffont**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Gosod fersiwn barod",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Adeiladu o'r cod ffynhonnell",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Chwilio CLI",
+    "sec_test": "Rhedeg profion",
+    "sec_langs": "Ieithoedd eraill (110 iaith)",
+    "langs_desc": "`lang/cy` (Cymraeg) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

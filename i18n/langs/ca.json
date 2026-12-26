@@ -1,0 +1,384 @@
+{
+  "code": "ca",
+  "native_name": "Català",
+  "english_name": "Catalan",
+  "translation_name": "Bíblia Catalana Interconfessional",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-ca-v1.0.0",
+  "branch": "lang/ca",
+  "books": [
+    [
+      "Gènesi",
+      "Gènesi"
+    ],
+    [
+      "Èxode",
+      "Èxode"
+    ],
+    [
+      "Levític",
+      "Levític"
+    ],
+    [
+      "Nombres",
+      "Nombres"
+    ],
+    [
+      "Deuteronomi",
+      "Deuteronomi"
+    ],
+    [
+      "Josuè",
+      "Josuè"
+    ],
+    [
+      "Jutges",
+      "Jutges"
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1 Samuel",
+      "1 Samuel"
+    ],
+    [
+      "2 Samuel",
+      "2 Samuel"
+    ],
+    [
+      "1 Reis",
+      "1 Re"
+    ],
+    [
+      "2 Reis",
+      "2 Re"
+    ],
+    [
+      "1 Cròniques",
+      "1 Cròniques"
+    ],
+    [
+      "2 Cròniques",
+      "2 Cròniques"
+    ],
+    [
+      "Esdres",
+      "Esdres"
+    ],
+    [
+      "Nehemies",
+      "Nehemies"
+    ],
+    [
+      "Ester",
+      "Ester"
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Salms",
+      "Salms"
+    ],
+    [
+      "Proverbis",
+      "Proverbis"
+    ],
+    [
+      "Cohèlet",
+      "Cohèlet"
+    ],
+    [
+      "Càntic dels Càntics",
+      "Càntic dels Càntics"
+    ],
+    [
+      "Isaïes",
+      "Isaïes"
+    ],
+    [
+      "Jeremies",
+      "Jeremies"
+    ],
+    [
+      "Lamentacions",
+      "Lamentacions"
+    ],
+    [
+      "Ezequiel",
+      "Ezequiel"
+    ],
+    [
+      "Daniel",
+      "Daniel"
+    ],
+    [
+      "Osees",
+      "Osees"
+    ],
+    [
+      "Joel",
+      "Joel"
+    ],
+    [
+      "Amós",
+      "Amós"
+    ],
+    [
+      "Abdies",
+      "Abdies"
+    ],
+    [
+      "Jonàs",
+      "Jonàs"
+    ],
+    [
+      "Miquees",
+      "Miquees"
+    ],
+    [
+      "Nahum",
+      "Nahum"
+    ],
+    [
+      "Habacuc",
+      "Habacuc"
+    ],
+    [
+      "Sofonies",
+      "Sofonies"
+    ],
+    [
+      "Ageu",
+      "Ageu"
+    ],
+    [
+      "Zacaries",
+      "Zacaries"
+    ],
+    [
+      "Malaquies",
+      "Malaquies"
+    ],
+    [
+      "Mateu",
+      "Mateu"
+    ],
+    [
+      "Marc",
+      "Marc"
+    ],
+    [
+      "Lluc",
+      "Lc"
+    ],
+    [
+      "Joan",
+      "Jn"
+    ],
+    [
+      "Fets",
+      "Ac"
+    ],
+    [
+      "Romans",
+      "Romans"
+    ],
+    [
+      "1 Corintis",
+      "1 Corintis"
+    ],
+    [
+      "2 Corintis",
+      "2 Corintis"
+    ],
+    [
+      "Gàlates",
+      "Gàlates"
+    ],
+    [
+      "Efesis",
+      "Efesis"
+    ],
+    [
+      "Filipencs",
+      "Filipencs"
+    ],
+    [
+      "Colossencs",
+      "Colossencs"
+    ],
+    [
+      "1 Tessalonicencs",
+      "1 Tessalonicencs"
+    ],
+    [
+      "2 Tessalonicencs",
+      "2 Tessalonicencs"
+    ],
+    [
+      "1 Timoteu",
+      "1 Timoteu"
+    ],
+    [
+      "2 Timoteu",
+      "2 Timoteu"
+    ],
+    [
+      "Titus",
+      "Titus"
+    ],
+    [
+      "Filemó",
+      "Filemó"
+    ],
+    [
+      "Hebreus",
+      "Hebreus"
+    ],
+    [
+      "Jaume",
+      "Jaume"
+    ],
+    [
+      "1 Pere",
+      "1 Pere"
+    ],
+    [
+      "2 Pere",
+      "2 Pere"
+    ],
+    [
+      "1 Joan",
+      "1 Joan"
+    ],
+    [
+      "2 Joan",
+      "2 Joan"
+    ],
+    [
+      "3 Joan",
+      "3 Joan"
+    ],
+    [
+      "Judes",
+      "Judes"
+    ],
+    [
+      "Apocalipsi",
+      "Apocalipsi"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Capítol {1} de {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Capítol {3}/{4} ({5} {6})",
+    "verse_word": "v.",
+    "status_hints": "←/→ cap.  ⇧←/→ ll.  ^⇧B/^⇧C  ^⇧F cerca  +/- lletra  q surt ",
+    "book_picker_hdr_tpl": " Llibres de la Bíblia (↑/↓, Enter, Esc) — coincidències: {0}",
+    "book_row_tpl": " {0}. {1} ({2} cap.)",
+    "search_hdr_tpl": " cerca: \"{0}\" — coincidències: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (parcial)",
+    "search_no_results": "  Cap coincidència trobada.",
+    "prompt_chapter_tpl": " Número de capítol ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Número de llibre o nom (1..{0}): ",
+    "prompt_search": " Cerca de text complet (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Capítol: 1..{0}",
+    "err_book_range_tpl": "llibres: 1..{0}",
+    "err_book_not_found": "Cap coincidència trobada. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-ca --search \"Déu ha\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "cerca: \"{0}\" — coincidències: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (parcial)",
+    "help_text": "BibleFullSearch — Bíblia (Català — Bíblia Catalana Interconfessional)\n\n  bible_search-ca                     TUI\n  bible_search-ca --search \"...\"      cerca\n  bible_search-ca --state <file>      state\n  bible_search-ca --lang-info         info\n  bible_search-ca --help              help\n",
+    "sample_search_query": "Déu ha",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Déu digué\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Bíblia (Català — Bíblia Catalana Interconfessional)",
+    "intro": "**C++20** TUI Bíblia (`ca` — **Català**, Bíblia Catalana Interconfessional) — cerca.",
+    "embedded_desc": "**{books} llibres, {chapters} capítols, {verses} versets** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/ca`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Característiques",
+    "features": [
+      "**Bíblia**: {books} llibres, {chapters} capítols, {verses} versets (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**cerca (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_ca.conf**."
+    ],
+    "sec_hotkeys": "Dreceres de teclat",
+    "tbl_key": "Tecla",
+    "tbl_action": "Acció",
+    "tbl_alt": "Alternativa",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Capítol +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "llibres +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Número de capítol",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Número de llibre o nom",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Cerca de text complet",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "lletra",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "cerca",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "surt",
+        "—"
+      ]
+    ],
+    "zoom_note": "**lletra**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Instal·lació de la versió compilada",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Compilació des del codi font",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Cerca per CLI",
+    "sec_test": "Execució de proves",
+    "sec_langs": "Altres idiomes (110 idiomes)",
+    "langs_desc": "`lang/ca` (Català) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

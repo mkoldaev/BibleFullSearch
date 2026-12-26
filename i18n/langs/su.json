@@ -1,0 +1,384 @@
+{
+  "code": "su",
+  "native_name": "Basa Sunda",
+  "english_name": "Sundanese",
+  "translation_name": "Kitab Suci (LAI)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-su-v1.0.0",
+  "branch": "lang/su",
+  "books": [
+    [
+      "Kajadian",
+      "Kaj."
+    ],
+    [
+      "Budalan",
+      "Bud."
+    ],
+    [
+      "Imamat",
+      "Ima."
+    ],
+    [
+      "Bilangan",
+      "Bil."
+    ],
+    [
+      "Pamindo",
+      "Pam."
+    ],
+    [
+      "Yosua",
+      "Yos."
+    ],
+    [
+      "Hakim-Hakim",
+      "Hak."
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1 Samuel",
+      "1Sam."
+    ],
+    [
+      "2 Samuel",
+      "2Sam."
+    ],
+    [
+      "1 Raja-Raja",
+      "1Rja."
+    ],
+    [
+      "2 Raja-Raja",
+      "2Rja."
+    ],
+    [
+      "1 Babad",
+      "1Bab."
+    ],
+    [
+      "2 Babad",
+      "2Bab."
+    ],
+    [
+      "Esra",
+      "Esra"
+    ],
+    [
+      "Nehemia",
+      "Neh."
+    ],
+    [
+      "Ester",
+      "Est."
+    ],
+    [
+      "Ayub",
+      "Ayub"
+    ],
+    [
+      "Jabur",
+      "Jab."
+    ],
+    [
+      "Siloka",
+      "Sil."
+    ],
+    [
+      "Pandita",
+      "Pan."
+    ],
+    [
+      "Kidung Agung",
+      "Kid."
+    ],
+    [
+      "Yesaya",
+      "Yes."
+    ],
+    [
+      "Yermia",
+      "Yer."
+    ],
+    [
+      "Tangis Yermia",
+      "Tangis"
+    ],
+    [
+      "Yeheskel",
+      "Yeh."
+    ],
+    [
+      "Daniel",
+      "Dan."
+    ],
+    [
+      "Hosea",
+      "Hos."
+    ],
+    [
+      "Yoel",
+      "Yoel"
+    ],
+    [
+      "Amos",
+      "Amos"
+    ],
+    [
+      "Obaja",
+      "Oba."
+    ],
+    [
+      "Yunus",
+      "Yun."
+    ],
+    [
+      "Mika",
+      "Mika"
+    ],
+    [
+      "Nahum",
+      "Nah."
+    ],
+    [
+      "Habakuk",
+      "Hab."
+    ],
+    [
+      "Sepanya",
+      "Sep."
+    ],
+    [
+      "Hagai",
+      "Hag."
+    ],
+    [
+      "Jakaria",
+      "Jak."
+    ],
+    [
+      "Malaki",
+      "Mal."
+    ],
+    [
+      "Mateus",
+      "Mat."
+    ],
+    [
+      "Markus",
+      "Mar."
+    ],
+    [
+      "Lukas",
+      "Luk."
+    ],
+    [
+      "Yohanes",
+      "Yoh."
+    ],
+    [
+      "Rasul-Rasul",
+      "Ras."
+    ],
+    [
+      "Rum",
+      "Rum"
+    ],
+    [
+      "1 Korinta",
+      "1Kor."
+    ],
+    [
+      "2 Korinta",
+      "2Kor."
+    ],
+    [
+      "Galata",
+      "Gal."
+    ],
+    [
+      "Epesus",
+      "Epe."
+    ],
+    [
+      "Pilipi",
+      "Pil."
+    ],
+    [
+      "Kolosa",
+      "Kol."
+    ],
+    [
+      "1 Tesalonika",
+      "1Tes."
+    ],
+    [
+      "2 Tesalonika",
+      "2Tes."
+    ],
+    [
+      "1 Timoteus",
+      "1Tim."
+    ],
+    [
+      "2 Timoteus",
+      "2Tim."
+    ],
+    [
+      "Titus",
+      "Tit."
+    ],
+    [
+      "Pilemo",
+      "Pilm."
+    ],
+    [
+      "Ibrani",
+      "Ibr."
+    ],
+    [
+      "Yakobus",
+      "Yak."
+    ],
+    [
+      "1 Petrus",
+      "1Pet."
+    ],
+    [
+      "2 Petrus",
+      "2Pet."
+    ],
+    [
+      "1 Yohanes",
+      "1Yoh."
+    ],
+    [
+      "2 Yohanes",
+      "2Yoh."
+    ],
+    [
+      "3 Yohanes",
+      "3Yoh."
+    ],
+    [
+      "Yudas",
+      "Yud."
+    ],
+    [
+      "Wahyu",
+      "Wahyu"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Pasal {1} tina {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Pasal {3}/{4} ({5} {6})",
+    "verse_word": "ay.",
+    "status_hints": "←/→ psl.  ⇧←/→ ktb.  ^⇧B/^⇧C  ^⇧F téang  +/- aksara  q kaluar ",
+    "book_picker_hdr_tpl": " Kitab-kitab Alkitab (↑/↓, Enter, Esc) — hasil: {0}",
+    "book_row_tpl": " {0}. {1} ({2} psl.)",
+    "search_hdr_tpl": " téang: \"{0}\" — hasil: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (sabagian)",
+    "search_no_results": "  Taya hasil nu kapanggih.",
+    "prompt_chapter_tpl": " Nomer pasal ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Nomer kitab atawa ngaran (1..{0}): ",
+    "prompt_search": " Pamilarian téks lengkep (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Pasal: 1..{0}",
+    "err_book_range_tpl": "kitab: 1..{0}",
+    "err_book_not_found": "Taya hasil nu kapanggih. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-su --search \"Karana kacida\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "téang: \"{0}\" — hasil: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (sabagian)",
+    "help_text": "BibleFullSearch — Kitab Suci (Basa Sunda — Kitab Suci (LAI))\n\n  bible_search-su                     TUI\n  bible_search-su --search \"...\"      téang\n  bible_search-su --state <file>      state\n  bible_search-su --lang-info         info\n  bible_search-su --help              help\n",
+    "sample_search_query": "Karana kacida",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Lajeng Allah\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Kitab Suci (Basa Sunda — Kitab Suci (LAI))",
+    "intro": "**C++20** TUI Kitab Suci (`su` — **Basa Sunda**, Kitab Suci (LAI)) — téang.",
+    "embedded_desc": "**{books} kitab, {chapters} pasal, {verses} ayat** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/su`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Fitur",
+    "features": [
+      "**Kitab Suci**: {books} kitab, {chapters} pasal, {verses} ayat (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**téang (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_su.conf**."
+    ],
+    "sec_hotkeys": "Pintasan Papan Ketik",
+    "tbl_key": "Tombol",
+    "tbl_action": "Tindakan",
+    "tbl_alt": "Alternatif",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Pasal +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "kitab +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Nomer pasal",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Nomer kitab atawa ngaran",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Pamilarian téks lengkep",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "aksara",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "téang",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "kaluar",
+        "—"
+      ]
+    ],
+    "zoom_note": "**aksara**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Pasang Rilis Siap Paké",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Kompilasi tina Kode Sumber",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Pamilarian CLI",
+    "sec_test": "Ngalakukeun Tés",
+    "sec_langs": "Basa Séjénna (110 basa)",
+    "langs_desc": "`lang/su` (Basa Sunda) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

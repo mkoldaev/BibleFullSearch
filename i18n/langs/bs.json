@@ -1,0 +1,384 @@
+{
+  "code": "bs",
+  "native_name": "Bosanski",
+  "english_name": "Bosnian",
+  "translation_name": "Biblija (Bosanski)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-bs-v1.0.0",
+  "branch": "lang/bs",
+  "books": [
+    [
+      "Postanak",
+      "Post"
+    ],
+    [
+      "Izlazak",
+      "Izl"
+    ],
+    [
+      "Lev. zakon",
+      "Lev"
+    ],
+    [
+      "Brojevi",
+      "Br"
+    ],
+    [
+      "Pon. zakon",
+      "Pnz"
+    ],
+    [
+      "Jošua",
+      "Jš"
+    ],
+    [
+      "Suci",
+      "Suci"
+    ],
+    [
+      "Ruta",
+      "Rut"
+    ],
+    [
+      "1. Samuelova",
+      "1 Sam"
+    ],
+    [
+      "2. Samuelova",
+      "2 Sam"
+    ],
+    [
+      "1. Kraljeva",
+      "1 Kr"
+    ],
+    [
+      "2. Kraljeva",
+      "2 Kr"
+    ],
+    [
+      "1. Ljetopis",
+      "1 Ljet"
+    ],
+    [
+      "2. Ljetopis",
+      "2 Ljet"
+    ],
+    [
+      "Ezra",
+      "Ezr"
+    ],
+    [
+      "Nehemija",
+      "Neh"
+    ],
+    [
+      "Estera",
+      "Est"
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Psalmi",
+      "Ps"
+    ],
+    [
+      "Izreke",
+      "Izr"
+    ],
+    [
+      "Propovjednik",
+      "Prop"
+    ],
+    [
+      "Pjesma",
+      "Pj"
+    ],
+    [
+      "Izaija",
+      "Iz"
+    ],
+    [
+      "Jeremija",
+      "Jr"
+    ],
+    [
+      "Tužaljke",
+      "Tuž"
+    ],
+    [
+      "Ezekiel",
+      "Ez"
+    ],
+    [
+      "Daniel",
+      "Dn"
+    ],
+    [
+      "Hošea",
+      "Hoš"
+    ],
+    [
+      "Joel",
+      "Jl"
+    ],
+    [
+      "Amos",
+      "Am"
+    ],
+    [
+      "Obadija",
+      "Ob"
+    ],
+    [
+      "Jona",
+      "Jon"
+    ],
+    [
+      "Mihej",
+      "Mih"
+    ],
+    [
+      "Nahum",
+      "Nah"
+    ],
+    [
+      "Habakuk",
+      "Hab"
+    ],
+    [
+      "Sefanja",
+      "Sef"
+    ],
+    [
+      "Hagaj",
+      "Hag"
+    ],
+    [
+      "Zaharija",
+      "Zah"
+    ],
+    [
+      "Malahija",
+      "Mal"
+    ],
+    [
+      "Matej",
+      "Mt"
+    ],
+    [
+      "Marko",
+      "Mk"
+    ],
+    [
+      "Luka",
+      "Lk"
+    ],
+    [
+      "Ivan",
+      "Iv"
+    ],
+    [
+      "Djela",
+      "Dj"
+    ],
+    [
+      "Rimljanima",
+      "Rim"
+    ],
+    [
+      "1. Korinćanima",
+      "1 Kor"
+    ],
+    [
+      "2. Korinćanima",
+      "2 Kor"
+    ],
+    [
+      "Galaćanima",
+      "Gal"
+    ],
+    [
+      "Efežanima",
+      "Ef"
+    ],
+    [
+      "Filipljanima",
+      "Fil"
+    ],
+    [
+      "Kološanima",
+      "Kol"
+    ],
+    [
+      "1. Solunjanima",
+      "1 Sol"
+    ],
+    [
+      "2. Solunjanima",
+      "2 Sol"
+    ],
+    [
+      "1. Timoteju",
+      "1 Tim"
+    ],
+    [
+      "2. Timoteju",
+      "2 Tim"
+    ],
+    [
+      "Titu",
+      "Tit"
+    ],
+    [
+      "Filemonu",
+      "Flm"
+    ],
+    [
+      "Jevrejima",
+      "Heb"
+    ],
+    [
+      "Jakovljevo",
+      "Jak"
+    ],
+    [
+      "1. Kefino",
+      "1 Kf"
+    ],
+    [
+      "2. Kefino",
+      "2 Kf"
+    ],
+    [
+      "1. Ivanovo",
+      "1 Iv"
+    ],
+    [
+      "2. Ivanovo",
+      "2 Iv"
+    ],
+    [
+      "3. Ivanovo",
+      "3 Iv"
+    ],
+    [
+      "Judino",
+      "Jd"
+    ],
+    [
+      "Otkrovenje",
+      "Otk"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Poglavlje {1} od {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Poglavlje {3}/{4} ({5} {6})",
+    "verse_word": "stih",
+    "status_hints": "←/→ pogl.  ⇧←/→ knj.  ^⇧B/^⇧C  ^⇧F pretraga  +/- font  q izlaz ",
+    "book_picker_hdr_tpl": " Knjige Biblije (↑/↓, Enter, Esc) — rezultata: {0}",
+    "book_row_tpl": " {0}. {1} ({2} pogl.)",
+    "search_hdr_tpl": " pretraga: \"{0}\" — rezultata: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (djelimično)",
+    "search_no_results": "  Nema rezultata.",
+    "prompt_chapter_tpl": " Broj poglavlja ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Broj knjige ili naziv (1..{0}): ",
+    "prompt_search": " Pretraga cijelog teksta (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Poglavlje: 1..{0}",
+    "err_book_range_tpl": "knjiga: 1..{0}",
+    "err_book_not_found": "Nema rezultata. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-bs --search \"Bog toliko\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "pretraga: \"{0}\" — rezultata: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (djelimično)",
+    "help_text": "BibleFullSearch — Biblija (Bosanski — Biblija (Bosanski))\n\n  bible_search-bs                     TUI\n  bible_search-bs --search \"...\"      pretraga\n  bible_search-bs --state <file>      state\n  bible_search-bs --lang-info         info\n  bible_search-bs --help              help\n",
+    "sample_search_query": "Bog toliko",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"I Bog\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Biblija (Bosanski — Biblija (Bosanski))",
+    "intro": "**C++20** TUI Biblija (`bs` — **Bosanski**, Biblija (Bosanski)) — pretraga.",
+    "embedded_desc": "**{books} knjiga, {chapters} poglavlja, {verses} stihova** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/bs`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Mogućnosti",
+    "features": [
+      "**Biblija**: {books} knjiga, {chapters} poglavlja, {verses} stihova (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**pretraga (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_bs.conf**."
+    ],
+    "sec_hotkeys": "Prečice na tastaturi",
+    "tbl_key": "Prečica",
+    "tbl_action": "Radnja",
+    "tbl_alt": "Alternativa",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Poglavlje +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "knjiga +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Broj poglavlja",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Broj knjige ili naziv",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Pretraga cijelog teksta",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "font",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "pretraga",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "izlaz",
+        "—"
+      ]
+    ],
+    "zoom_note": "**font**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Instalacija gotovog izdanja",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Izgradnja iz izvornog koda",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "CLI pretraga",
+    "sec_test": "Pokretanje testova",
+    "sec_langs": "Ostali jezici (110 jezika)",
+    "langs_desc": "`lang/bs` (Bosanski) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "code": "ga",
+  "native_name": "Gaeilge",
+  "english_name": "Irish",
+  "translation_name": "An Bíobla Naofa (1817)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-ga-v1.0.0",
+  "branch": "lang/ga",
+  "books": [
+    [
+      "Geineasas",
+      "Gei"
+    ],
+    [
+      "Eaxodus",
+      "Eax"
+    ],
+    [
+      "Lebhiticus",
+      "Lebhiticus"
+    ],
+    [
+      "Uibhreacha",
+      "Uibhreacha"
+    ],
+    [
+      "Deotranaimí",
+      "Deo"
+    ],
+    [
+      "Iosua",
+      "Iosua"
+    ],
+    [
+      "Breitheamhuin",
+      "Bre"
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1 Samúéil",
+      "1 Sam"
+    ],
+    [
+      "2 Samúéil",
+      "2 Sam"
+    ],
+    [
+      "1 Ríthe",
+      "1 Riogh"
+    ],
+    [
+      "2 Ríthe",
+      "2 Riogh"
+    ],
+    [
+      "1 Croinicí",
+      "1 Croinic"
+    ],
+    [
+      "2 Croinicí",
+      "2 Croinic"
+    ],
+    [
+      "Eazrá",
+      "Eaz"
+    ],
+    [
+      "Nehemia",
+      "Nehemia"
+    ],
+    [
+      "Ester",
+      "Ester"
+    ],
+    [
+      "Iób",
+      "Iób"
+    ],
+    [
+      "Salm",
+      "Ps"
+    ],
+    [
+      "Seanfhocal",
+      "Sea"
+    ],
+    [
+      "Cóheilit",
+      "Cóh"
+    ],
+    [
+      "Caintic Sholaimh",
+      "Caintic"
+    ],
+    [
+      "Isaiah",
+      "Isaiah"
+    ],
+    [
+      "Ieremiah",
+      "Ieremiah"
+    ],
+    [
+      "Leabhar na n-Olagón",
+      "Ola"
+    ],
+    [
+      "Eizicéil",
+      "Eiz"
+    ],
+    [
+      "Daniel",
+      "Daniel"
+    ],
+    [
+      "Hosea",
+      "Hosea"
+    ],
+    [
+      "Ioel",
+      "Ioel"
+    ],
+    [
+      "Amos",
+      "Amos"
+    ],
+    [
+      "Obadiah",
+      "Oba"
+    ],
+    [
+      "Ióna",
+      "Ión"
+    ],
+    [
+      "Micah",
+      "Micah"
+    ],
+    [
+      "Nahum",
+      "Nah"
+    ],
+    [
+      "Habaccuc",
+      "Hab"
+    ],
+    [
+      "Sephaniah",
+      "Seph."
+    ],
+    [
+      "Hag",
+      "Hag"
+    ],
+    [
+      "Sechariah",
+      "Sech."
+    ],
+    [
+      "Malachi",
+      "Mal"
+    ],
+    [
+      "Matha",
+      "Mait."
+    ],
+    [
+      "Marcus",
+      "Mar"
+    ],
+    [
+      "Lúcás",
+      "Lúc"
+    ],
+    [
+      "Eoin",
+      "Eoin"
+    ],
+    [
+      "Gníomhartha",
+      "Gní"
+    ],
+    [
+      "Rómhánaigh",
+      "Róm"
+    ],
+    [
+      "1 Corantaigh",
+      "1Co"
+    ],
+    [
+      "2 Corantaigh",
+      "2Co"
+    ],
+    [
+      "Galataigh",
+      "Gal"
+    ],
+    [
+      "Eifisigh",
+      "Eif"
+    ],
+    [
+      "Filipigh",
+      "Fil"
+    ],
+    [
+      "Colosaigh",
+      "Col"
+    ],
+    [
+      "1 Teasalónaigh",
+      "1Te"
+    ],
+    [
+      "2 Teasalónaigh",
+      "2Te"
+    ],
+    [
+      "1 Tiomóid",
+      "1Ti"
+    ],
+    [
+      "2 Tiomóid",
+      "2Ti"
+    ],
+    [
+      "Títeas",
+      "Tít"
+    ],
+    [
+      "Filéamón",
+      "Fil"
+    ],
+    [
+      "Eabhraigh",
+      "Eab"
+    ],
+    [
+      "Séamas",
+      "Séa"
+    ],
+    [
+      "1 Peadar",
+      "1Pe"
+    ],
+    [
+      "2 Peadar",
+      "2Pe"
+    ],
+    [
+      "1 Eoin",
+      "1 Eoin"
+    ],
+    [
+      "2 Eoin",
+      "2 Eoin"
+    ],
+    [
+      "3 Eoin",
+      "3 Eoin"
+    ],
+    [
+      "Iúd",
+      "Iúd"
+    ],
+    [
+      "Apacailipsis",
+      "Tais"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Caibidil {1} de {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Caibidil {3}/{4} ({5} {6})",
+    "verse_word": "v.",
+    "status_hints": "←/→ caib.  ⇧←/→ leab.  ^⇧B/^⇧C  ^⇧F cuardaigh  +/- cló  q scoir ",
+    "book_picker_hdr_tpl": " Leabhair an Bhíobla (↑/↓, Enter, Esc) — torthaí: {0}",
+    "book_row_tpl": " {0}. {1} ({2} caib.)",
+    "search_hdr_tpl": " cuardaigh: \"{0}\" — torthaí: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (páirteach)",
+    "search_no_results": "  Níor aimsíodh aon torthaí.",
+    "prompt_chapter_tpl": " Uimhir chaibidle ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Uimhir leabhair nó ainm (1..{0}): ",
+    "prompt_search": " Cuardach téacs iomláin (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Caibidil: 1..{0}",
+    "err_book_range_tpl": "leabhar: 1..{0}",
+    "err_book_not_found": "Níor aimsíodh aon torthaí. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-ga --search \"Oír is\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "cuardaigh: \"{0}\" — torthaí: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (páirteach)",
+    "help_text": "BibleFullSearch — An Bíobla (Gaeilge — An Bíobla Naofa (1817))\n\n  bible_search-ga                     TUI\n  bible_search-ga --search \"...\"      cuardaigh\n  bible_search-ga --state <file>      state\n  bible_search-ga --lang-info         info\n  bible_search-ga --help              help\n",
+    "sample_search_query": "Oír is",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Agus a\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — An Bíobla (Gaeilge — An Bíobla Naofa (1817))",
+    "intro": "**C++20** TUI An Bíobla (`ga` — **Gaeilge**, An Bíobla Naofa (1817)) — cuardaigh.",
+    "embedded_desc": "**{books} leabhar, {chapters} caibidil, {verses} véarsa** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/ga`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Gnéithe",
+    "features": [
+      "**An Bíobla**: {books} leabhar, {chapters} caibidil, {verses} véarsa (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**cuardaigh (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_ga.conf**."
+    ],
+    "sec_hotkeys": "Aicearraí méarchláir",
+    "tbl_key": "Eochair",
+    "tbl_action": "Gníomh",
+    "tbl_alt": "Malairt",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Caibidil +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "leabhar +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Uimhir chaibidle",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Uimhir leabhair nó ainm",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Cuardach téacs iomláin",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "cló",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "cuardaigh",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "scoir",
+        "—"
+      ]
+    ],
+    "zoom_note": "**cló**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Suiteáil leagan réamhthiomsaithe",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Tóg ón gcód foinseach",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Cuardach CLI",
+    "sec_test": "Rith tástálacha",
+    "sec_langs": "Teangacha eile (110 teanga)",
+    "langs_desc": "`lang/ga` (Gaeilge) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

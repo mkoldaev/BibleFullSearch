@@ -1,0 +1,384 @@
+{
+  "code": "mg",
+  "native_name": "Malagasy",
+  "english_name": "Malagasy",
+  "translation_name": "Ny Baiboly (1865)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-mg-v1.0.0",
+  "branch": "lang/mg",
+  "books": [
+    [
+      "Genesisy",
+      "Gen"
+    ],
+    [
+      "Eksodosy",
+      "Eks"
+    ],
+    [
+      "Levitikosy",
+      "Lev"
+    ],
+    [
+      "Nomery",
+      "Nom"
+    ],
+    [
+      "Deoteronomia",
+      "Deo"
+    ],
+    [
+      "Josoa",
+      "Jos"
+    ],
+    [
+      "Mpitsara",
+      "Mpits"
+    ],
+    [
+      "Rota",
+      "Rot"
+    ],
+    [
+      "1Samoela",
+      "1Sam"
+    ],
+    [
+      "2Samoela",
+      "2Sam"
+    ],
+    [
+      "1Mpanjaka",
+      "1Mpa"
+    ],
+    [
+      "2Mpanjaka",
+      "2Mpa"
+    ],
+    [
+      "1Tantara",
+      "1Tan"
+    ],
+    [
+      "2Tantara",
+      "2Tan"
+    ],
+    [
+      "Ezra",
+      "Ezr"
+    ],
+    [
+      "Nehemia",
+      "Neh"
+    ],
+    [
+      "Estera",
+      "Est"
+    ],
+    [
+      "Joba",
+      "Jôb"
+    ],
+    [
+      "Salamo",
+      "Sal"
+    ],
+    [
+      "Ohabolana",
+      "Ohab"
+    ],
+    [
+      "Mpitoriteny",
+      "Mpit"
+    ],
+    [
+      "Tononkiran'i Salômôna",
+      "Ton"
+    ],
+    [
+      "Isaia",
+      "Is"
+    ],
+    [
+      "Jeremia",
+      "Jer"
+    ],
+    [
+      "Fitomaniana",
+      "Fit"
+    ],
+    [
+      "Ezekiela",
+      "Ezek"
+    ],
+    [
+      "Daniela",
+      "Dan"
+    ],
+    [
+      "Hosea",
+      "Hos"
+    ],
+    [
+      "Joela",
+      "Jl"
+    ],
+    [
+      "Amosa",
+      "Amo"
+    ],
+    [
+      "Obadia",
+      "Oba"
+    ],
+    [
+      "Jona",
+      "Jôn"
+    ],
+    [
+      "Mika",
+      "MiK"
+    ],
+    [
+      "Nahoma",
+      "Nah"
+    ],
+    [
+      "Habakoka",
+      "Hab"
+    ],
+    [
+      "Zefania",
+      "Tsef"
+    ],
+    [
+      "Hagay",
+      "Hag"
+    ],
+    [
+      "Zakaria",
+      "Zak"
+    ],
+    [
+      "Malakia",
+      "Mal"
+    ],
+    [
+      "Matio",
+      "Mt"
+    ],
+    [
+      "Marka",
+      "Mk"
+    ],
+    [
+      "Lioka",
+      "Lk"
+    ],
+    [
+      "Jaona",
+      "Jao"
+    ],
+    [
+      "Asan’ny Apostoly",
+      "Asa"
+    ],
+    [
+      "Romana",
+      "Rm"
+    ],
+    [
+      "1Korintiana",
+      "1 Kôr"
+    ],
+    [
+      "2Korintiana",
+      "2 Kôr"
+    ],
+    [
+      "Galatiana",
+      "Gal"
+    ],
+    [
+      "Efesiana",
+      "Ef"
+    ],
+    [
+      "Filipiana",
+      "Fil"
+    ],
+    [
+      "Kolosiana",
+      "Kôl"
+    ],
+    [
+      "1Tesaloniana",
+      "1Tes"
+    ],
+    [
+      "2Tesaloniana",
+      "2Tes"
+    ],
+    [
+      "1Timoty",
+      "1Tim"
+    ],
+    [
+      "2Timoty",
+      "2Tim"
+    ],
+    [
+      "Titosy",
+      "Tit"
+    ],
+    [
+      "Filemona",
+      "Filem"
+    ],
+    [
+      "Hebreo",
+      "Heb"
+    ],
+    [
+      "Jakoba",
+      "Jak"
+    ],
+    [
+      "1 Petera",
+      "1 Pt"
+    ],
+    [
+      "2 Petera",
+      "2 Pt"
+    ],
+    [
+      "1Jaona",
+      "1 Jôh"
+    ],
+    [
+      "2Jaona",
+      "2 Jôh"
+    ],
+    [
+      "3Jaona",
+      "3 Jôh"
+    ],
+    [
+      "Joda",
+      "Jod"
+    ],
+    [
+      "Apokalipsy",
+      "Apôk"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Toko {1} amin'ny {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Toko {3}/{4} ({5} {6})",
+    "verse_word": "and.",
+    "status_hints": "←/→ toko  ⇧←/→ boky  ^⇧B/^⇧C  ^⇧F karoka  +/- soratra  q hivoaka ",
+    "book_picker_hdr_tpl": " Ireo Boky ao amin'ny Baiboly (↑/↓, Enter, Esc) — valiny: {0}",
+    "book_row_tpl": " {0}. {1} ({2} toko)",
+    "search_hdr_tpl": " karoka: \"{0}\" — valiny: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (ampahany)",
+    "search_no_results": "  Tsy nisy valiny hita.",
+    "prompt_chapter_tpl": " Laharana toko ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Laharana boky na anarana (1..{0}): ",
+    "prompt_search": " Karoka amin'ny lahatsoratra rehetra (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Toko: 1..{0}",
+    "err_book_range_tpl": "boky: 1..{0}",
+    "err_book_not_found": "Tsy nisy valiny hita. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-mg --search \"Fa toy\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "karoka: \"{0}\" — valiny: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (ampahany)",
+    "help_text": "BibleFullSearch — Ny Baiboly (Malagasy — Ny Baiboly (1865))\n\n  bible_search-mg                     TUI\n  bible_search-mg --search \"...\"      karoka\n  bible_search-mg --state <file>      state\n  bible_search-mg --lang-info         info\n  bible_search-mg --help              help\n",
+    "sample_search_query": "Fa toy",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Ary Andriamanitra\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Ny Baiboly (Malagasy — Ny Baiboly (1865))",
+    "intro": "**C++20** TUI Ny Baiboly (`mg` — **Malagasy**, Ny Baiboly (1865)) — karoka.",
+    "embedded_desc": "**{books} boky, {chapters} toko, {verses} andininy** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/mg`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Endri-javatra",
+    "features": [
+      "**Ny Baiboly**: {books} boky, {chapters} toko, {verses} andininy (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**karoka (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_mg.conf**."
+    ],
+    "sec_hotkeys": "Fitsinjaram-pindry",
+    "tbl_key": "Kitendry",
+    "tbl_action": "Asa",
+    "tbl_alt": "Safidy hafa",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Toko +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "boky +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Laharana toko",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Laharana boky na anarana",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Karoka amin'ny lahatsoratra rehetra",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "soratra",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "karoka",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "hivoaka",
+        "—"
+      ]
+    ],
+    "zoom_note": "**soratra**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Fametrahana dika efa vonona",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Fanamboarana avy amin'ny kaody",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Karoka CLI",
+    "sec_test": "Fandefasana fitsapana",
+    "sec_langs": "Fiteny hafa (fiteny 110)",
+    "langs_desc": "`lang/mg` (Malagasy) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

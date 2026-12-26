@@ -21,7 +21,7 @@ def run(cmd, cwd=None, check=True):
 def main():
     parser = argparse.ArgumentParser(description="Build & publish language branch(es) for BibleFullSearch")
     parser.add_argument("--langs", nargs="+", required=True, help="Language codes, e.g. en de ara zh")
-    parser.add_argument("--bible50-dir", default="/home/max/work/bible/bible50cpp_all/lang")
+    parser.add_argument("--bible50-dir", default="/home/max/work/bible/bible110cpp/lang")
     parser.add_argument("--version", default="v1.0.0", help="Release suffix for tag lang-<code>-<version>")
     parser.add_argument("--push", action="store_true", help="Push branch and release tag to origin")
     parser.add_argument("--tag", action="store_true", help="Create annotated release tag lang-<code>-<version>")

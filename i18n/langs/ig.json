@@ -1,0 +1,384 @@
+{
+  "code": "ig",
+  "native_name": "Igbo",
+  "english_name": "Igbo",
+  "translation_name": "Baịbụl Nsọ (2006)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-ig-v1.0.0",
+  "branch": "lang/ig",
+  "books": [
+    [
+      "Jenesis",
+      "Jen"
+    ],
+    [
+      "Ọpupu",
+      "Ọpụ"
+    ],
+    [
+      "Levitikọs",
+      "Lev"
+    ],
+    [
+      "Ọnu-ọgugu",
+      "Ọnụ"
+    ],
+    [
+      "Deuteronomi",
+      "Dit"
+    ],
+    [
+      "Joshua",
+      "Jos"
+    ],
+    [
+      "Ndi-ikpe",
+      "Nkp"
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1 Samuel",
+      "1Sa"
+    ],
+    [
+      "2 Samuel",
+      "2Sa"
+    ],
+    [
+      "1 Ndị Eze",
+      "1Ez"
+    ],
+    [
+      "2 Ndị Eze",
+      "2Ez"
+    ],
+    [
+      "1 Ihe E Mere",
+      "1Ih"
+    ],
+    [
+      "2 Ihe E Mere",
+      "2Ih"
+    ],
+    [
+      "Ezra",
+      "Ezr"
+    ],
+    [
+      "Nehemaia",
+      "Neh"
+    ],
+    [
+      "Esta",
+      "Est"
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Abù Ọma",
+      "Abụ"
+    ],
+    [
+      "Ilu",
+      "Ilu"
+    ],
+    [
+      "Ekiliziastis",
+      "Ekl"
+    ],
+    [
+      "Abù Nke Abù",
+      "Abk"
+    ],
+    [
+      "Aisaia",
+      "Aịz"
+    ],
+    [
+      "Jeremaia",
+      "Jer"
+    ],
+    [
+      "Abù-ákwá",
+      "Akw"
+    ],
+    [
+      "Ezikiel",
+      "Izk"
+    ],
+    [
+      "Daniel",
+      "Dan"
+    ],
+    [
+      "Hosea",
+      "Hos"
+    ],
+    [
+      "Joel",
+      "Jul"
+    ],
+    [
+      "Emos",
+      "Ems"
+    ],
+    [
+      "Obadaia",
+      "Ọbd"
+    ],
+    [
+      "Jona",
+      "Jon"
+    ],
+    [
+      "Maika",
+      "Mai"
+    ],
+    [
+      "Nehum",
+      "Nhu"
+    ],
+    [
+      "Habakuk",
+      "Hab"
+    ],
+    [
+      "Zefanaia",
+      "Zef"
+    ],
+    [
+      "Hagai",
+      "Heg"
+    ],
+    [
+      "Zekaraia",
+      "Zek"
+    ],
+    [
+      "Malakai",
+      "Mal"
+    ],
+    [
+      "Matiu",
+      "Mat"
+    ],
+    [
+      "Mak",
+      "Mak"
+    ],
+    [
+      "Luk",
+      "Luk"
+    ],
+    [
+      "Jọn",
+      "Jọn"
+    ],
+    [
+      "Ọlu Ndi-ozi",
+      "Ọrụ"
+    ],
+    [
+      "Ndi Rom",
+      "Rom"
+    ],
+    [
+      "1 Ndị Kọrint",
+      "1Kọ"
+    ],
+    [
+      "2 Ndị Kọrint",
+      "2Kọ"
+    ],
+    [
+      "Ndi Galetia",
+      "Gal"
+    ],
+    [
+      "Ndi Efesọs",
+      "Efe"
+    ],
+    [
+      "Ndi Filipai",
+      "Fil"
+    ],
+    [
+      "Ndi Kọlọsi",
+      "Kọl"
+    ],
+    [
+      "1 Ndị Tesalonaịka",
+      "1Te"
+    ],
+    [
+      "2 Ndị Tesalonaịka",
+      "2Te"
+    ],
+    [
+      "1 Timoti",
+      "1Tm"
+    ],
+    [
+      "2 Timoti",
+      "2Tm"
+    ],
+    [
+      "Taitọs",
+      "Taị"
+    ],
+    [
+      "Failimon",
+      "Fịl"
+    ],
+    [
+      "Ndi-hibru",
+      "Hib"
+    ],
+    [
+      "Jemes",
+      "Jem"
+    ],
+    [
+      "1 Pita",
+      "1Pt"
+    ],
+    [
+      "2 Pita",
+      "2Pt"
+    ],
+    [
+      "1 Jọn",
+      "1Jọn"
+    ],
+    [
+      "2 Jọn",
+      "2Jọn"
+    ],
+    [
+      "3 Jọn",
+      "3Jọn"
+    ],
+    [
+      "Jud",
+      "Jud"
+    ],
+    [
+      "Mkpughe",
+      "Mkp"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Isi {1} n'ime {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Isi {3}/{4} ({5} {6})",
+    "verse_word": "am.",
+    "status_hints": "←/→ isi  ⇧←/→ akw.  ^⇧B/^⇧C  ^⇧F chọọ  +/- font  q pụọ ",
+    "book_picker_hdr_tpl": " Akwụkwọ Baịbụl (↑/↓, Enter, Esc) — nchọpụta: {0}",
+    "book_row_tpl": " {0}. {1} ({2} isi)",
+    "search_hdr_tpl": " chọọ: \"{0}\" — nchọpụta: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (nkeji)",
+    "search_no_results": "  Ahụghị ihe ọ bụla.",
+    "prompt_chapter_tpl": " Nọmba isi ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Nọmba akwụkwọ ma ọ bụ aha (1..{0}): ",
+    "prompt_search": " Nchọcha ederede zuru ezu (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Isi: 1..{0}",
+    "err_book_range_tpl": "akwụkwọ: 1..{0}",
+    "err_book_not_found": "Ahụghị ihe ọ bụla. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-ig --search \"ihi na\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "chọọ: \"{0}\" — nchọpụta: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (nkeji)",
+    "help_text": "BibleFullSearch — Baịbụl Nsọ (Igbo — Baịbụl Nsọ (2006))\n\n  bible_search-ig                     TUI\n  bible_search-ig --search \"...\"      chọọ\n  bible_search-ig --state <file>      state\n  bible_search-ig --lang-info         info\n  bible_search-ig --help              help\n",
+    "sample_search_query": "ihi na",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Chineke we\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Baịbụl Nsọ (Igbo — Baịbụl Nsọ (2006))",
+    "intro": "**C++20** TUI Baịbụl Nsọ (`ig` — **Igbo**, Baịbụl Nsọ (2006)) — chọọ.",
+    "embedded_desc": "**{books} akwụkwọ, {chapters} isi, {verses} amaokwu** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/ig`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Atụmatụ",
+    "features": [
+      "**Baịbụl Nsọ**: {books} akwụkwọ, {chapters} isi, {verses} amaokwu (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**chọọ (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_ig.conf**."
+    ],
+    "sec_hotkeys": "Ụzọ mkpirisi ahụigodo",
+    "tbl_key": "Igodo",
+    "tbl_action": "Omume",
+    "tbl_alt": "Nhọrọ ọzọ",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Isi +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "akwụkwọ +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Nọmba isi",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Nọmba akwụkwọ ma ọ bụ aha",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Nchọcha ederede zuru ezu",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "font",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "chọọ",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "pụọ",
+        "—"
+      ]
+    ],
+    "zoom_note": "**font**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Wụnye mbipụta dị njikere",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Wuo site na koodu isi",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Nchọcha CLI",
+    "sec_test": "Gbaa ule",
+    "sec_langs": "Asụsụ ndị ọzọ (asụsụ 110)",
+    "langs_desc": "`lang/ig` (Igbo) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

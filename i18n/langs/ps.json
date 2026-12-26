@@ -1,0 +1,384 @@
+{
+  "code": "ps",
+  "native_name": "پښتو",
+  "english_name": "Pashto",
+  "translation_name": "مقدس کتاب (Pashto 2019)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": true,
+  "release_tag": "lang-ps-v1.0.0",
+  "branch": "lang/ps",
+  "books": [
+    [
+      "پېدايښت",
+      "پېدا"
+    ],
+    [
+      "هِجرت",
+      "هِجر"
+    ],
+    [
+      "ليويانو",
+      "ليوا"
+    ],
+    [
+      "شمېر",
+      "شمېر"
+    ],
+    [
+      "ګردان",
+      "ګردان"
+    ],
+    [
+      "يشوَع",
+      "يشو"
+    ],
+    [
+      "قاضيانو",
+      "قاضي"
+    ],
+    [
+      "روت",
+      "روت"
+    ],
+    [
+      "اول سموئيل",
+      "۱سمو"
+    ],
+    [
+      "دوېم سموئيل",
+      "۲سمو"
+    ],
+    [
+      "اول بادشاهان",
+      "۱بادش"
+    ],
+    [
+      "دوېم بادشاهان",
+      "۲بادش"
+    ],
+    [
+      "اول تواريخ",
+      "۱تارخ"
+    ],
+    [
+      "دوېم تاريخ",
+      "۲تارخ"
+    ],
+    [
+      "عزرا",
+      "عزرا"
+    ],
+    [
+      "نحمياه",
+      "نحم"
+    ],
+    [
+      "اِستَر",
+      "استر"
+    ],
+    [
+      "ايُوب",
+      "ايُوب"
+    ],
+    [
+      "زبور",
+      "زبور"
+    ],
+    [
+      "متلونه",
+      "متل"
+    ],
+    [
+      "معلِم",
+      "معلم"
+    ],
+    [
+      "غزلې",
+      "غزل"
+    ],
+    [
+      "يشعياه",
+      "يشعا"
+    ],
+    [
+      "يرمياه",
+      "يرميا"
+    ],
+    [
+      "مرثيى",
+      "مرثيى"
+    ],
+    [
+      "حزقى‌ايل",
+      "حزق"
+    ],
+    [
+      "دانيال",
+      "دانيا"
+    ],
+    [
+      "هوسيع",
+      "هوس"
+    ],
+    [
+      "يوايل",
+      "يوايل"
+    ],
+    [
+      "عاموس",
+      "عامو"
+    ],
+    [
+      "عبدياه",
+      "عبد"
+    ],
+    [
+      "يُونس",
+      "يُونس"
+    ],
+    [
+      "ميکاه",
+      "ميک"
+    ],
+    [
+      "ناحوم",
+      "ناحوم"
+    ],
+    [
+      "حبقُوق",
+      "حبقوق"
+    ],
+    [
+      "صفنياه",
+      "صفن"
+    ],
+    [
+      "حجى",
+      "حجى"
+    ],
+    [
+      "زکرياه",
+      "زکريا"
+    ],
+    [
+      "ملاکى",
+      "ملاک"
+    ],
+    [
+      "متى",
+      "متى"
+    ],
+    [
+      "مرقوس",
+      "مرقوس"
+    ],
+    [
+      "لوقا",
+      "لوقا"
+    ],
+    [
+      "يوحنا",
+      "يوحنا"
+    ],
+    [
+      "اعمال",
+      "اعمال"
+    ],
+    [
+      "روميان",
+      "روم"
+    ],
+    [
+      "اول کورنتيان",
+      "۱کورن"
+    ],
+    [
+      "دوهم قرنتیان",
+      "۲کورن"
+    ],
+    [
+      "غلاتیان",
+      "ګلت"
+    ],
+    [
+      "افسیسیان",
+      "افس"
+    ],
+    [
+      "فيليپيانو",
+      "فيلپ"
+    ],
+    [
+      "کولسیان",
+      "کولوس"
+    ],
+    [
+      "اول تِسالونيکيان",
+      "۱تسالو"
+    ],
+    [
+      "دوهم تسالونیکیان",
+      "۲تسالو"
+    ],
+    [
+      "اول تيموتيوس",
+      "۱تيمو"
+    ],
+    [
+      "دوهم تیموتاوس",
+      "۲تيمو"
+    ],
+    [
+      "تيطوس",
+      "تيطوس"
+    ],
+    [
+      "فيليمون",
+      "فيليم"
+    ],
+    [
+      "عبرانيان",
+      "عبران"
+    ],
+    [
+      "يعقوب",
+      "يعقوب"
+    ],
+    [
+      "اول پطروس",
+      "۱پطرس"
+    ],
+    [
+      "دوهم پطروس",
+      "۲پطرس"
+    ],
+    [
+      "اول يوحنا",
+      "۱يوحنا"
+    ],
+    [
+      "دوهم یوحنا",
+      "۲يوحنا"
+    ],
+    [
+      "درېم يوحنا",
+      "۳يوحنا"
+    ],
+    [
+      "يهوداه",
+      "يهود"
+    ],
+    [
+      "رويا",
+      "رويا"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — باب {1} له {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — باب {3}/{4} ({5} {6})",
+    "verse_word": "آیت",
+    "status_hints": "←/→ باب  ⇧←/→ کت.  ^⇧B/^⇧C  ^⇧F لټون  +/- فونټ  q وتل ",
+    "book_picker_hdr_tpl": " د مقدس کتاب کتابونه (↑/↓, Enter, Esc) — پایلې: {0}",
+    "book_row_tpl": " {0}. {1} ({2} باب)",
+    "search_hdr_tpl": " لټون: \"{0}\" — پایلې: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (جزوي)",
+    "search_no_results": "  هیڅ پایله ونه موندل شوه.",
+    "prompt_chapter_tpl": " د باب شمېره ({0}, 1..{1}): ",
+    "prompt_book_tpl": " د کتاب شمېره یا نوم (1..{0}): ",
+    "prompt_search": " د بشپړ متن لټون (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "باب: 1..{0}",
+    "err_book_range_tpl": "کتابونه: 1..{0}",
+    "err_book_not_found": "هیڅ پایله ونه موندل شوه. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-ps --search \"خُدائ پاک\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "لټون: \"{0}\" — پایلې: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (جزوي)",
+    "help_text": "BibleFullSearch — مقدس کتاب (پښتو — مقدس کتاب (Pashto 2019))\n\n  bible_search-ps                     TUI\n  bible_search-ps --search \"...\"      لټون\n  bible_search-ps --state <file>      state\n  bible_search-ps --lang-info         info\n  bible_search-ps --help              help\n",
+    "sample_search_query": "خُدائ پاک",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"بيا خُدائ\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — مقدس کتاب (پښتو — مقدس کتاب (Pashto 2019))",
+    "intro": "**C++20** TUI مقدس کتاب (`ps` — **پښتو**, مقدس کتاب (Pashto 2019)) — لټون.",
+    "embedded_desc": "**{books} کتابونه, {chapters} فصلونه, {verses} آیتونه** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/ps`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "ځانګړتیاوې",
+    "features": [
+      "**مقدس کتاب**: {books} کتابونه, {chapters} فصلونه, {verses} آیتونه (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**لټون (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_ps.conf**."
+    ],
+    "sec_hotkeys": "د کیبورډ لنډلارې",
+    "tbl_key": "تڼۍ",
+    "tbl_action": "کړنه",
+    "tbl_alt": "بدیل",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "باب +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "کتابونه +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "د باب شمېره",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "د کتاب شمېره یا نوم",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "د بشپړ متن لټون",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "فونټ",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "لټون",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "وتل",
+        "—"
+      ]
+    ],
+    "zoom_note": "**فونټ**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "چمتو نسخه نصب کړئ",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "له سرچینې کوډ څخه جوړول",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "CLI لټون",
+    "sec_test": "ازموینې چلول",
+    "sec_langs": "نورې ژبې (110 ژبې)",
+    "langs_desc": "`lang/ps` (پښتو) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "code": "gn",
+  "native_name": "Avañe'ẽ",
+  "english_name": "Guarani",
+  "translation_name": "Ñandejára Ñe'ẽ",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-gn-v1.0.0",
+  "branch": "lang/gn",
+  "books": [
+    [
+      "Génesis",
+      "Gn"
+    ],
+    [
+      "Éxodo",
+      "Ex"
+    ],
+    [
+      "Levítico",
+      "Lv"
+    ],
+    [
+      "Números",
+      "Nm"
+    ],
+    [
+      "Deuteronomio",
+      "Dt"
+    ],
+    [
+      "Josué",
+      "Jos"
+    ],
+    [
+      "Jueces",
+      "Jue"
+    ],
+    [
+      "Rut",
+      "Rt"
+    ],
+    [
+      "1 Samuel",
+      "1 S"
+    ],
+    [
+      "2 Samuel",
+      "2 S"
+    ],
+    [
+      "1 Reyes",
+      "1 R"
+    ],
+    [
+      "2 Reyes",
+      "2 R"
+    ],
+    [
+      "1 Crónicas",
+      "1 Cr"
+    ],
+    [
+      "2 Crónicas",
+      "2 Cr"
+    ],
+    [
+      "Esdras",
+      "Esd"
+    ],
+    [
+      "Nehemías",
+      "Neh"
+    ],
+    [
+      "Ester",
+      "Est"
+    ],
+    [
+      "Job",
+      "Job"
+    ],
+    [
+      "Salmos",
+      "Sal"
+    ],
+    [
+      "Proverbios",
+      "Pr"
+    ],
+    [
+      "Eclesiastés",
+      "Ec"
+    ],
+    [
+      "Cantares",
+      "Cnt"
+    ],
+    [
+      "Isaías",
+      "Is"
+    ],
+    [
+      "Jeremías",
+      "Jer"
+    ],
+    [
+      "Lamentaciones",
+      "Lm"
+    ],
+    [
+      "Ezequiel",
+      "Ez"
+    ],
+    [
+      "Daniel",
+      "Dn"
+    ],
+    [
+      "Oseas",
+      "Os"
+    ],
+    [
+      "Joel",
+      "Jl"
+    ],
+    [
+      "Amós",
+      "Am"
+    ],
+    [
+      "Abdías",
+      "Abd"
+    ],
+    [
+      "Jonás",
+      "Jon"
+    ],
+    [
+      "Miqueas",
+      "Miq"
+    ],
+    [
+      "Nahúm",
+      "Nah"
+    ],
+    [
+      "Habacuc",
+      "Hab"
+    ],
+    [
+      "Sofonías",
+      "Sof"
+    ],
+    [
+      "Ageo",
+      "Ag"
+    ],
+    [
+      "Zacarías",
+      "Zac"
+    ],
+    [
+      "Malaquías",
+      "Mal"
+    ],
+    [
+      "San Mateo",
+      "Mt"
+    ],
+    [
+      "San Marcos",
+      "Mc"
+    ],
+    [
+      "San Lucas",
+      "Lc"
+    ],
+    [
+      "San Juan",
+      "Jn"
+    ],
+    [
+      "Hechos",
+      "Hch"
+    ],
+    [
+      "Romanos",
+      "Ro"
+    ],
+    [
+      "1 Corintios",
+      "1 Co"
+    ],
+    [
+      "2 Corintios",
+      "2 Co"
+    ],
+    [
+      "Gálatas",
+      "Gl"
+    ],
+    [
+      "Efesios",
+      "Ef"
+    ],
+    [
+      "Filipenses",
+      "Fil"
+    ],
+    [
+      "Colosenses",
+      "Col"
+    ],
+    [
+      "1 Tesalonicenses",
+      "1 Ts"
+    ],
+    [
+      "2 Tesalonicenses",
+      "2 Ts"
+    ],
+    [
+      "1 Timoteo",
+      "1 Tit"
+    ],
+    [
+      "2 Timoteo",
+      "2 Tit"
+    ],
+    [
+      "Tito",
+      "Tit"
+    ],
+    [
+      "Filemón",
+      "Flm"
+    ],
+    [
+      "Hebreos",
+      "Heb"
+    ],
+    [
+      "Santiago",
+      "Stg"
+    ],
+    [
+      "1 Pedro",
+      "1 P"
+    ],
+    [
+      "2 Pedro",
+      "2 P"
+    ],
+    [
+      "1 Juan",
+      "1 J"
+    ],
+    [
+      "2 Juan",
+      "2 J"
+    ],
+    [
+      "3 Juan",
+      "3 J"
+    ],
+    [
+      "Judas",
+      "Jud"
+    ],
+    [
+      "Apocalipsis",
+      "Ap"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Capítulo {1} / {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Capítulo {3}/{4} ({5} {6})",
+    "verse_word": "v.",
+    "status_hints": "←/→ kap.  ⇧←/→ ar.  ^⇧B/^⇧C  ^⇧F jeheka  +/- ta'ãnga  q sẽ ",
+    "book_picker_hdr_tpl": " Ñandejára Ñe'ẽ arandukakuéra (↑/↓, Enter, Esc) — ojuhúva: {0}",
+    "book_row_tpl": " {0}. {1} ({2} kap.)",
+    "search_hdr_tpl": " jeheka: \"{0}\" — ojuhúva: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (mbovy)",
+    "search_no_results": "  Ndojejuhúi mba'eve.",
+    "prompt_chapter_tpl": " Capítulo papapy ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Aranduka papapy térã téra (1..{0}): ",
+    "prompt_search": " Jeheka opaite moñe'ẽrãme (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Capítulo: 1..{0}",
+    "err_book_range_tpl": "kuatiañe'ẽ: 1..{0}",
+    "err_book_not_found": "Ndojejuhúi mba'eve. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-gn --search \"Mba eta\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "jeheka: \"{0}\" — ojuhúva: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (mbovy)",
+    "help_text": "BibleFullSearch — Ñandejára Ñe'ẽ (Avañe'ẽ — Ñandejára Ñe'ẽ)\n\n  bible_search-gn                     TUI\n  bible_search-gn --search \"...\"      jeheka\n  bible_search-gn --state <file>      state\n  bible_search-gn --lang-info         info\n  bible_search-gn --help              help\n",
+    "sample_search_query": "Mba eta",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"e gui\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Ñandejára Ñe'ẽ (Avañe'ẽ — Ñandejára Ñe'ẽ)",
+    "intro": "**C++20** TUI Ñandejára Ñe'ẽ (`gn` — **Avañe'ẽ**, Ñandejára Ñe'ẽ) — jeheka.",
+    "embedded_desc": "**{books} kuatiañe'ẽ, {chapters} vore, {verses} ñe'ẽryru** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/gn`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Mba'eichaitépa",
+    "features": [
+      "**Ñandejára Ñe'ẽ**: {books} kuatiañe'ẽ, {chapters} vore, {verses} ñe'ẽryru (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**jeheka (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_gn.conf**."
+    ],
+    "sec_hotkeys": "Teclado mbyky",
+    "tbl_key": "Tecla",
+    "tbl_action": "Tembiapo",
+    "tbl_alt": "Ambue",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Capítulo +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "kuatiañe'ẽ +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Capítulo papapy",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Aranduka papapy térã téra",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Jeheka opaite moñe'ẽrãme",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "ta'ãnga",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "jeheka",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "sẽ",
+        "—"
+      ]
+    ],
+    "zoom_note": "**ta'ãnga**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Mohenda versión ijapopyréva",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Japo código ypykue guive",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Jeheka CLI",
+    "sec_test": "Mba'e rechauka",
+    "sec_langs": "Ambue ñe'ẽnguéra (110 ñe'ẽ)",
+    "langs_desc": "`lang/gn` (Avañe'ẽ) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "code": "id",
+  "native_name": "Bahasa Indonesia",
+  "english_name": "Indonesian",
+  "translation_name": "Alkitab Indonesia (TL)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-id-v1.0.0",
+  "branch": "lang/id",
+  "books": [
+    [
+      "Kejadian",
+      "Kej"
+    ],
+    [
+      "Keluaran",
+      "Kel"
+    ],
+    [
+      "Imamat",
+      "Im"
+    ],
+    [
+      "Bilangan",
+      "Bil"
+    ],
+    [
+      "Ulangan",
+      "Ul"
+    ],
+    [
+      "Yosua",
+      "Yos"
+    ],
+    [
+      "Hakim-hakim",
+      "Hak"
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "1 Samuel",
+      "1 Sam"
+    ],
+    [
+      "2 Samuel",
+      "2 Sam"
+    ],
+    [
+      "1 Raja-raja",
+      "1 Raj"
+    ],
+    [
+      "2 Raja-raja",
+      "2 Raj"
+    ],
+    [
+      "1 Tawarikh",
+      "1 Tawh"
+    ],
+    [
+      "2 Tawarikh",
+      "2 Tawh"
+    ],
+    [
+      "Ezra",
+      "Ezr"
+    ],
+    [
+      "Nehemia",
+      "Neh"
+    ],
+    [
+      "Ester",
+      "Est"
+    ],
+    [
+      "Ayub",
+      "Ayb"
+    ],
+    [
+      "Mazmur",
+      "Mzm"
+    ],
+    [
+      "Amsal",
+      "Ams"
+    ],
+    [
+      "Pengkhotbah",
+      "Pkh"
+    ],
+    [
+      "Kidung Agung",
+      "Kid"
+    ],
+    [
+      "Yesaya",
+      "True"
+    ],
+    [
+      "Yeremia",
+      "Yer"
+    ],
+    [
+      "Ratapan",
+      "Rat"
+    ],
+    [
+      "Yehezkiel",
+      "Yeh"
+    ],
+    [
+      "Daniel",
+      "Dan"
+    ],
+    [
+      "Hosea",
+      "Hos"
+    ],
+    [
+      "Yoël",
+      "Yl"
+    ],
+    [
+      "Amos",
+      "Am"
+    ],
+    [
+      "Obaja",
+      "Ob"
+    ],
+    [
+      "Yunus",
+      "Yun"
+    ],
+    [
+      "Mikha",
+      "Mi"
+    ],
+    [
+      "Nahum",
+      "Nah"
+    ],
+    [
+      "Habakuk",
+      "Hab"
+    ],
+    [
+      "Zefanya",
+      "Zef"
+    ],
+    [
+      "Hagai",
+      "Hag"
+    ],
+    [
+      "Zakharia",
+      "Za"
+    ],
+    [
+      "Maleakhi",
+      "Mal"
+    ],
+    [
+      "Matius",
+      "Mat"
+    ],
+    [
+      "Markus",
+      "Mrk"
+    ],
+    [
+      "Lukas",
+      "Luk"
+    ],
+    [
+      "Yohanes",
+      "Yoh"
+    ],
+    [
+      "Kisah Para Rasul",
+      "Kis"
+    ],
+    [
+      "Roma",
+      "Rm"
+    ],
+    [
+      "1 Korintus",
+      "1 Kor"
+    ],
+    [
+      "2 Korintus",
+      "2 Kor"
+    ],
+    [
+      "Galatia",
+      "Gal"
+    ],
+    [
+      "Efesus",
+      "Ef"
+    ],
+    [
+      "Filipi",
+      "Flp"
+    ],
+    [
+      "Kolose",
+      "Kol"
+    ],
+    [
+      "1 Tesalonika",
+      "1 Tes"
+    ],
+    [
+      "2 Tesalonika",
+      "2 Tes"
+    ],
+    [
+      "1 Timotius",
+      "1 Tim"
+    ],
+    [
+      "2 Timotius",
+      "2 Tim"
+    ],
+    [
+      "Titus",
+      "Tit"
+    ],
+    [
+      "Filemon",
+      "Flm"
+    ],
+    [
+      "Ibrani",
+      "Ibr"
+    ],
+    [
+      "Yakobus",
+      "Yak"
+    ],
+    [
+      "1 Petrus",
+      "1 Ptr"
+    ],
+    [
+      "2 Petrus",
+      "2 Ptr"
+    ],
+    [
+      "1 Yohanes",
+      "1 Yoh"
+    ],
+    [
+      "2 Yohanes",
+      "2 Yoh"
+    ],
+    [
+      "3 Yohanes",
+      "3 Yoh"
+    ],
+    [
+      "Yudas",
+      "Yud"
+    ],
+    [
+      "Wahyu",
+      "Why"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Pasal {1} dari {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Pasal {3}/{4} ({5} {6})",
+    "verse_word": "ay.",
+    "status_hints": "←/→ psl.  ⇧←/→ ktb.  ^⇧B/^⇧C  ^⇧F cari  +/- huruf  q keluar ",
+    "book_picker_hdr_tpl": " Kitab-kitab Alkitab (↑/↓, Enter, Esc) — hasil: {0}",
+    "book_row_tpl": " {0}. {1} ({2} psl.)",
+    "search_hdr_tpl": " cari: \"{0}\" — hasil: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (sebagian)",
+    "search_no_results": "  Tidak ada hasil ditemukan.",
+    "prompt_chapter_tpl": " Nomor pasal ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Nomor kitab atau nama (1..{0}): ",
+    "prompt_search": " Pencarian teks lengkap (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Pasal: 1..{0}",
+    "err_book_range_tpl": "kitab: 1..{0}",
+    "err_book_not_found": "Tidak ada hasil ditemukan. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-id --search \"Karena demikianlah\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "cari: \"{0}\" — hasil: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (sebagian)",
+    "help_text": "BibleFullSearch — Alkitab (Bahasa Indonesia — Alkitab Indonesia (TL))\n\n  bible_search-id                     TUI\n  bible_search-id --search \"...\"      cari\n  bible_search-id --state <file>      state\n  bible_search-id --lang-info         info\n  bible_search-id --help              help\n",
+    "sample_search_query": "Karena demikianlah",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Maka firman\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Alkitab (Bahasa Indonesia — Alkitab Indonesia (TL))",
+    "intro": "**C++20** TUI Alkitab (`id` — **Bahasa Indonesia**, Alkitab Indonesia (TL)) — cari.",
+    "embedded_desc": "**{books} kitab, {chapters} pasal, {verses} ayat** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/id`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Fitur",
+    "features": [
+      "**Alkitab**: {books} kitab, {chapters} pasal, {verses} ayat (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**cari (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_id.conf**."
+    ],
+    "sec_hotkeys": "Pintasan Papan Ketik",
+    "tbl_key": "Tombol",
+    "tbl_action": "Tindakan",
+    "tbl_alt": "Alternatif",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Pasal +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "kitab +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Nomor pasal",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Nomor kitab atau nama",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Pencarian teks lengkap",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "huruf",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "cari",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "keluar",
+        "—"
+      ]
+    ],
+    "zoom_note": "**huruf**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Pasang Rilis Siap Pakai",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Kompilasi dari Kode Sumber",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Pencarian CLI",
+    "sec_test": "Menjalankan Pengujian",
+    "sec_langs": "Bahasa Lainnya (110 bahasa)",
+    "langs_desc": "`lang/id` (Bahasa Indonesia) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

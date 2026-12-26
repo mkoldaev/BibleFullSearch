@@ -1,0 +1,384 @@
+{
+  "code": "jv",
+  "native_name": "Basa Jawa",
+  "english_name": "Javanese",
+  "translation_name": "Kitab Suci (LAI)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-jv-v1.0.0",
+  "branch": "lang/jv",
+  "books": [
+    [
+      "Purwaning Dumadi",
+      "Purwaning Dumadi"
+    ],
+    [
+      "Pangentasan",
+      "Pangentasan"
+    ],
+    [
+      "Kaimaman",
+      "Kaimaman"
+    ],
+    [
+      "Wilangan",
+      "Wilangan"
+    ],
+    [
+      "Pangandharing Toret",
+      "Pangandharing Toret"
+    ],
+    [
+      "Yusak",
+      "Yusak"
+    ],
+    [
+      "Para Hakim",
+      "Para Hakim"
+    ],
+    [
+      "Rut",
+      "Rut"
+    ],
+    [
+      "I Samuel",
+      "I Samuel"
+    ],
+    [
+      "II Samuel",
+      "II Samuel"
+    ],
+    [
+      "I Para Raja",
+      "I Para Raja"
+    ],
+    [
+      "II Para Raja",
+      "II Para Raja"
+    ],
+    [
+      "I Babad",
+      "I Babad"
+    ],
+    [
+      "II Babad",
+      "II Babad"
+    ],
+    [
+      "Ezra",
+      "Ezra"
+    ],
+    [
+      "Nehemya",
+      "Nehemya"
+    ],
+    [
+      "Ester",
+      "Ester"
+    ],
+    [
+      "Ayub",
+      "Ayub"
+    ],
+    [
+      "Jabur",
+      "Jabur"
+    ],
+    [
+      "Wulang Bebasan",
+      "Wulang Bebasan"
+    ],
+    [
+      "Kohelet",
+      "Kohelet"
+    ],
+    [
+      "Musthikaning Kidung",
+      "Musthikaning Kidung"
+    ],
+    [
+      "Yesaya",
+      "Yesaya"
+    ],
+    [
+      "Yeremia",
+      "Yeremia"
+    ],
+    [
+      "Kidung Pangadhuh",
+      "Kidung Pangadhuh"
+    ],
+    [
+      "Yeheskiel",
+      "Yeheskiel"
+    ],
+    [
+      "Dhaniel",
+      "Dhaniel"
+    ],
+    [
+      "Hosea",
+      "Hosea"
+    ],
+    [
+      "Yoel",
+      "Yoel"
+    ],
+    [
+      "Amos",
+      "Amos"
+    ],
+    [
+      "Obaja",
+      "Obaja"
+    ],
+    [
+      "Yunus",
+      "Yunus"
+    ],
+    [
+      "Mikha",
+      "Mikha"
+    ],
+    [
+      "Nahum",
+      "Nahum"
+    ],
+    [
+      "Habakuk",
+      "Habakuk"
+    ],
+    [
+      "Zefanya",
+      "Zefanya"
+    ],
+    [
+      "Hagai",
+      "Hagai"
+    ],
+    [
+      "Zakharia",
+      "Zakharia"
+    ],
+    [
+      "Maleakhi",
+      "Maleakhi"
+    ],
+    [
+      "Matius",
+      "Matius"
+    ],
+    [
+      "Markus",
+      "Markus"
+    ],
+    [
+      "Lukas",
+      "Lukas"
+    ],
+    [
+      "Yohanes",
+      "Yohanes"
+    ],
+    [
+      "Para Rasul",
+      "Para Rasul"
+    ],
+    [
+      "Layang Paulus Roma",
+      "Layang Paulus Roma"
+    ],
+    [
+      "I Korintus",
+      "I Korintus"
+    ],
+    [
+      "II Korintus",
+      "II Korintus"
+    ],
+    [
+      "Galatia",
+      "Galatia"
+    ],
+    [
+      "Efesus",
+      "Efesus"
+    ],
+    [
+      "Filipi",
+      "Filipi"
+    ],
+    [
+      "Kolose",
+      "Kolose"
+    ],
+    [
+      "I Tesalonika",
+      "I Tesalonika"
+    ],
+    [
+      "II Tesalonika",
+      "II Tesalonika"
+    ],
+    [
+      "I Timotius",
+      "I Timotius"
+    ],
+    [
+      "II Timotius",
+      "II Timotius"
+    ],
+    [
+      "Titus",
+      "Titus"
+    ],
+    [
+      "Filemon",
+      "Filemon"
+    ],
+    [
+      "Layang Ibrani",
+      "Layang Ibrani"
+    ],
+    [
+      "Yakobus",
+      "Yakobus"
+    ],
+    [
+      "I Petrus",
+      "I Petrus"
+    ],
+    [
+      "II Petrus",
+      "II Petrus"
+    ],
+    [
+      "I Yohanes",
+      "I Yohanes"
+    ],
+    [
+      "II Yohanes",
+      "II Yohanes"
+    ],
+    [
+      "III Yohanes",
+      "III Yohanes"
+    ],
+    [
+      "Layang Yudas",
+      "Layang Yudas"
+    ],
+    [
+      "Kitab Wahyu",
+      "Kitab Wahyu"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Bab {1} saka {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Bab {3}/{4} ({5} {6})",
+    "verse_word": "ay.",
+    "status_hints": "←/→ bab  ⇧←/→ ktb.  ^⇧B/^⇧C  ^⇧F goleki  +/- aksara  q metu ",
+    "book_picker_hdr_tpl": " Kitab-kitab Alkitab (↑/↓, Enter, Esc) — asil: {0}",
+    "book_row_tpl": " {0}. {1} ({2} bab)",
+    "search_hdr_tpl": " goleki: \"{0}\" — asil: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (sapérangan)",
+    "search_no_results": "  Ora ana asil sing ditemokake.",
+    "prompt_chapter_tpl": " Nomer bab ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Nomer kitab utawa jeneng (1..{0}): ",
+    "prompt_search": " Goleki teks lengkap (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Bab: 1..{0}",
+    "err_book_range_tpl": "kitab: 1..{0}",
+    "err_book_not_found": "Ora ana asil sing ditemokake. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-jv --search \"Awitdene Gusti\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "goleki: \"{0}\" — asil: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (sapérangan)",
+    "help_text": "BibleFullSearch — Kitab Suci (Basa Jawa — Kitab Suci (LAI))\n\n  bible_search-jv                     TUI\n  bible_search-jv --search \"...\"      goleki\n  bible_search-jv --state <file>      state\n  bible_search-jv --lang-info         info\n  bible_search-jv --help              help\n",
+    "sample_search_query": "Awitdene Gusti",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Gusti Allah\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Kitab Suci (Basa Jawa — Kitab Suci (LAI))",
+    "intro": "**C++20** TUI Kitab Suci (`jv` — **Basa Jawa**, Kitab Suci (LAI)) — goleki.",
+    "embedded_desc": "**{books} kitab, {chapters} bab, {verses} ayat** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/jv`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Fitur",
+    "features": [
+      "**Kitab Suci**: {books} kitab, {chapters} bab, {verses} ayat (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**goleki (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_jv.conf**."
+    ],
+    "sec_hotkeys": "Trabasan Papan Ketik",
+    "tbl_key": "Tombol",
+    "tbl_action": "Tindakan",
+    "tbl_alt": "Alternatif",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Bab +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "kitab +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Nomer bab",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Nomer kitab utawa jeneng",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Goleki teks lengkap",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "aksara",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "goleki",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "metu",
+        "—"
+      ]
+    ],
+    "zoom_note": "**aksara**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Pasang Rilis Siap Gunakake",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Kompilasi saka Kode Sumber",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Goleki CLI",
+    "sec_test": "Nglakokake Tes",
+    "sec_langs": "Basa Liyane (110 basa)",
+    "langs_desc": "`lang/jv` (Basa Jawa) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}

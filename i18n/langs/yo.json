@@ -1,0 +1,384 @@
+{
+  "code": "yo",
+  "native_name": "Yorùbá",
+  "english_name": "Yoruba",
+  "translation_name": "Bíbélì Mímọ́ (2010)",
+  "order": "west",
+  "use_ru_stemmer": false,
+  "is_cjk": false,
+  "is_rtl": false,
+  "release_tag": "lang-yo-v1.0.0",
+  "branch": "lang/yo",
+  "books": [
+    [
+      "Gẹn",
+      "Gẹ"
+    ],
+    [
+      "Eks",
+      "Ek"
+    ],
+    [
+      "Lefitiku",
+      "Lef"
+    ],
+    [
+      "Num",
+      "Nu"
+    ],
+    [
+      "Deu",
+      "De"
+    ],
+    [
+      "Joṣua",
+      "Jo"
+    ],
+    [
+      "A. Oni",
+      "A. Ada"
+    ],
+    [
+      "Rutu",
+      "Ru"
+    ],
+    [
+      "1 Samuẹli",
+      "1Sa"
+    ],
+    [
+      "2 Samuẹli",
+      "2Sa"
+    ],
+    [
+      "1 Ọba",
+      "1A. Ọba"
+    ],
+    [
+      "2 Ọba",
+      "2A. Ọba"
+    ],
+    [
+      "1 Kronika",
+      "1Ki"
+    ],
+    [
+      "2 Kronika",
+      "2Ki"
+    ],
+    [
+      "Esr",
+      "Es"
+    ],
+    [
+      "Neh",
+      "Ne"
+    ],
+    [
+      "Est",
+      "Esteri"
+    ],
+    [
+      "Jobu",
+      "Jb"
+    ],
+    [
+      "O. Daf",
+      "O. Daf"
+    ],
+    [
+      "Owe",
+      "Owe"
+    ],
+    [
+      "Oni",
+      "Oni"
+    ],
+    [
+      "Orin Solomoni",
+      "O. Sol"
+    ],
+    [
+      "Aisaya",
+      "Ais"
+    ],
+    [
+      "Jer",
+      "Jer"
+    ],
+    [
+      "Ẹk. Jer",
+      "Ẹj"
+    ],
+    [
+      "Esek",
+      "El"
+    ],
+    [
+      "Daniẹli",
+      "Da"
+    ],
+    [
+      "Hos",
+      "Ho"
+    ],
+    [
+      "Joẹli",
+      "Jl"
+    ],
+    [
+      "Amosi",
+      "Am"
+    ],
+    [
+      "Oba",
+      "Oba"
+    ],
+    [
+      "Jona",
+      "Jn"
+    ],
+    [
+      "Mika",
+      "MiK"
+    ],
+    [
+      "Nahumu",
+      "Nah"
+    ],
+    [
+      "Habakuku",
+      "Hab"
+    ],
+    [
+      "Sef",
+      "Sef"
+    ],
+    [
+      "Hagai",
+      "Hag"
+    ],
+    [
+      "Sakaraya",
+      "Sak"
+    ],
+    [
+      "Malaki",
+      "Mal"
+    ],
+    [
+      "Matiu",
+      "Mat"
+    ],
+    [
+      "Mak",
+      "Mak"
+    ],
+    [
+      "Luku",
+      "Lk"
+    ],
+    [
+      "Johanu",
+      "Jh"
+    ],
+    [
+      "Ìṣe àwọn Aposteli",
+      "Ap"
+    ],
+    [
+      "Romu",
+      "Ro"
+    ],
+    [
+      "1 Kọrinti",
+      "1Kọ"
+    ],
+    [
+      "2 Kọrinti",
+      "2Kọ"
+    ],
+    [
+      "Galatia",
+      "Ga"
+    ],
+    [
+      "Efesu",
+      "Ef"
+    ],
+    [
+      "Filipi",
+      "Filipi"
+    ],
+    [
+      "Kolose",
+      "Kl"
+    ],
+    [
+      "1 Tẹsalonika",
+      "1Tẹ"
+    ],
+    [
+      "2 Tẹsalonika",
+      "2Tẹ"
+    ],
+    [
+      "1 Timotiu",
+      "1Tim"
+    ],
+    [
+      "2 Timotiu",
+      "2Tim"
+    ],
+    [
+      "Titu",
+      "Tit"
+    ],
+    [
+      "Filemoni",
+      "File"
+    ],
+    [
+      "Heberu",
+      "Hb"
+    ],
+    [
+      "Jakọbu",
+      "Jak"
+    ],
+    [
+      "1 Peteru",
+      "1Pet"
+    ],
+    [
+      "2 Peteru",
+      "2Pet"
+    ],
+    [
+      "1 Johanu",
+      "1Jh"
+    ],
+    [
+      "2 Johanu",
+      "2Jh"
+    ],
+    [
+      "3 Johanu",
+      "3Jh"
+    ],
+    [
+      "Juda",
+      "Juda"
+    ],
+    [
+      "Ìfihàn",
+      "If"
+    ]
+  ],
+  "ui": {
+    "chapter_hdr_tpl": "{0} — Orí {1} nínú {2}",
+    "status_left_tpl": " [{0}/{1}] {2} — Orí {3}/{4} ({5} {6})",
+    "verse_word": "ẹsẹ",
+    "status_hints": "←/→ orí  ⇧←/→ ìwé  ^⇧B/^⇧C  ^⇧F wá  +/- fọ́ntì  q jáde ",
+    "book_picker_hdr_tpl": " Àwọn Ìwé Bíbélì (↑/↓, Enter, Esc) — àwọn àbájáde: {0}",
+    "book_row_tpl": " {0}. {1} ({2} orí)",
+    "search_hdr_tpl": " wá: \"{0}\" — àwọn àbájáde: {1}{2} ({3} ms)  [↑/↓, Enter, Esc]",
+    "search_partial_tag": " (apá kan)",
+    "search_no_results": "  Kò sí àbájáde kankan.",
+    "prompt_chapter_tpl": " Nọ́mbà orí ({0}, 1..{1}): ",
+    "prompt_book_tpl": " Nọ́mbà ìwé tàbí orúkọ (1..{0}): ",
+    "prompt_search": " Ìwádìí gbogbo ọ̀rọ̀ (Enter / Esc): ",
+    "err_enter_num_tpl": "1..{0}",
+    "err_chapter_range_tpl": "Orí: 1..{0}",
+    "err_book_range_tpl": "ìwé: 1..{0}",
+    "err_book_not_found": "Kò sí àbájáde kankan. (1..66)",
+    "err_tty_required": "TTY required. CLI: bible_search-yo --search \"Nítorí Ọlọrun\"\n",
+    "err_unknown_arg": "Unknown argument: ",
+    "err_use_help": "\n--help\n",
+    "cli_query_tpl": "wá: \"{0}\" — àwọn àbájáde: {1}{2} ({3} ms)\n",
+    "cli_partial_tag": " (apá kan)",
+    "help_text": "BibleFullSearch — Bíbélì Mímọ́ (Yorùbá — Bíbélì Mímọ́ (2010))\n\n  bible_search-yo                     TUI\n  bible_search-yo --search \"...\"      wá\n  bible_search-yo --state <file>      state\n  bible_search-yo --lang-info         info\n  bible_search-yo --help              help\n",
+    "sample_search_query": "Nítorí Ọlọrun",
+    "sample_book": 43,
+    "sample_chapter": 3,
+    "sample_verse": 16,
+    "sample_phrase_query": "\"Ọlọrun pàṣẹ\"",
+    "sample_phrase_verse": 3
+  },
+  "readme": {
+    "title": "BibleFullSearch — Bíbélì Mímọ́ (Yorùbá — Bíbélì Mímọ́ (2010))",
+    "intro": "**C++20** TUI Bíbélì Mímọ́ (`yo` — **Yorùbá**, Bíbélì Mímọ́ (2010)) — wá.",
+    "embedded_desc": "**{books} ìwé, {chapters} orí, {verses} ẹsẹ** ([mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) `lang/yo`) — Ubuntu / Linux (`x86_64`) & macOS (`arm64`).",
+    "sec_features": "Àwọn Ẹ̀yà",
+    "features": [
+      "**Bíbélì Mímọ́**: {books} ìwé, {chapters} orí, {verses} ẹsẹ (`O(1)`).",
+      "**Unicode UTF-8**: `LC_ALL=C` + `SIGWINCH`.",
+      "**wá (BM25)**: `\"...\"`, `*`.",
+      "**~/.config/biblefullsearch/state_yo.conf**."
+    ],
+    "sec_hotkeys": "Àwọn Bọ́tìnì Kíákíá",
+    "tbl_key": "Bọ́tìnì",
+    "tbl_action": "Ìṣe",
+    "tbl_alt": "Àṣàyàn mìíràn",
+    "hotkeys": [
+      [
+        "`→` / `←`",
+        "Orí +1 / -1",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "ìwé +1 / -1",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`",
+        "↑ / ↓",
+        "`j` / `k`, `Space`"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Nọ́mbà orí",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Nọ́mbà ìwé tàbí orúkọ",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Ìwádìí gbogbo ọ̀rọ̀",
+        "`f`, `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "fọ́ntì",
+        "`+` / `-` / `0`"
+      ],
+      [
+        "`n` / `N`",
+        "wá",
+        "`r`"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "jáde",
+        "—"
+      ]
+    ],
+    "zoom_note": "**fọ́ntì**: macOS `Terminal.app` (`8..48 pt`), SSH `Ghostty` (`Cmd++`/`Cmd+-`/`Cmd+0`), SSH `Kitty` (`OSC 66`), Ubuntu `GNOME Terminal`/`Alacritty`/`Konsole`/`XTerm`, TTY `DECDHL`.",
+    "sec_install": "Fi ẹ̀dà tó ti ṣetán sori ẹ̀rọ",
+    "install_intro": "[Releases](https://github.com/mkoldaev/BibleFullSearch/releases) — **Ubuntu / Linux (x86_64)** & **macOS (Apple Silicon arm64)**.",
+    "linux_heading": "Ubuntu / Linux (x86_64)",
+    "macos_heading": "macOS (Apple Silicon arm64)",
+    "sec_build": "Kọ́ láti kóòdù orísun",
+    "build_intro": "**C++20** (`g++` / `clang++`), `make` / `cmake` (3.16+).",
+    "make_label": "`make`:",
+    "cmake_label": "`cmake`:",
+    "sec_cli": "Ìwádìí CLI",
+    "sec_test": "Ṣe àwọn ìdánwò",
+    "sec_langs": "Àwọn èdè mìíràn (èdè 110)",
+    "langs_desc": "`lang/yo` (Yorùbá) — [mkoldaev/bible110cpp](https://github.com/mkoldaev/bible110cpp) (110)."
+  }
+}
