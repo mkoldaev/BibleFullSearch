@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-lt-v1.0.0",
+  "release_tag": "lang-lt-v1.0.4",
   "branch": "lang/lt",
   "books": [
-    ["Pradžios knyga", "Pr"],
-    ["Išėjimo knyga", "Iš"],
-    ["Kunigų knyga", "Kun"],
-    ["Skaičių knyga", "Sk"],
-    ["Pakartoto Įstatymo knyga", "Įst"],
-    ["Jozuės knyga", "Joz"],
-    ["Teisėjų knyga", "Ts"],
-    ["Rūtos knyga", "Rūt"],
-    ["1 Samuelio knyga", "1 Sam"],
-    ["2 Samuelio knyga", "2 Sam"],
-    ["1 Karalių knyga", "1 Kar"],
-    ["2 Karalių knyga", "2 Kar"],
-    ["1 Metraščių knyga", "1 Met"],
-    ["2 Metraščių knyga", "2 Met"],
-    ["Ezdro knyga", "Ezd"],
-    ["Nehemijo knyga", "Neh"],
-    ["Esteros knyga", "Est"],
-    ["Jobo knyga", "Job"],
-    ["Psalmynas", "Ps"],
-    ["Patarlių knyga", "Pat"],
-    ["Mokytojo knyga", "Mok"],
-    ["Giesmių giesmė", "Gg"],
-    ["Izaijo knyga", "Iz"],
-    ["Jeremijo knyga", "Jer"],
-    ["Raudų knyga", "Rd"],
-    ["Ezekielio knyga", "Ez"],
-    ["Danieliaus knyga", "Dan"],
-    ["Ozėjo knyga", "Oz"],
-    ["Joelio knyga", "Jl"],
-    ["Amoso knyga", "Am"],
-    ["Abdijo knyga", "Abd"],
-    ["Jonos knyga", "Jon"],
-    ["Michėjo knyga", "Mch"],
-    ["Nahumo knyga", "Nah"],
-    ["Habakuko knyga", "Hab"],
-    ["Sofonijo knyga", "Sof"],
-    ["Agėjo knyga", "Ag"],
-    ["Zacharijo knyga", "Zch"],
-    ["Malachijo knyga", "Mal"],
-    ["Evangelija pagal Matą", "Mt"],
-    ["Evangelija pagal Morkų", "Mk"],
-    ["Evangelija pagal Luką", "Lk"],
-    ["Evangelija pagal Joną", "Jn"],
-    ["Apaštalų darbai", "Apd"],
-    ["Laiškas romiečiams", "Rom"],
-    ["1 laiškas korintiečiams", "1 Kor"],
-    ["2 laiškas korintiečiams", "2 Kor"],
-    ["Laiškas galatams", "Gal"],
-    ["Laiškas efeziečiams", "Ef"],
-    ["Laiškas filipiečiams", "Fil"],
-    ["Laiškas kolosiečiams", "Kol"],
-    ["1 laiškas tesalonikiečiams", "1 Tes"],
-    ["2 laiškas tesalonikiečiams", "2 Tes"],
-    ["1 laiškas Timotiejui", "1 Tim"],
-    ["2 laiškas Timotiejui", "2 Tim"],
-    ["Laiškas Titui", "Tit"],
-    ["Laiškas Filemonui", "Fm"],
-    ["Laiškas hebrajams", "Hbr"],
-    ["Jokūbo laiškas", "Jok"],
-    ["1 Petro laiškas", "1 Pt"],
-    ["2 Petro laiškas", "2 Pt"],
-    ["1 Jono laiškas", "1 Jn"],
-    ["2 Jono laiškas", "2 Jn"],
-    ["3 Jono laiškas", "3 Jn"],
-    ["Judo laiškas", "Jud"],
-    ["Apreiškimas Jonui", "Apr"]
+    [
+      "Pradžios knyga",
+      "Pr"
+    ],
+    [
+      "Išėjimo knyga",
+      "Iš"
+    ],
+    [
+      "Kunigų knyga",
+      "Kun"
+    ],
+    [
+      "Skaičių knyga",
+      "Sk"
+    ],
+    [
+      "Pakartoto Įstatymo knyga",
+      "Įst"
+    ],
+    [
+      "Jozuės knyga",
+      "Joz"
+    ],
+    [
+      "Teisėjų knyga",
+      "Ts"
+    ],
+    [
+      "Rūtos knyga",
+      "Rūt"
+    ],
+    [
+      "1 Samuelio knyga",
+      "1 Sam"
+    ],
+    [
+      "2 Samuelio knyga",
+      "2 Sam"
+    ],
+    [
+      "1 Karalių knyga",
+      "1 Kar"
+    ],
+    [
+      "2 Karalių knyga",
+      "2 Kar"
+    ],
+    [
+      "1 Metraščių knyga",
+      "1 Met"
+    ],
+    [
+      "2 Metraščių knyga",
+      "2 Met"
+    ],
+    [
+      "Ezdro knyga",
+      "Ezd"
+    ],
+    [
+      "Nehemijo knyga",
+      "Neh"
+    ],
+    [
+      "Esteros knyga",
+      "Est"
+    ],
+    [
+      "Jobo knyga",
+      "Job"
+    ],
+    [
+      "Psalmynas",
+      "Ps"
+    ],
+    [
+      "Patarlių knyga",
+      "Pat"
+    ],
+    [
+      "Mokytojo knyga",
+      "Mok"
+    ],
+    [
+      "Giesmių giesmė",
+      "Gg"
+    ],
+    [
+      "Izaijo knyga",
+      "Iz"
+    ],
+    [
+      "Jeremijo knyga",
+      "Jer"
+    ],
+    [
+      "Raudų knyga",
+      "Rd"
+    ],
+    [
+      "Ezekielio knyga",
+      "Ez"
+    ],
+    [
+      "Danieliaus knyga",
+      "Dan"
+    ],
+    [
+      "Ozėjo knyga",
+      "Oz"
+    ],
+    [
+      "Joelio knyga",
+      "Jl"
+    ],
+    [
+      "Amoso knyga",
+      "Am"
+    ],
+    [
+      "Abdijo knyga",
+      "Abd"
+    ],
+    [
+      "Jonos knyga",
+      "Jon"
+    ],
+    [
+      "Michėjo knyga",
+      "Mch"
+    ],
+    [
+      "Nahumo knyga",
+      "Nah"
+    ],
+    [
+      "Habakuko knyga",
+      "Hab"
+    ],
+    [
+      "Sofonijo knyga",
+      "Sof"
+    ],
+    [
+      "Agėjo knyga",
+      "Ag"
+    ],
+    [
+      "Zacharijo knyga",
+      "Zch"
+    ],
+    [
+      "Malachijo knyga",
+      "Mal"
+    ],
+    [
+      "Evangelija pagal Matą",
+      "Mt"
+    ],
+    [
+      "Evangelija pagal Morkų",
+      "Mk"
+    ],
+    [
+      "Evangelija pagal Luką",
+      "Lk"
+    ],
+    [
+      "Evangelija pagal Joną",
+      "Jn"
+    ],
+    [
+      "Apaštalų darbai",
+      "Apd"
+    ],
+    [
+      "Laiškas romiečiams",
+      "Rom"
+    ],
+    [
+      "1 laiškas korintiečiams",
+      "1 Kor"
+    ],
+    [
+      "2 laiškas korintiečiams",
+      "2 Kor"
+    ],
+    [
+      "Laiškas galatams",
+      "Gal"
+    ],
+    [
+      "Laiškas efeziečiams",
+      "Ef"
+    ],
+    [
+      "Laiškas filipiečiams",
+      "Fil"
+    ],
+    [
+      "Laiškas kolosiečiams",
+      "Kol"
+    ],
+    [
+      "1 laiškas tesalonikiečiams",
+      "1 Tes"
+    ],
+    [
+      "2 laiškas tesalonikiečiams",
+      "2 Tes"
+    ],
+    [
+      "1 laiškas Timotiejui",
+      "1 Tim"
+    ],
+    [
+      "2 laiškas Timotiejui",
+      "2 Tim"
+    ],
+    [
+      "Laiškas Titui",
+      "Tit"
+    ],
+    [
+      "Laiškas Filemonui",
+      "Fm"
+    ],
+    [
+      "Laiškas hebrajams",
+      "Hbr"
+    ],
+    [
+      "Jokūbo laiškas",
+      "Jok"
+    ],
+    [
+      "1 Petro laiškas",
+      "1 Pt"
+    ],
+    [
+      "2 Petro laiškas",
+      "2 Pt"
+    ],
+    [
+      "1 Jono laiškas",
+      "1 Jn"
+    ],
+    [
+      "2 Jono laiškas",
+      "2 Jn"
+    ],
+    [
+      "3 Jono laiškas",
+      "3 Jn"
+    ],
+    [
+      "Judo laiškas",
+      "Jud"
+    ],
+    [
+      "Apreiškimas Jonui",
+      "Apr"
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — {1} skyrius iš {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Veiksmas",
     "tbl_alt": "Atsarginis klavišas (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Kitas / ankstesnis skyrius (pereina per knygų ribas)", "—"],
-      ["`Left Shift + →` / `←`", "Kita / ankstesnė knyga", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Slinkti skyriaus tekstą", "`j` / `k`, `Space`, pelės ratukas"],
-      ["`Ctrl + Shift + C`", "Pereiti prie skyriaus numerio esamoje knygoje", "`c`"],
-      ["`Ctrl + Shift + B`", "Pereiti prie knygos pagal numerį (`1..66`) ar pavadinimo filtrą", "`b`"],
-      ["`Ctrl + Shift + F`", "Atverti pilno teksto paiešką visoje Biblijoje", "`f` arba `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Padidinti / sumažinti / atstatyti šrifto dydį", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (paieškos rezultatuose)", "Pereiti prie pasirinktos eilutės su paryškinimu", "—"],
-      ["`n` / `N`", "Kitas / ankstesnis paieškos atitikmuo", "`r` (grįžti į rezultatus)"],
-      ["`Esc`", "Uždaryti įvesties lauką / pašalinti paryškinimus", "—"],
-      ["`q` / `Ctrl + Q`", "Išeiti ir išsaugoti skaitymo vietą", "—"]
+      [
+        "`→` / `←`",
+        "Kitas / ankstesnis skyrius (pereina per knygų ribas)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Kita / ankstesnė knyga",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Slinkti skyriaus tekstą",
+        "`j` / `k`, `Space`, pelės ratukas"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Pereiti prie skyriaus numerio esamoje knygoje",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Pereiti prie knygos pagal numerį (`1..66`) ar pavadinimo filtrą",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Atverti pilno teksto paiešką visoje Biblijoje",
+        "`f` arba `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Padidinti / sumažinti / atstatyti šrifto dydį",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (paieškos rezultatuose)",
+        "Pereiti prie pasirinktos eilutės su paryškinimu",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Kitas / ankstesnis paieškos atitikmuo",
+        "`r` (grįžti į rezultatus)"
+      ],
+      [
+        "`Esc`",
+        "Uždaryti įvesties lauką / pašalinti paryškinimus",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Išeiti ir išsaugoti skaitymo vietą",
+        "—"
+      ]
     ],
     "zoom_note": "**Šrifto mastelis ir terminalų palaikymas**:\n- **Vietinis macOS (`Terminal.app`)**: sklandus natūralus taškų dydžio keitimas (`8..48 pt`, žingsnis `2 pt`), išlaikant lango ribas.\n- **Per SSH į Linux su `Ghostty`**: sklandus mastelis naudojant `Cmd++` / `Cmd+-` / `Cmd+0` su akimirksniu veikiančiu `SIGWINCH` eilučių perskaičiavimu.\n- **Per SSH į Linux su `Kitty 0.40+`**: 6 sklandūs žingsniai (`1.25x` .. `3x`) per automatiškai aptinkamą `OSC 66` be jokio tilto.\n- **Vietinis Ubuntu darbalaukis**: natūralus `pt` keitimas `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) ir `XTerm` (`OSC 50`) terminaluose.\n- **Paprastas TTY / SSH**: aparatinis VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Paruošto leidimo diegimas (be kompiliavimo)",

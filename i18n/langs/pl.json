@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-pl-v1.0.0",
+  "release_tag": "lang-pl-v1.0.4",
   "branch": "lang/pl",
   "books": [
-    ["Księga Rodzaju", "Rdz"],
-    ["Księga Wyjścia", "Wj"],
-    ["Księga Kapłańska", "Kpł"],
-    ["Księga Liczb", "Lb"],
-    ["Księga Powtórzonego Prawa", "Pwt"],
-    ["Księga Jozuego", "Joz"],
-    ["Księga Sędziów", "Sdz"],
-    ["Księga Rut", "Rt"],
-    ["1 Księga Samuela", "1 Sm"],
-    ["2 Księga Samuela", "2 Sm"],
-    ["1 Księga Królewska", "1 Krl"],
-    ["2 Księga Królewska", "2 Krl"],
-    ["1 Księga Kronik", "1 Krn"],
-    ["2 Księga Kronik", "2 Krn"],
-    ["Księga Ezdrasza", "Ezd"],
-    ["Księga Nehemiasza", "Ne"],
-    ["Księga Estery", "Est"],
-    ["Księga Hioba", "Hi"],
-    ["Księga Psalmów", "Ps"],
-    ["Księga Przysłów", "Prz"],
-    ["Księga Kaznodziei", "Koh"],
-    ["Pieśń nad Pieśniami", "Pnp"],
-    ["Księga Izajasza", "Iz"],
-    ["Księga Jeremiasza", "Jr"],
-    ["Lamentacje", "Lm"],
-    ["Księga Ezechiela", "Ez"],
-    ["Księga Daniela", "Dn"],
-    ["Księga Ozeasza", "Oz"],
-    ["Księga Joela", "Jl"],
-    ["Księga Amosa", "Am"],
-    ["Księga Abdiasza", "Ab"],
-    ["Księga Jonasza", "Jon"],
-    ["Księga Micheasza", "Mi"],
-    ["Księga Nahuma", "Na"],
-    ["Księga Habakuka", "Ha"],
-    ["Księga Sofoniasza", "So"],
-    ["Księga Aggeusza", "Ag"],
-    ["Księga Zachariasza", "Za"],
-    ["Księga Malachiasza", "Ml"],
-    ["Ewangelia Mateusza", "Mt"],
-    ["Ewangelia Marka", "Mk"],
-    ["Ewangelia Łukasza", "Łk"],
-    ["Ewangelia Jana", "J"],
-    ["Dzieje Apostolskie", "Dz"],
-    ["List do Rzymian", "Rz"],
-    ["1 List do Koryntian", "1 Kor"],
-    ["2 List do Koryntian", "2 Kor"],
-    ["List do Galatów", "Ga"],
-    ["List do Efezjan", "Ef"],
-    ["List do Filipian", "Flp"],
-    ["List do Kolosan", "Kol"],
-    ["1 List do Tesaloniczan", "1 Tes"],
-    ["2 List do Tesaloniczan", "2 Tes"],
-    ["1 List do Tymoteusza", "1 Tm"],
-    ["2 List do Tymoteusza", "2 Tm"],
-    ["List do Tytusa", "Tt"],
-    ["List do Filemona", "Flm"],
-    ["List do Hebrajczyków", "Hbr"],
-    ["List Jakuba", "Jk"],
-    ["1 List Piotra", "1 P"],
-    ["2 List Piotra", "2 P"],
-    ["1 List Jana", "1 J"],
-    ["2 List Jana", "2 J"],
-    ["3 List Jana", "3 J"],
-    ["List Judy", "Jud"],
-    ["Objawienie Jana", "Obj"]
+    [
+      "Księga Rodzaju",
+      "Rdz"
+    ],
+    [
+      "Księga Wyjścia",
+      "Wj"
+    ],
+    [
+      "Księga Kapłańska",
+      "Kpł"
+    ],
+    [
+      "Księga Liczb",
+      "Lb"
+    ],
+    [
+      "Księga Powtórzonego Prawa",
+      "Pwt"
+    ],
+    [
+      "Księga Jozuego",
+      "Joz"
+    ],
+    [
+      "Księga Sędziów",
+      "Sdz"
+    ],
+    [
+      "Księga Rut",
+      "Rt"
+    ],
+    [
+      "1 Księga Samuela",
+      "1 Sm"
+    ],
+    [
+      "2 Księga Samuela",
+      "2 Sm"
+    ],
+    [
+      "1 Księga Królewska",
+      "1 Krl"
+    ],
+    [
+      "2 Księga Królewska",
+      "2 Krl"
+    ],
+    [
+      "1 Księga Kronik",
+      "1 Krn"
+    ],
+    [
+      "2 Księga Kronik",
+      "2 Krn"
+    ],
+    [
+      "Księga Ezdrasza",
+      "Ezd"
+    ],
+    [
+      "Księga Nehemiasza",
+      "Ne"
+    ],
+    [
+      "Księga Estery",
+      "Est"
+    ],
+    [
+      "Księga Hioba",
+      "Hi"
+    ],
+    [
+      "Księga Psalmów",
+      "Ps"
+    ],
+    [
+      "Księga Przysłów",
+      "Prz"
+    ],
+    [
+      "Księga Kaznodziei",
+      "Koh"
+    ],
+    [
+      "Pieśń nad Pieśniami",
+      "Pnp"
+    ],
+    [
+      "Księga Izajasza",
+      "Iz"
+    ],
+    [
+      "Księga Jeremiasza",
+      "Jr"
+    ],
+    [
+      "Lamentacje",
+      "Lm"
+    ],
+    [
+      "Księga Ezechiela",
+      "Ez"
+    ],
+    [
+      "Księga Daniela",
+      "Dn"
+    ],
+    [
+      "Księga Ozeasza",
+      "Oz"
+    ],
+    [
+      "Księga Joela",
+      "Jl"
+    ],
+    [
+      "Księga Amosa",
+      "Am"
+    ],
+    [
+      "Księga Abdiasza",
+      "Ab"
+    ],
+    [
+      "Księga Jonasza",
+      "Jon"
+    ],
+    [
+      "Księga Micheasza",
+      "Mi"
+    ],
+    [
+      "Księga Nahuma",
+      "Na"
+    ],
+    [
+      "Księga Habakuka",
+      "Ha"
+    ],
+    [
+      "Księga Sofoniasza",
+      "So"
+    ],
+    [
+      "Księga Aggeusza",
+      "Ag"
+    ],
+    [
+      "Księga Zachariasza",
+      "Za"
+    ],
+    [
+      "Księga Malachiasza",
+      "Ml"
+    ],
+    [
+      "Ewangelia Mateusza",
+      "Mt"
+    ],
+    [
+      "Ewangelia Marka",
+      "Mk"
+    ],
+    [
+      "Ewangelia Łukasza",
+      "Łk"
+    ],
+    [
+      "Ewangelia Jana",
+      "J"
+    ],
+    [
+      "Dzieje Apostolskie",
+      "Dz"
+    ],
+    [
+      "List do Rzymian",
+      "Rz"
+    ],
+    [
+      "1 List do Koryntian",
+      "1 Kor"
+    ],
+    [
+      "2 List do Koryntian",
+      "2 Kor"
+    ],
+    [
+      "List do Galatów",
+      "Ga"
+    ],
+    [
+      "List do Efezjan",
+      "Ef"
+    ],
+    [
+      "List do Filipian",
+      "Flp"
+    ],
+    [
+      "List do Kolosan",
+      "Kol"
+    ],
+    [
+      "1 List do Tesaloniczan",
+      "1 Tes"
+    ],
+    [
+      "2 List do Tesaloniczan",
+      "2 Tes"
+    ],
+    [
+      "1 List do Tymoteusza",
+      "1 Tm"
+    ],
+    [
+      "2 List do Tymoteusza",
+      "2 Tm"
+    ],
+    [
+      "List do Tytusa",
+      "Tt"
+    ],
+    [
+      "List do Filemona",
+      "Flm"
+    ],
+    [
+      "List do Hebrajczyków",
+      "Hbr"
+    ],
+    [
+      "List Jakuba",
+      "Jk"
+    ],
+    [
+      "1 List Piotra",
+      "1 P"
+    ],
+    [
+      "2 List Piotra",
+      "2 P"
+    ],
+    [
+      "1 List Jana",
+      "1 J"
+    ],
+    [
+      "2 List Jana",
+      "2 J"
+    ],
+    [
+      "3 List Jana",
+      "3 J"
+    ],
+    [
+      "List Judy",
+      "Jud"
+    ],
+    [
+      "Objawienie Jana",
+      "Obj"
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Rozdział {1} z {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Działanie",
     "tbl_alt": "Alternatywa (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Następny / poprzedni rozdział (z przejściem między księgami)", "—"],
-      ["`Left Shift + →` / `←`", "Następna / poprzednia księga", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Przewijanie tekstu rozdziału", "`j` / `k`, `Space`, kółko myszy"],
-      ["`Ctrl + Shift + C`", "Przejdź do numeru rozdziału w bieżącej księdze", "`c`"],
-      ["`Ctrl + Shift + B`", "Wybierz księgę po numerze (`1..66`) lub filtruj po nazwie", "`b`"],
-      ["`Ctrl + Shift + F`", "Otwórz wyszukiwanie pełnotekstowe w całej Biblii", "`f` lub `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Powiększ / pomniejsz / zresetuj rozmiar czcionki", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (w wynikach wyszukiwania)", "Przejdź do wybranego wersetu z podświetleniem", "—"],
-      ["`n` / `N`", "Następny / poprzedni wynik wyszukiwania", "`r` (powrót do listy wyników)"],
-      ["`Esc`", "Zamknij pole wprowadzania / usuń podświetlenie", "—"],
-      ["`q` / `Ctrl + Q`", "Wyjdź i zapisz pozycję czytania", "—"]
+      [
+        "`→` / `←`",
+        "Następny / poprzedni rozdział (z przejściem między księgami)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Następna / poprzednia księga",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Przewijanie tekstu rozdziału",
+        "`j` / `k`, `Space`, kółko myszy"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Przejdź do numeru rozdziału w bieżącej księdze",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Wybierz księgę po numerze (`1..66`) lub filtruj po nazwie",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Otwórz wyszukiwanie pełnotekstowe w całej Biblii",
+        "`f` lub `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Powiększ / pomniejsz / zresetuj rozmiar czcionki",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (w wynikach wyszukiwania)",
+        "Przejdź do wybranego wersetu z podświetleniem",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Następny / poprzedni wynik wyszukiwania",
+        "`r` (powrót do listy wyników)"
+      ],
+      [
+        "`Esc`",
+        "Zamknij pole wprowadzania / usuń podświetlenie",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Wyjdź i zapisz pozycję czytania",
+        "—"
+      ]
     ],
     "zoom_note": "**Skalowanie czcionki i obsługa terminali**:\n- **Lokalnie na macOS (`Terminal.app`)**: płynna natywna zmiana rozmiaru w punktach (`8..48 pt`, krok `2 pt`) z zachowaniem rozmiaru okna.\n- **Przez SSH na Linux w `Ghostty`**: płynne natywne skalowanie przez `Cmd++` / `Cmd+-` / `Cmd+0` z natychmiastowym przeliczaniem zawijania (`SIGWINCH`).\n- **Przez SSH na Linux w `Kitty 0.40+`**: 6 płynnych stopni (`1.25x` .. `3x`) przez automatycznie wykrywane `OSC 66` bez żadnego mostu.\n- **Lokalnie na Ubuntu Desktop**: natywne skalowanie `pt` w `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) oraz `XTerm` (`OSC 50`).\n- **Zwykły TTY / SSH**: sprzętowe VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Instalacja gotowego wydania (bez kompilacji)",

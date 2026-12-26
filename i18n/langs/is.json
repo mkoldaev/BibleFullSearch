@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-is-v1.0.0",
+  "release_tag": "lang-is-v1.0.4",
   "branch": "lang/is",
   "books": [
-    ["1. Mósebók", "1Mós"],
-    ["2. Mósebók", "2Mós"],
-    ["3. Mósebók", "3Mós"],
-    ["4. Mósebók", "4Mós"],
-    ["5. Mósebók", "5Mós"],
-    ["Jósúabók", "Jós"],
-    ["Dómarabókin", "Dóm"],
-    ["Rutarbók", "Rut"],
-    ["1. Samúelsbók", "1Sam"],
-    ["2. Samúelsbók", "2Sam"],
-    ["1. Konungabók", "1Kon"],
-    ["2. Konungabók", "2Kon"],
-    ["1. Kroníkubók", "1Kro"],
-    ["2. Kroníkubók", "2Kro"],
-    ["Esrabók", "Esr"],
-    ["Nehemíabók", "Neh"],
-    ["Esterarbók", "Est"],
-    ["Jobsbók", "Job"],
-    ["Sálmarnir", "Sálm"],
-    ["Orðskviðirnir", "Orðsk"],
-    ["Prédikarinn", "Préd"],
-    ["Ljóðaljóðin", "Ljóð"],
-    ["Jesaja", "Jes"],
-    ["Jeremía", "Jer"],
-    ["Harmljóðin", "Harm"],
-    ["Esekíel", "Esek"],
-    ["Daníel", "Dan"],
-    ["Hósea", "Hós"],
-    ["Jóel", "Jóel"],
-    ["Amos", "Am"],
-    ["Óbadía", "Ób"],
-    ["Jónas", "Jón"],
-    ["Míka", "Mík"],
-    ["Nahúm", "Nah"],
-    ["Habakkuk", "Hab"],
-    ["Sefanía", "Sef"],
-    ["Haggaí", "Hag"],
-    ["Sakaría", "Sak"],
-    ["Malakí", "Mal"],
-    ["Matteusarguðspjall", "Matt"],
-    ["Markúsarguðspjall", "Mark"],
-    ["Lúkasarguðspjall", "Lúk"],
-    ["Jóhannesarguðspjall", "Jóh"],
-    ["Postulasagan", "Post"],
-    ["Rómverjabréfið", "Róm"],
-    ["1. Korintubréf", "1Kor"],
-    ["2. Korintubréf", "2Kor"],
-    ["Galatabréfið", "Gal"],
-    ["Efesusbréfið", "Ef"],
-    ["Filippíbréfið", "Fil"],
-    ["Kólossubréfið", "Kól"],
-    ["1. Þessaloníkubréf", "1Þess"],
-    ["2. Þessaloníkubréf", "2Þess"],
-    ["1. Tímóteusarbréf", "1Tím"],
-    ["2. Tímóteusarbréf", "2Tím"],
-    ["Títusarbréfið", "Tít"],
-    ["Fílemonsbréfið", "Fíl"],
-    ["Hebreabréfið", "Heb"],
-    ["Jakobsbréfið", "Jak"],
-    ["1. Pétursbréf", "1Pét"],
-    ["2. Pétursbréf", "2Pét"],
-    ["1. Jóhannesarbréf", "1Jóh"],
-    ["2. Jóhannesarbréf", "2Jóh"],
-    ["3. Jóhannesarbréf", "3Jóh"],
-    ["Júdasarbréfið", "Júd"],
-    ["Opinberunarbókin", "Op"]
+    [
+      "1. Mósebók",
+      "1Mós"
+    ],
+    [
+      "2. Mósebók",
+      "2Mós"
+    ],
+    [
+      "3. Mósebók",
+      "3Mós"
+    ],
+    [
+      "4. Mósebók",
+      "4Mós"
+    ],
+    [
+      "5. Mósebók",
+      "5Mós"
+    ],
+    [
+      "Jósúabók",
+      "Jós"
+    ],
+    [
+      "Dómarabókin",
+      "Dóm"
+    ],
+    [
+      "Rutarbók",
+      "Rut"
+    ],
+    [
+      "1. Samúelsbók",
+      "1Sam"
+    ],
+    [
+      "2. Samúelsbók",
+      "2Sam"
+    ],
+    [
+      "1. Konungabók",
+      "1Kon"
+    ],
+    [
+      "2. Konungabók",
+      "2Kon"
+    ],
+    [
+      "1. Kroníkubók",
+      "1Kro"
+    ],
+    [
+      "2. Kroníkubók",
+      "2Kro"
+    ],
+    [
+      "Esrabók",
+      "Esr"
+    ],
+    [
+      "Nehemíabók",
+      "Neh"
+    ],
+    [
+      "Esterarbók",
+      "Est"
+    ],
+    [
+      "Jobsbók",
+      "Job"
+    ],
+    [
+      "Sálmarnir",
+      "Sálm"
+    ],
+    [
+      "Orðskviðirnir",
+      "Orðsk"
+    ],
+    [
+      "Prédikarinn",
+      "Préd"
+    ],
+    [
+      "Ljóðaljóðin",
+      "Ljóð"
+    ],
+    [
+      "Jesaja",
+      "Jes"
+    ],
+    [
+      "Jeremía",
+      "Jer"
+    ],
+    [
+      "Harmljóðin",
+      "Harm"
+    ],
+    [
+      "Esekíel",
+      "Esek"
+    ],
+    [
+      "Daníel",
+      "Dan"
+    ],
+    [
+      "Hósea",
+      "Hós"
+    ],
+    [
+      "Jóel",
+      "Jóel"
+    ],
+    [
+      "Amos",
+      "Am"
+    ],
+    [
+      "Óbadía",
+      "Ób"
+    ],
+    [
+      "Jónas",
+      "Jón"
+    ],
+    [
+      "Míka",
+      "Mík"
+    ],
+    [
+      "Nahúm",
+      "Nah"
+    ],
+    [
+      "Habakkuk",
+      "Hab"
+    ],
+    [
+      "Sefanía",
+      "Sef"
+    ],
+    [
+      "Haggaí",
+      "Hag"
+    ],
+    [
+      "Sakaría",
+      "Sak"
+    ],
+    [
+      "Malakí",
+      "Mal"
+    ],
+    [
+      "Matteusarguðspjall",
+      "Matt"
+    ],
+    [
+      "Markúsarguðspjall",
+      "Mark"
+    ],
+    [
+      "Lúkasarguðspjall",
+      "Lúk"
+    ],
+    [
+      "Jóhannesarguðspjall",
+      "Jóh"
+    ],
+    [
+      "Postulasagan",
+      "Post"
+    ],
+    [
+      "Rómverjabréfið",
+      "Róm"
+    ],
+    [
+      "1. Korintubréf",
+      "1Kor"
+    ],
+    [
+      "2. Korintubréf",
+      "2Kor"
+    ],
+    [
+      "Galatabréfið",
+      "Gal"
+    ],
+    [
+      "Efesusbréfið",
+      "Ef"
+    ],
+    [
+      "Filippíbréfið",
+      "Fil"
+    ],
+    [
+      "Kólossubréfið",
+      "Kól"
+    ],
+    [
+      "1. Þessaloníkubréf",
+      "1Þess"
+    ],
+    [
+      "2. Þessaloníkubréf",
+      "2Þess"
+    ],
+    [
+      "1. Tímóteusarbréf",
+      "1Tím"
+    ],
+    [
+      "2. Tímóteusarbréf",
+      "2Tím"
+    ],
+    [
+      "Títusarbréfið",
+      "Tít"
+    ],
+    [
+      "Fílemonsbréfið",
+      "Fíl"
+    ],
+    [
+      "Hebreabréfið",
+      "Heb"
+    ],
+    [
+      "Jakobsbréfið",
+      "Jak"
+    ],
+    [
+      "1. Pétursbréf",
+      "1Pét"
+    ],
+    [
+      "2. Pétursbréf",
+      "2Pét"
+    ],
+    [
+      "1. Jóhannesarbréf",
+      "1Jóh"
+    ],
+    [
+      "2. Jóhannesarbréf",
+      "2Jóh"
+    ],
+    [
+      "3. Jóhannesarbréf",
+      "3Jóh"
+    ],
+    [
+      "Júdasarbréfið",
+      "Júd"
+    ],
+    [
+      "Opinberunarbókin",
+      "Op"
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Kafli {1} af {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Aðgerð",
     "tbl_alt": "Varalykill (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Næsti / fyrri kafli (fer yfir bókamörk)", "—"],
-      ["`Left Shift + →` / `←`", "Næsta / fyrri bók", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Skruna kaflatexta", "`j` / `k`, `Space`, músarhjól"],
-      ["`Ctrl + Shift + C`", "Fara á kaflanúmer í núverandi bók", "`c`"],
-      ["`Ctrl + Shift + B`", "Fara í bók eftir númeri (`1..66`) eða síuðu heiti", "`b`"],
-      ["`Ctrl + Shift + F`", "Opna heildartextaleit um alla Biblíuna", "`f` eða `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Stækka / minnka / endurstilla leturstærð", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (í leitarniðurstöðum)", "Hoppa í valið vers með auðkenningu", "—"],
-      ["`n` / `N`", "Næsta / fyrri leitarniðurstaða", "`r` (aftur í niðurstöður)"],
-      ["`Esc`", "Loka innsláttarglugga / hreinsa auðkenningu", "—"],
-      ["`q` / `Ctrl + Q`", "Hætta og vista lestrarstöðu", "—"]
+      [
+        "`→` / `←`",
+        "Næsti / fyrri kafli (fer yfir bókamörk)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Næsta / fyrri bók",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Skruna kaflatexta",
+        "`j` / `k`, `Space`, músarhjól"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Fara á kaflanúmer í núverandi bók",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Fara í bók eftir númeri (`1..66`) eða síuðu heiti",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Opna heildartextaleit um alla Biblíuna",
+        "`f` eða `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Stækka / minnka / endurstilla leturstærð",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (í leitarniðurstöðum)",
+        "Hoppa í valið vers með auðkenningu",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Næsta / fyrri leitarniðurstaða",
+        "`r` (aftur í niðurstöður)"
+      ],
+      [
+        "`Esc`",
+        "Loka innsláttarglugga / hreinsa auðkenningu",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Hætta og vista lestrarstöðu",
+        "—"
+      ]
     ],
     "zoom_note": "**Leturstækkun og stuðningur við skjáherma**:\n- **Staðbundið á macOS (`Terminal.app`)**: mjúk upprunaleg punktastækkun (`8..48 pt`, skref `2 pt`) sem heldur gluggastærð.\n- **Yfir SSH á Linux í `Ghostty`**: mjúk leturstækkun með `Cmd++` / `Cmd+-` / `Cmd+0` og tafarlausu `SIGWINCH` orðabroti.\n- **Yfir SSH á Linux í `Kitty 0.40+`**: 6 mjúk þrep (`1.25x` .. `3x`) með sjálfvirkri `OSC 66` greiningu án brúar.\n- **Staðbundið Ubuntu skrifborð**: upprunaleg `pt` stækkun í `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus) og `XTerm` (`OSC 50`).\n- **Einfaldur TTY / SSH**: vélbúnaðar VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Setja upp tilbúna útgáfu (án þýðingar)",

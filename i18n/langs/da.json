@@ -7,7 +7,7 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-da-v1.0.1",
+  "release_tag": "lang-da-v1.0.4",
   "branch": "lang/da",
   "books": [
     [

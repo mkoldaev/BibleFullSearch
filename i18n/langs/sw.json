@@ -7,75 +7,273 @@
   "use_ru_stemmer": false,
   "is_cjk": false,
   "is_rtl": false,
-  "release_tag": "lang-sw-v1.0.0",
+  "release_tag": "lang-sw-v1.0.4",
   "branch": "lang/sw",
   "books": [
-    ["Mwanzo", "Mwa."],
-    ["Kutoka", "Kut."],
-    ["Mambo ya Walawi", "Law."],
-    ["Hesabu", "Hes."],
-    ["Kumbukumbu la Torati", "Kum."],
-    ["Yoshua", "Yos."],
-    ["Waamuzi", "Amu."],
-    ["Ruthu", "Rut."],
-    ["1 Samweli", "1 Sam."],
-    ["2 Samweli", "2 Sam."],
-    ["1 Wafalme", "1 Fal."],
-    ["2 Wafalme", "2 Fal."],
-    ["1 Mambo ya Nyakati", "1 Nya."],
-    ["2 Mambo ya Nyakati", "2 Nya."],
-    ["Ezra", "Ezr."],
-    ["Nehemia", "Neh."],
-    ["Esta", "Est."],
-    ["Ayubu", "Ayu."],
-    ["Zaburi", "Zab."],
-    ["Mithali", "Mit."],
-    ["Mhubiri", "Mhu."],
-    ["Wimbo Ulio Bora", "Wim."],
-    ["Isaya", "Isa."],
-    ["Yeremia", "Yer."],
-    ["Maombolezo", "Omb."],
-    ["Ezekieli", "Eze."],
-    ["Danieli", "Dan."],
-    ["Hosea", "Hos."],
-    ["Yoeli", "Yoe."],
-    ["Amosi", "Amo."],
-    ["Obadia", "Oba."],
-    ["Yona", "Yon."],
-    ["Mika", "Mik."],
-    ["Nahumu", "Nah."],
-    ["Habakuki", "Hab."],
-    ["Sefania", "Sef."],
-    ["Hagai", "Hag."],
-    ["Zekaria", "Zek."],
-    ["Malaki", "Mal."],
-    ["Mathayo", "Mt."],
-    ["Marko", "Mk."],
-    ["Luka", "Lk."],
-    ["Yohana", "Yn."],
-    ["Matendo ya Mitume", "Mdo."],
-    ["Warumi", "Rum."],
-    ["1 Wakorintho", "1 Kor."],
-    ["2 Wakorintho", "2 Kor."],
-    ["Wagalatia", "Gal."],
-    ["Waefeso", "Efe."],
-    ["Wafilipi", "Flp."],
-    ["Wakolosai", "Kol."],
-    ["1 Wathesalonike", "1 The."],
-    ["2 Wathesalonike", "2 The."],
-    ["1 Timotheo", "1 Tim."],
-    ["2 Timotheo", "2 Tim."],
-    ["Tito", "Tit."],
-    ["Filemoni", "Flm."],
-    ["Waebrania", "Ebr."],
-    ["Yakobo", "Yak."],
-    ["1 Petro", "1 Pet."],
-    ["2 Petro", "2 Pet."],
-    ["1 Yohana", "1 Yoh."],
-    ["2 Yohana", "2 Yoh."],
-    ["3 Yohana", "3 Yoh."],
-    ["Yuda", "Yud."],
-    ["Ufunuo wa Yohana", "Ufu."]
+    [
+      "Mwanzo",
+      "Mwa."
+    ],
+    [
+      "Kutoka",
+      "Kut."
+    ],
+    [
+      "Mambo ya Walawi",
+      "Law."
+    ],
+    [
+      "Hesabu",
+      "Hes."
+    ],
+    [
+      "Kumbukumbu la Torati",
+      "Kum."
+    ],
+    [
+      "Yoshua",
+      "Yos."
+    ],
+    [
+      "Waamuzi",
+      "Amu."
+    ],
+    [
+      "Ruthu",
+      "Rut."
+    ],
+    [
+      "1 Samweli",
+      "1 Sam."
+    ],
+    [
+      "2 Samweli",
+      "2 Sam."
+    ],
+    [
+      "1 Wafalme",
+      "1 Fal."
+    ],
+    [
+      "2 Wafalme",
+      "2 Fal."
+    ],
+    [
+      "1 Mambo ya Nyakati",
+      "1 Nya."
+    ],
+    [
+      "2 Mambo ya Nyakati",
+      "2 Nya."
+    ],
+    [
+      "Ezra",
+      "Ezr."
+    ],
+    [
+      "Nehemia",
+      "Neh."
+    ],
+    [
+      "Esta",
+      "Est."
+    ],
+    [
+      "Ayubu",
+      "Ayu."
+    ],
+    [
+      "Zaburi",
+      "Zab."
+    ],
+    [
+      "Mithali",
+      "Mit."
+    ],
+    [
+      "Mhubiri",
+      "Mhu."
+    ],
+    [
+      "Wimbo Ulio Bora",
+      "Wim."
+    ],
+    [
+      "Isaya",
+      "Isa."
+    ],
+    [
+      "Yeremia",
+      "Yer."
+    ],
+    [
+      "Maombolezo",
+      "Omb."
+    ],
+    [
+      "Ezekieli",
+      "Eze."
+    ],
+    [
+      "Danieli",
+      "Dan."
+    ],
+    [
+      "Hosea",
+      "Hos."
+    ],
+    [
+      "Yoeli",
+      "Yoe."
+    ],
+    [
+      "Amosi",
+      "Amo."
+    ],
+    [
+      "Obadia",
+      "Oba."
+    ],
+    [
+      "Yona",
+      "Yon."
+    ],
+    [
+      "Mika",
+      "Mik."
+    ],
+    [
+      "Nahumu",
+      "Nah."
+    ],
+    [
+      "Habakuki",
+      "Hab."
+    ],
+    [
+      "Sefania",
+      "Sef."
+    ],
+    [
+      "Hagai",
+      "Hag."
+    ],
+    [
+      "Zekaria",
+      "Zek."
+    ],
+    [
+      "Malaki",
+      "Mal."
+    ],
+    [
+      "Mathayo",
+      "Mt."
+    ],
+    [
+      "Marko",
+      "Mk."
+    ],
+    [
+      "Luka",
+      "Lk."
+    ],
+    [
+      "Yohana",
+      "Yn."
+    ],
+    [
+      "Matendo ya Mitume",
+      "Mdo."
+    ],
+    [
+      "Warumi",
+      "Rum."
+    ],
+    [
+      "1 Wakorintho",
+      "1 Kor."
+    ],
+    [
+      "2 Wakorintho",
+      "2 Kor."
+    ],
+    [
+      "Wagalatia",
+      "Gal."
+    ],
+    [
+      "Waefeso",
+      "Efe."
+    ],
+    [
+      "Wafilipi",
+      "Flp."
+    ],
+    [
+      "Wakolosai",
+      "Kol."
+    ],
+    [
+      "1 Wathesalonike",
+      "1 The."
+    ],
+    [
+      "2 Wathesalonike",
+      "2 The."
+    ],
+    [
+      "1 Timotheo",
+      "1 Tim."
+    ],
+    [
+      "2 Timotheo",
+      "2 Tim."
+    ],
+    [
+      "Tito",
+      "Tit."
+    ],
+    [
+      "Filemoni",
+      "Flm."
+    ],
+    [
+      "Waebrania",
+      "Ebr."
+    ],
+    [
+      "Yakobo",
+      "Yak."
+    ],
+    [
+      "1 Petro",
+      "1 Pet."
+    ],
+    [
+      "2 Petro",
+      "2 Pet."
+    ],
+    [
+      "1 Yohana",
+      "1 Yoh."
+    ],
+    [
+      "2 Yohana",
+      "2 Yoh."
+    ],
+    [
+      "3 Yohana",
+      "3 Yoh."
+    ],
+    [
+      "Yuda",
+      "Yud."
+    ],
+    [
+      "Ufunuo wa Yohana",
+      "Ufu."
+    ]
   ],
   "ui": {
     "chapter_hdr_tpl": "{0} — Sura ya {1} kati ya {2}",
@@ -124,17 +322,61 @@
     "tbl_action": "Kitendo",
     "tbl_alt": "Kitufe Mbadala (TTY / SSH / tmux)",
     "hotkeys": [
-      ["`→` / `←`", "Sura inayofuata / iliyotangulia (huvuka mipaka ya vitabu)", "—"],
-      ["`Left Shift + →` / `←`", "Kitabu kinachofuata / kilichotangulia", "`]` / `[`"],
-      ["`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`", "Sogeza maandishi ya sura", "`j` / `k`, `Space`, gurudumu la kipanya"],
-      ["`Ctrl + Shift + C`", "Ruka hadi nambari ya sura katika kitabu cha sasa", "`c`"],
-      ["`Ctrl + Shift + B`", "Ruka hadi kitabu kwa nambari (`1..66`) au kuchuja kwa jina", "`b`"],
-      ["`Ctrl + Shift + F`", "Fungua utafutaji wa maandishi yote katika Biblia nzima", "`f` au `/`"],
-      ["`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`", "Kuza / punguza / rejesha ukubwa wa herufi", "`+` (`=`) / `-` (`_`) / `0`"],
-      ["`Enter` (kwenye matokeo ya utafutaji)", "Ruka hadi mstari uliochaguliwa ukiwa umeangaziwa", "—"],
-      ["`n` / `N`", "Matokeo yanayofuata / yaliyotangulia ya utafutaji", "`r` (rudi kwenye matokeo)"],
-      ["`Esc`", "Funga sehemu ya kuingiza / ondoa mwangaza", "—"],
-      ["`q` / `Ctrl + Q`", "Toka na uhifadhi nafasi ya usomaji", "—"]
+      [
+        "`→` / `←`",
+        "Sura inayofuata / iliyotangulia (huvuka mipaka ya vitabu)",
+        "—"
+      ],
+      [
+        "`Left Shift + →` / `←`",
+        "Kitabu kinachofuata / kilichotangulia",
+        "`]` / `[`"
+      ],
+      [
+        "`↑` / `↓`, `PgUp` / `PgDn`, `Home` / `End`",
+        "Sogeza maandishi ya sura",
+        "`j` / `k`, `Space`, gurudumu la kipanya"
+      ],
+      [
+        "`Ctrl + Shift + C`",
+        "Ruka hadi nambari ya sura katika kitabu cha sasa",
+        "`c`"
+      ],
+      [
+        "`Ctrl + Shift + B`",
+        "Ruka hadi kitabu kwa nambari (`1..66`) au kuchuja kwa jina",
+        "`b`"
+      ],
+      [
+        "`Ctrl + Shift + F`",
+        "Fungua utafutaji wa maandishi yote katika Biblia nzima",
+        "`f` au `/`"
+      ],
+      [
+        "`Ctrl + +` / `Ctrl + -` / `Ctrl + 0`",
+        "Kuza / punguza / rejesha ukubwa wa herufi",
+        "`+` (`=`) / `-` (`_`) / `0`"
+      ],
+      [
+        "`Enter` (kwenye matokeo ya utafutaji)",
+        "Ruka hadi mstari uliochaguliwa ukiwa umeangaziwa",
+        "—"
+      ],
+      [
+        "`n` / `N`",
+        "Matokeo yanayofuata / yaliyotangulia ya utafutaji",
+        "`r` (rudi kwenye matokeo)"
+      ],
+      [
+        "`Esc`",
+        "Funga sehemu ya kuingiza / ondoa mwangaza",
+        "—"
+      ],
+      [
+        "`q` / `Ctrl + Q`",
+        "Toka na uhifadhi nafasi ya usomaji",
+        "—"
+      ]
     ],
     "zoom_note": "**Ukuzaji wa Herufi na Usaidizi wa Terminal**:\n- **Ndani ya macOS (`Terminal.app`)**: ukuzaji laini wa ukubwa wa pointi (`8..48 pt`, hatua ya `2 pt`) ukihifadhi vipimo vya dirisha.\n- **Kupitia SSH kwenda Linux ndani ya `Ghostty`**: ukuzaji laini wa herufi kwa `Cmd++` / `Cmd+-` / `Cmd+0` na upangaji upya wa papo hapo wa mistari (`SIGWINCH`).\n- **Kupitia SSH kwenda Linux ndani ya `Kitty 0.40+`**: hatua 6 laini (`1.25x` .. `3x`) kupitia `OSC 66` inayotambuliwa kiotomatiki bila daraja.\n- **Ndani ya Ubuntu Desktop**: ukuzaji halisi wa `pt` kwenye `GNOME Terminal` (`gsettings`), `Alacritty` (`alacritty msg`), `Kitty` (`kitty @ set-font-size`), `Konsole` (D-Bus), na `XTerm` (`OSC 50`).\n- **TTY / SSH ya kawaida**: ukuzaji wa VT100 `DECDHL` (`1x` / `2x` / `2x bold`).",
     "sec_install": "Sakinisha Toleo Lililotayarishwa (Bila Kukusanya Msimbo)",
